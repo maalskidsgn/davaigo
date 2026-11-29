@@ -277,6 +277,9 @@ export async function erzeugeVokabelliste(thema, bekannt = [], anzahl = 10, wort
 
   for (let runde = 0; runde < 3 && gesammelt.length < anzahl; runde++) {
     const fehlen = anzahl - gesammelt.length
+    // Reserve für Wörter, die danach als bekannt rausfliegen. Früher immer 8 –
+    // fast die Hälfte der Wartezeit ging für Wörter drauf, die niemand sah.
+    const reserve = bekannt.length > 100 ? 6 : 3
     const sperre = [...bekannt, ...gesammelt.map((v) => v.wort), ...abgelehnt]
     const nachschlag = runde
       ? `\n\nNICHT erlaubt (schon vorhanden oder schon vorgeschlagen): ${[
@@ -284,7 +287,7 @@ export async function erzeugeVokabelliste(thema, bekannt = [], anzahl = 10, wort
         ].join(', ')}`
       : ''
 
-    const ergebnis = await frageListe(schluessel, auftragMitWortart + nachschlag, fehlen + 8, sprache)
+    const ergebnis = await frageListe(schluessel, auftragMitWortart + nachschlag, fehlen + reserve, sprache)
     if (!begruendung) begruendung = ergebnis.begruendung ?? ''
     if (!gefundenesThema) gefundenesThema = ergebnis.thema ?? ''
 
