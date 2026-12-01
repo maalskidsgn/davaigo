@@ -248,9 +248,9 @@ const WORTART_REGEL = {
   nomen: 'Wähle AUSSCHLIESSLICH Nomen (Substantive) im Nominativ Singular.',
 }
 
-export async function erzeugeVokabelliste(thema, bekannt = [], anzahl = 20, wortart = 'alle', sprache = 'de') {
+export async function erzeugeVokabelliste(thema, bekannt = [], anzahl = 10, wortart = 'alle', sprache = 'de') {
   // Zwischen 5 und 50 Wörtern – das Onboarding bestellt z.B. 50.
-  anzahl = Math.max(5, Math.min(50, Number(anzahl) || 20))
+  anzahl = Math.max(5, Math.min(50, Number(anzahl) || 10)) // Manuel, 01.12.2026: jede Liste bringt 10 NEUE Wörter
   const schluessel = process.env.ANTHROPIC_API_KEY
   if (!schluessel) throw new Error('Kein KI-Schlüssel hinterlegt.')
 
