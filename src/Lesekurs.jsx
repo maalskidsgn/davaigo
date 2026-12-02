@@ -59,24 +59,94 @@ export function LesekursKarte({ lessonProgress, onOeffnen }) {
   )
 }
 
+// ---------------------------------------------------------------
+//  Schreibprüfung (02.12.2026): Früher reichten 62 % der Fläche – ein А ohne
+//  Querstrich galt als „sauber geschrieben". Jetzt zählt die Mittellinie des
+//  Buchstabens: Kein Strich darf fehlen, kein einzelner Teil (Punkte auf dem Ё,
+//  Bogen auf dem Й). Ein Finger, der etwas neben der Linie fährt, besteht weiter.
+//  Die Werte sind an allen 132 Formen (Druck + Handschrift) ausgemessen.
+// ---------------------------------------------------------------
+const SCHRITT = 20        // Rasterweite im 1000er-Feld
+const REICHWEITE = 70     // so nah muss der Finger an der Mittellinie vorbeikommen
+const LUECKE_MAX = 60     // längstes Stück Mittellinie, das fehlen darf
+const NACHBARN = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, -1], [1, -1], [-1, 1]]
+const nah = (a, b, r) => (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2 < r * r
+const schluessel = (x, y) => x + ',' + y
+
+/** Zerlegt Rasterpunkte in zusammenhängende Gruppen. */
+function gruppen(punkte) {
+  const idx = new Map(punkte.map((p, i) => [schluessel(p[0], p[1]), i]))
+  const gesehen = new Uint8Array(punkte.length)
+  const raus = []
+  punkte.forEach((_, i) => {
+    if (gesehen[i]) return
+    const stapel = [i]
+    const mit = []
+    gesehen[i] = 1
+    while (stapel.length) {
+      const j = stapel.pop()
+      mit.push(punkte[j])
+      for (const [a, b] of NACHBARN) {
+        const k = idx.get(schluessel(punkte[j][0] + a * SCHRITT, punkte[j][1] + b * SCHRITT))
+        if (k != null && !gesehen[k]) { gesehen[k] = 1; stapel.push(k) }
+      }
+    }
+    raus.push(mit)
+  })
+  return raus
+}
+
+/** Der Buchstabe als Raster: alle Punkte, seine Mittellinie und seine einzelnen Teile. */
+function vermesse(pfad) {
+  const ctx = document.createElement('canvas').getContext('2d')
+  const form = new Path2D(pfad)
+  const punkte = []
+  for (let x = 0; x < 1000; x += SCHRITT) {
+    for (let y = 0; y < 1000; y += SCHRITT) {
+      if (ctx.isPointInPath(form, x, y)) punkte.push([x, y])
+    }
+  }
+  // Wie tief liegt ein Punkt im Strich? Schicht für Schicht von außen abtragen.
+  const tiefe = new Map()
+  const rest = new Set(punkte.map((p) => schluessel(p[0], p[1])))
+  for (let t = 1; rest.size; t++) {
+    const aussen = punkte.filter(([x, y]) => rest.has(schluessel(x, y))
+      && NACHBARN.some(([a, b]) => !rest.has(schluessel(x + a * SCHRITT, y + b * SCHRITT))))
+    for (const [x, y] of aussen) tiefe.set(schluessel(x, y), t)
+    for (const [x, y] of aussen) rest.delete(schluessel(x, y))
+  }
+  // Mittellinie: Punkte, die mindestens so tief liegen wie alle ihre Nachbarn
+  const istMitte = ([x, y]) => NACHBARN.every(([a, b]) =>
+    (tiefe.get(schluessel(x + a * SCHRITT, y + b * SCHRITT)) || 0) <= tiefe.get(schluessel(x, y)))
+  const teile = gruppen(punkte).map((teil) => teil.filter(istMitte))
+  return { punkte, mitte: teile.flat(), teile }
+}
+
+/** Passt das Geschriebene zum Buchstaben? */
+function sauberGeschrieben(form, alle) {
+  const frei = (p) => !alle.some((q) => nah(p, q, REICHWEITE))
+  const offen = form.mitte.filter(frei)
+  const getroffen = 1 - offen.length / Math.max(1, form.mitte.length)
+  // Das längste Stück der Mittellinie, das niemand nachgefahren ist
+  const luecke = Math.max(0, ...gruppen(offen).map((g) => {
+    const xs = g.map((p) => p[0])
+    const ys = g.map((p) => p[1])
+    return Math.hypot(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) + SCHRITT
+  }))
+  // Jeder einzelne Teil muss dabei sein (Punkte auf dem Ё, Bogen auf dem Й)
+  const teileDa = form.teile.every((t) => t.filter(frei).length <= t.length / 2)
+  const daneben = alle.filter((q) => !form.punkte.some((p) => nah(p, q, 85))).length / alle.length
+  return getroffen >= 0.8 && luecke < LUECKE_MAX && teileDa && daneben < 0.35
+}
+
 /** Fährt den Buchstaben mit dem Finger nach und prüft, ob alles getroffen ist. */
 function Nachspuren({ pfad }) {
   const flaeche = useRef(null)
   const strich = useRef([])
   const [stand, setStand] = useState('leer') // leer | weiter | geschafft
 
-  // Die Punkte, aus denen der Buchstabe besteht, auf einem groben Raster.
-  const punkte = useMemo(() => {
-    const ctx = document.createElement('canvas').getContext('2d')
-    const form = new Path2D(pfad)
-    const raus = []
-    for (let x = 0; x < 1000; x += 25) {
-      for (let y = 0; y < 1000; y += 25) {
-        if (ctx.isPointInPath(form, x, y)) raus.push([x, y])
-      }
-    }
-    return raus
-  }, [pfad])
+  // Der Buchstabe als Raster mit Mittellinie – einmal je Form ausrechnen.
+  const form = useMemo(() => vermesse(pfad), [pfad])
 
   function zeichne() {
     const c = flaeche.current
@@ -122,10 +192,7 @@ function Nachspuren({ pfad }) {
   function hoch() {
     const alle = strich.current.flat()
     if (!alle.length) return
-    const nah = (a, b, r) => (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2 < r * r
-    const getroffen = punkte.filter((p) => alle.some((q) => nah(p, q, 70))).length / Math.max(1, punkte.length)
-    const daneben = alle.filter((q) => !punkte.some((p) => nah(p, q, 85))).length / alle.length
-    setStand(getroffen >= 0.62 && daneben < 0.35 ? 'geschafft' : 'weiter')
+    setStand(sauberGeschrieben(form, alle) ? 'geschafft' : 'weiter')
   }
 
   return (
