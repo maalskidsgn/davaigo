@@ -62,13 +62,21 @@ function baustein(b) {
   return ''
 }
 
-const AUFRUF = `
+// Handlungsaufruf mit Kennung je Beitrag: Browser-Start mit utm, App Store mit
+// ct (App Store Connect → Kampagnen), Google Play mit referrer (Play Console → Akquisition).
+const IOS = 'https://apps.apple.com/de/app/davaigo-russisch-lernen/id6831131582'
+const PLAY = 'https://play.google.com/store/apps/details?id=de.davaigo.app'
+function aufruf(slug) {
+  const k = 'ratgeber-' + slug
+  return `
 <div class="cta">
   <p class="cta-titel">Probier es mit Davaigo</p>
   <p>180 Lektionen vom kyrillischen Alphabet bis zur B2-Schwelle, jedes Wort
      vertont. Der Einstieg kostet nichts.</p>
-  <a class="cta-knopf" href="/">Kostenlos anfangen</a>
+  <a class="cta-knopf" href="/?utm_source=davaigo.de&amp;utm_medium=ratgeber&amp;utm_campaign=${k}">Kostenlos im Browser starten</a>
+  <div class="laden"><a href="${IOS}?ct=${k}&amp;mt=8">App Store</a><a href="${PLAY}&amp;referrer=utm_source%3Ddavaigo.de%26utm_medium%3Dratgeber%26utm_campaign%3D${k}">Google Play</a></div>
 </div>`
+}
 
 function seite({ titel, beschreibung, pfad, inhalt, kopfzeile = '', jsonLd = [] }) {
   const adresse = SEITE.basis + pfad
@@ -138,7 +146,7 @@ for (const b of BEITRAEGE) {
       // Ein Handlungsaufruf in der Mitte, einer am Schluss. Mehr
       // wirkt wie Werbung und vertreibt genau die Leute, die
       // eigentlich bleiben wollten.
-      return i === Math.floor(b.abschnitte.length / 2) ? teil + AUFRUF : teil
+      return i === Math.floor(b.abschnitte.length / 2) ? teil + aufruf(b.slug) : teil
     })
     .join('\n')
 
@@ -199,7 +207,7 @@ for (const b of BEITRAEGE) {
       beschreibung: b.beschreibung,
       pfad: '/ratgeber/' + b.slug + '/',
       kopfzeile,
-      inhalt: koerper + faq + weiter + AUFRUF,
+      inhalt: koerper + faq + weiter + aufruf(b.slug),
       jsonLd,
     })
   )
@@ -224,7 +232,7 @@ await writeFile(
         `<a class="karte" href="/ratgeber/${b.slug}/"><span class="karte-emoji">${b.emoji}</span><span class="karte-titel">${e(
           b.titel
         )}</span><span class="karte-text">${e(b.beschreibung)}</span><span class="karte-mehr">Lesen →</span></a>`
-    ).join('')}</div></section>${AUFRUF}`,
+    ).join('')}</div></section>${aufruf("uebersicht")}`,
   })
 )
 
@@ -343,6 +351,10 @@ tr:last-child td{border-bottom:none}
   display:inline-block;background:var(--gold);color:var(--navy);font-weight:900;
   padding:13px 30px;border-radius:13px;text-decoration:none;box-shadow:0 3px 0 #d19b00;
 }
+
+.laden{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.laden a{color:#fff;border:1.5px solid rgba(255,255,255,.45);border-radius:999px;padding:8px 18px;font-weight:800;font-size:.9rem;text-decoration:none}
+.laden a:hover{border-color:#fff}
 
 .faq{margin-top:40px}
 details{background:var(--karte);border:1px solid var(--rand);border-radius:13px;padding:14px 18px;margin-bottom:10px}

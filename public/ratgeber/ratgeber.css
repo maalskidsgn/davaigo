@@ -71,6 +71,10 @@ tr:last-child td{border-bottom:none}
   padding:13px 30px;border-radius:13px;text-decoration:none;box-shadow:0 3px 0 #d19b00;
 }
 
+.laden{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.laden a{color:#fff;border:1.5px solid rgba(255,255,255,.45);border-radius:999px;padding:8px 18px;font-weight:800;font-size:.9rem;text-decoration:none}
+.laden a:hover{border-color:#fff}
+
 .faq{margin-top:40px}
 details{background:var(--karte);border:1px solid var(--rand);border-radius:13px;padding:14px 18px;margin-bottom:10px}
 summary{font-weight:800;cursor:pointer}

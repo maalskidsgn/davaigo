@@ -544,4 +544,300 @@ export const BEITRAEGE = [
       },
     ],
   },
+  // ============================================================
+  {
+    slug: 'russisch-sprechen-ueben-ki',
+    emoji: '🎙️',
+    datum: '2026-12-16',
+    lesezeit: 7,
+    seitentitel: 'Russisch sprechen üben mit KI: So geht es',
+    titel: 'Russisch sprechen üben mit KI – ohne Angst vor Fehlern',
+    beschreibung:
+      'Mit einer KI Russisch sprechen üben: wie das funktioniert, was es bei Fällen und Betonung bringt, wo die Grenzen liegen und wie du anfängst.',
+    anreisser:
+      'Beim Russischen ist die Hürde zum ersten Satz besonders hoch: fremde Laute, bewegliche Betonung, sechs Fälle. Viele lesen nach Monaten ordentlich – und bringen trotzdem keinen Satz heraus. Ein KI-Gesprächspartner nimmt genau diesen Druck weg.',
+    abschnitte: [
+      {
+        h2: 'Warum Sprechen bei Russisch so schwerfällt',
+        inhalt: [
+          'Beim Lesen hast du Zeit: Du erkennst den Fall, überlegst die Endung, liest das Wort. Beim Sprechen musst du all das in einer Sekunde tun – und dazu noch die richtige Silbe betonen. *молоко* schreibt sich mit drei o und klingt „malakó“. Das lernt man nicht im Kopf, sondern im Mund.',
+          'Dazu kommt die Scham: Wer einer echten Person gegenübersteht und die Endung nicht findet, hört lieber ganz auf zu reden. Mit einer KI ist das egal. Sie wartet, sie lacht nicht, und du kannst denselben Satz zehnmal versuchen.',
+        ],
+      },
+      {
+        h2: 'Wie ein Gespräch mit einer KI abläuft',
+        inhalt: [
+          'Du sprichst ins Mikrofon, die KI versteht dich und antwortet mit Stimme auf Russisch. Ein guter Sprachtrainer passt sich deinem Niveau an: am Anfang drei bis fünf Wörter pro Satz, einfache Fragen und die Bedeutung direkt hinterher.',
+          {
+            liste: [
+              '**Alltag üben:** sich vorstellen, im Café bestellen, nach dem Weg fragen, über die Familie reden.',
+              '**Fälle anwenden:** *Я живу в Берлине* – ich wohne in Berlin. Im Gespräch merkst du sofort, welche Endung fehlt.',
+              '**Betonung hören:** Die KI spricht jedes Wort richtig betont zurück; du hörst den Unterschied zu deiner Version.',
+              '**Jederzeit:** fünf Minuten im Bus reichen.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Was eine KI nicht ersetzt',
+        inhalt: [
+          'Eine KI versteht oft auch Sätze, an denen ein Mensch scheitern würde, und sie hat keinen Dialekt, kein Tempo im Treppenhaus und keine Ungeduld. Sie ist ein Trainingsplatz.',
+          {
+            kasten: [
+              'Mit der KI üben, bis die wichtigsten Sätze ohne Nachdenken kommen – dann mit Menschen sprechen: Familie, Partner, Tandem, Tutor. Die KI nimmt die Angst, die Menschen bringen den Alltag.',
+            ],
+            titel: 'Der beste Weg',
+          },
+        ],
+      },
+      {
+        h2: 'So fängst du an',
+        inhalt: [
+          {
+            nummern: [
+              '**Eine Situation wählen**, die du bald brauchst – zum Beispiel dich vorstellen.',
+              '**Fünf Sätze dafür lernen**, mit Ton, laut nachgesprochen.',
+              '**Das Gespräch führen**, zwei- bis dreimal hintereinander.',
+              '**Notieren, wo du hängst**, und diese Wörter in den Vokabeltrainer legen.',
+              '**Am nächsten Tag wiederholen** – es geht spürbar flüssiger.',
+            ],
+          },
+          'Zehn Minuten am Tag reichen. Wichtig ist, dass du laut sprichst und nicht tippst.',
+        ],
+      },
+      {
+        h2: 'Katja – die Gesprächspartnerin in Davaigo',
+        inhalt: [
+          'In Davaigo heißt deine Gesprächspartnerin **Katja**. Du sprichst einfach los, sie antwortet mit Stimme auf Russisch, fängt bei A1 mit ganz kurzen Sätzen an und erklärt dir die Bedeutung, wenn du nicht weiterkommst.',
+          'Zehn Minuten im Monat sind kostenlos, mit Premium sind es 120 Minuten. Die Sätze, die du dafür brauchst, liefern dir 180 vertonte Lektionen vom Alphabet bis zur B2-Schwelle.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        frage: 'Kann man mit KI wirklich Russisch sprechen lernen?',
+        antwort:
+          'Man kann damit sehr gut trainieren: Sätze schnell bilden, Endungen anwenden, Betonung hören. Für Gespräche mit Menschen ist es die beste Vorbereitung, aber kein Ersatz.',
+      },
+      {
+        frage: 'Muss ich dafür Kyrillisch lesen können?',
+        antwort:
+          'Für das Gespräch selbst nicht – du sprichst und hörst. Lesen hilft aber enorm beim Lernen der Wörter. Den Einstieg dazu bietet der [Ratgeber zur Russisch-App](/ratgeber/russisch-lernen-app/).',
+      },
+      {
+        frage: 'Was passiert mit meiner Stimme?',
+        antwort:
+          'Damit die KI antworten kann, wird deine Sprache während des Gesprächs an einen KI-Dienst übertragen. Wie das abläuft, steht in der [Datenschutzerklärung](/datenschutz/).',
+      },
+    ],
+  },
+  // ============================================================
+  {
+    slug: 'russisch-lernen-in-3-monaten',
+    emoji: '🗓️',
+    datum: '2026-12-16',
+    lesezeit: 8,
+    seitentitel: 'Russisch lernen in 3 Monaten: Der Plan',
+    titel: 'Russisch lernen in 3 Monaten – ein realistischer Plan',
+    beschreibung:
+      'Was in drei Monaten Russisch wirklich drin ist, wie viel Zeit du brauchst und ein Wochenplan vom Alphabet bis zu den ersten Gesprächen.',
+    anreisser:
+      'Fließend wird in drei Monaten niemand – bei Russisch schon gar nicht. Aber in drei Monaten kannst du Kyrillisch lesen, dich vorstellen, einkaufen und einfache Gespräche führen. Das ist mehr, als die meisten nach einem Jahr Gelegenheitslernen schaffen.',
+    abschnitte: [
+      {
+        h2: 'Was in drei Monaten realistisch ist',
+        inhalt: [
+          'Mit 20 bis 30 Minuten am Tag erreichen die meisten in drei Monaten ein **solides A1**:',
+          {
+            liste: [
+              'das kyrillische Alphabet flüssig lesen',
+              'rund 500 bis 800 Wörter',
+              'Gegenwart sicher, erste Vergangenheit',
+              'Nominativ, Akkusativ und Präpositiv in Alltagssätzen',
+              'sich vorstellen, einkaufen, nach dem Weg fragen, über die Familie sprechen',
+            ],
+          },
+          'Russisch braucht etwas länger als Spanisch oder Italienisch, weil das Alphabet und die Fälle dazukommen. Wer das akzeptiert, bleibt dran – wer es nicht weiß, gibt nach sechs Wochen frustriert auf.',
+        ],
+      },
+      {
+        h2: 'Der Plan: drei Phasen',
+        inhalt: [
+          { h3: 'Monat 1 – Alphabet und erste Sätze' },
+          {
+            liste: [
+              'Woche 1–2: die 33 Buchstaben, mit echten Wörtern statt Umschrift',
+              'Woche 3–4: Begrüßung, Zahlen, sich vorstellen, *это* und *у меня есть*',
+              'täglich 10 neue Wörter in den Vokabeltrainer',
+              'Ziel: ein kurzer Text in Kyrillisch, laut gelesen',
+            ],
+          },
+          { h3: 'Monat 2 – Alltag und die ersten Fälle' },
+          {
+            liste: [
+              'Einkaufen, Essen, Wege, Uhrzeit',
+              'Verben in der Gegenwart, Akkusativ (*я вижу маму*) und Präpositiv (*в Москве*)',
+              'zweimal pro Woche ein kurzes Video mit russischen Untertiteln',
+              'Ziel: ein Gespräch im Laden ohne Spickzettel',
+            ],
+          },
+          { h3: 'Monat 3 – Erzählen' },
+          {
+            liste: [
+              'Vergangenheit, Pläne mit *буду*, erste Bewegungsverben (*идти / ехать*)',
+              'über Arbeit, Familie und das Wochenende reden',
+              'dreimal pro Woche zehn Minuten Sprechen – mit KI, Partner oder Tandem',
+              'Ziel: fünf Minuten über deinen Tag erzählen',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Eine typische Woche',
+        inhalt: [
+          {
+            kopf: ['Tag', 'Was', 'Zeit'],
+            tabelle: [
+              ['Mo–Fr', 'eine Lektion mit Ton + fällige Vokabeln', '20–25 Min.'],
+              ['Di, Do', 'zusätzlich ein kurzer Text laut gelesen', '+10 Min.'],
+              ['Mi, Sa', 'zehn Minuten laut sprechen', '10 Min.'],
+              ['So', 'Wiederholen: alles Fällige, eine alte Lektion', '15 Min.'],
+            ],
+          },
+          {
+            kasten: [
+              'Verpasste Tage nicht nachholen, einfach weitermachen. Wer drei Tage an einem Abend nachlernen will, hört nach zwei Wochen auf.',
+            ],
+            titel: 'Wichtig',
+          },
+        ],
+      },
+      {
+        h2: 'Die drei häufigsten Fehler',
+        inhalt: [
+          {
+            nummern: [
+              '**Umschrift statt Kyrillisch.** Was du in Umschrift lernst, musst du später ein zweites Mal lernen.',
+              '**Alle sechs Fälle auf einmal.** Die Tabelle ist nicht das Ziel. Lern jeden Fall mit seinen häufigsten Sätzen – einen nach dem anderen.',
+              '**Nie laut sprechen.** Russische Betonung lernt man nur durch Hören und Nachsprechen.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Den Plan mit Davaigo umsetzen',
+        inhalt: [
+          'Davaigo folgt genau dieser Reihenfolge: Die ersten Lektionen drehen sich nur ums Lesen des Alphabets, danach kommen Alltag, Fälle, Aspekt und Bewegungsverben – **180 Lektionen in zehn Modulen**, jedes Wort vertont. Der **Vokabeltrainer** sagt dir jeden Tag, was fällig ist, die **Lautschrift** blendest du ein, solange du sie brauchst, und mit **Katja** übst du das Sprechen.',
+          'Die ersten beiden Module und der ganze Lesekurs sind kostenlos – genug für den ersten Monat deines Plans.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        frage: 'Kann man in 3 Monaten Russisch lernen?',
+        antwort:
+          'Fließend nicht, aber Lesen, Grundwortschatz und einfache Gespräche sind mit 20 bis 30 Minuten täglich realistisch – also ein solides A1.',
+      },
+      {
+        frage: 'Wie lange dauert es, Kyrillisch zu lernen?',
+        antwort:
+          'Die Buchstaben erkennst du nach ein bis zwei Wochen. Flüssig lesen dauert eher vier bis sechs Wochen täglicher Übung.',
+      },
+      {
+        frage: 'Ist Russisch schwerer als Spanisch?',
+        antwort:
+          'Am Anfang ja, wegen Alphabet und Fällen. Dafür ist die Aussprache regelmäßiger, als viele denken, und vieles klingt nach ein paar Wochen vertraut.',
+      },
+    ],
+  },
+  // ============================================================
+  {
+    slug: 'babbel-alternative-russisch',
+    emoji: '⚖️',
+    datum: '2026-12-16',
+    lesezeit: 7,
+    seitentitel: 'Babbel Alternative für Russisch: Ehrlicher Vergleich',
+    titel: 'Babbel-Alternative für Russisch – was Babbel kann und was fehlt',
+    beschreibung:
+      'Babbel erklärt Grammatik sauber, aber der Russischkurs ist schmaler als bei anderen Sprachen. Ein ehrlicher Vergleich mit Alternativen – inklusive Kosten.',
+    anreisser:
+      'Babbel hat einen guten Ruf, und für viele Sprachen zu Recht. Wer Russisch lernt, stößt aber schneller an Grenzen als bei Spanisch oder Französisch. Hier steht, woran das liegt und welche Alternativen es gibt.',
+    abschnitte: [
+      {
+        h2: 'Was Babbel gut macht',
+        inhalt: [
+          {
+            liste: [
+              '**Saubere Didaktik:** Lektionen bauen sinnvoll aufeinander auf.',
+              '**Erklärungen auf Deutsch:** Fälle und Verben werden verständlich erklärt.',
+              '**Alltagsnahe Dialoge:** viele Sätze, die man wirklich braucht.',
+              '**Wiederholung:** ein Wiederholungsmodus ist eingebaut.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Wo es bei Russisch hakt',
+        inhalt: [
+          { h3: 'Der Kurs ist schmaler' },
+          'Für Russisch gibt es bei Babbel spürbar weniger Material als für die großen westeuropäischen Sprachen. Ab A2 wird es dünn.',
+          { h3: 'Kaum Gratis-Inhalte' },
+          'Ohne Abo bekommst du nur die erste Lektion. Wer erst testen will, ob ihm Kyrillisch liegt, muss sich früh festlegen.',
+          { h3: 'Wenig echtes Russisch' },
+          'Die Dialoge sind im Studio gesprochen. Videos, Lieder oder Gespräche in normalem Tempo kommen kaum vor.',
+          { h3: 'Sprechen bleibt Nachsprechen' },
+          'Du sprichst Sätze nach, führst aber kein Gespräch, in dem jemand auf dich reagiert.',
+        ],
+      },
+      {
+        h2: 'Die Alternativen im Überblick',
+        inhalt: [
+          {
+            kopf: ['App', 'Stärke bei Russisch', 'Kosten'],
+            tabelle: [
+              ['Babbel', 'Grammatik erklärt, klarer Aufbau', 'ca. 5–13 €/Monat je nach Laufzeit'],
+              ['Duolingo', 'Alphabet spielerisch, tägliche Routine', 'kostenlos mit Werbung, Super ab ca. 7 €/Monat'],
+              ['Mondly', 'kurze Sprechübungen', 'Gratisversion begrenzt, Abo ab ca. 10 €/Monat'],
+              ['Davaigo', 'Alphabet-Einstieg, 180 vertonte Lektionen, KI-Gespräche', 'Einstieg kostenlos, Premium 9,99 €/Monat'],
+            ],
+          },
+          'Preise ändern sich regelmäßig; die Einordnung stimmt, die genauen Beträge prüfst du am besten vor dem Kauf.',
+        ],
+      },
+      {
+        h2: 'Davaigo im Vergleich zu Babbel',
+        inhalt: [
+          'Davaigo ist nur für Russisch gebaut und für deutschsprachige Lernende geschrieben. Es teilt mit Babbel den klaren Aufbau und die Erklärungen auf Deutsch und ergänzt, was dort fehlt:',
+          {
+            liste: [
+              '**Alphabet zuerst:** ein eigener Lesekurs, komplett kostenlos, nie mit Umschrift als Krücke',
+              '**180 Lektionen in zehn Modulen** bis zur B2-Schwelle, jedes Wort vertont',
+              '**Lautschrift zum Ein- und Ausblenden**, solange du sie brauchst',
+              '**Mediathek:** russische Videos mit Untertiteln zum Antippen',
+              '**Katja:** eine KI-Gesprächspartnerin, die auf Russisch antwortet',
+              '**ein echter Gratis-Einstieg:** zwei Module ohne Zeitlimit und ohne Kreditkarte',
+            ],
+          },
+          'Wer schon etwas Russisch kann und vor allem Grammatik wiederholen will, ist bei Babbel gut aufgehoben. Wer bei null anfängt oder endlich sprechen will, sollte Davaigo ausprobieren.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        frage: 'Gibt es eine kostenlose Alternative zu Babbel für Russisch?',
+        antwort:
+          'Ja. Duolingo ist mit Werbung kostenlos. Davaigo bietet einen Gratis-Einstieg ohne Zeitlimit: Lesekurs, zwei Kursmodule, Videos, Vokabeltrainer und zehn Minuten KI-Gespräch im Monat.',
+      },
+      {
+        frage: 'Welche App ist am besten für Russisch?',
+        antwort:
+          'Für Anfänger zählt vor allem, dass die App das Alphabet ernst nimmt und alles vertont ist. Woran du eine gute erkennst, steht im [Ratgeber zur Russisch-App](/ratgeber/russisch-lernen-app/).',
+      },
+      {
+        frage: 'Ist Babbel oder Duolingo besser für Russisch?',
+        antwort:
+          'Babbel erklärt die Fälle besser, Duolingo bringt das Alphabet spielerischer bei. Beide trainieren das Sprechen und echtes Hörverstehen wenig.',
+      },
+    ],
+  },
 ]
