@@ -6996,5 +6996,1427 @@
     "For tools without a preposition (*писать ручкой* – write with a pen), after *быть* in the past (*Он был врачом*) and after prepositions like *над, под, перед, за*."
    ]
   ]
+ },
+ {
+  "id": "idti-hodit-1",
+  "thema": "bewegung",
+  "niveau": "A2",
+  "ab_de": "2027-05-07",
+  "ab_en": "2027-05-07",
+  "slug_de": "idti-oder-hodit-uebung",
+  "slug_en": "idti-vs-hodit-exercise",
+  "stichworte_de": [
+   "идти oder ходить",
+   "Bewegungsverben"
+  ],
+  "stichworte_en": [
+   "идти vs ходить",
+   "verbs of motion"
+  ],
+  "titel_de": "идти oder ходить? – Übung mit Lösungen",
+  "titel_en": "Идти vs ходить – Russian exercise with answers",
+  "kurz_titel_de": "идти oder ходить?",
+  "kurz_titel_en": "идти or ходить?",
+  "seitentitel_de": "идти oder ходить Übung mit Lösungen (A2)",
+  "seitentitel_en": "Идти vs Ходить Exercise with Answers (A2)",
+  "beschreibung_de": "Я иду или я хожу? Wann du идти und wann ходить benutzt – eine Richtung oder regelmäßig, mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Я иду or я хожу? When to use идти and when ходить – one direction or habitual, with 12 practice sentences and answers.",
+  "kurz_de": "Beide heißen „gehen“ (zu Fuß). **идти** = **eine Richtung, gerade jetzt**: *Я иду домой.* **ходить** = **regelmäßig, hin und zurück oder allgemein**: *Я хожу в спортзал по понедельникам.* Präsens: *иду, идёшь, идут* – *хожу, ходишь, ходят*.",
+  "kurz_en": "Both mean “go” on foot. **идти** = **one direction, right now**: *Я иду домой.* **ходить** = **habitually, round trips or in general**: *Я хожу в спортзал по понедельникам.* Present: *иду, идёшь, идут* – *хожу, ходишь, ходят*.",
+  "bild_titel_de": "идти oder ходить?",
+  "bild_titel_en": "идти or ходить?",
+  "bild_unter_de": "jetzt oder immer?",
+  "bild_unter_en": "now or regularly?",
+  "bild_alt_de": "Infografik: Unterschied zwischen идти und ходить",
+  "bild_alt_en": "Infographic: the difference between идти and ходить",
+  "tafel_de": [
+   [
+    "ich gehe gerade",
+    "я иду"
+   ],
+   [
+    "ich gehe regelmäßig",
+    "я хожу"
+   ],
+   [
+    "wohin gehst du (jetzt)?",
+    "куда ты идёшь?"
+   ],
+   [
+    "gehst du oft ins Kino?",
+    "ты часто ходишь в кино?"
+   ],
+   [
+    "gestern war ich im Theater",
+    "вчера я ходил в театр"
+   ],
+   [
+    "das Kind läuft schon",
+    "ребёнок уже ходит"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I’m going (now)",
+    "я иду"
+   ],
+   [
+    "I go (regularly)",
+    "я хожу"
+   ],
+   [
+    "where are you going?",
+    "куда ты идёшь?"
+   ],
+   [
+    "do you often go to the cinema?",
+    "ты часто ходишь в кино?"
+   ],
+   [
+    "yesterday I went to the theatre",
+    "вчера я ходил в театр"
+   ],
+   [
+    "the baby can walk already",
+    "ребёнок уже ходит"
+   ]
+  ],
+  "intro_de": [
+   "Nachdem du *идти* und *ехать* unterscheiden kannst, kommt die zweite Frage: Bin ich gerade unterwegs – oder mache ich das öfter? Signalwörter helfen fast immer."
+  ],
+  "intro_en": [
+   "Once you can tell *идти* from *ехать*, the second question follows: am I on my way right now – or do I do this regularly? Time words almost always give it away."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "идти (jetzt, eine Richtung)",
+     "ходить (regelmäßig, hin und zurück)"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*иду*",
+      "*хожу*"
+     ],
+     [
+      "ты",
+      "*идёшь*",
+      "*ходишь*"
+     ],
+     [
+      "он / она",
+      "*идёт*",
+      "*ходит*"
+     ],
+     [
+      "мы",
+      "*идём*",
+      "*ходим*"
+     ],
+     [
+      "вы",
+      "*идёте*",
+      "*ходите*"
+     ],
+     [
+      "они",
+      "*идут*",
+      "*ходят*"
+     ]
+    ]
+   },
+   "Signalwörter für *ходить*: *часто, каждый день, по субботам, обычно, иногда, никогда*. Für *идти*: *сейчас, уже, куда ты …?* Vergangenheit: *Вчера я ходил в кино* = ich war im Kino (hin und zurück)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "идти (now, one direction)",
+     "ходить (habitual, round trip)"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*иду*",
+      "*хожу*"
+     ],
+     [
+      "ты",
+      "*идёшь*",
+      "*ходишь*"
+     ],
+     [
+      "он / она",
+      "*идёт*",
+      "*ходит*"
+     ],
+     [
+      "мы",
+      "*идём*",
+      "*ходим*"
+     ],
+     [
+      "вы",
+      "*идёте*",
+      "*ходите*"
+     ],
+     [
+      "они",
+      "*идут*",
+      "*ходят*"
+     ]
+    ]
+   },
+   "Time words for *ходить*: *часто, каждый день, по субботам, обычно, иногда, никогда*. For *идти*: *сейчас, уже, куда ты …?* Past: *Вчера я ходил в кино* = I went to the cinema (and came back)."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Сейчас я ___ домой.",
+    "loesung": "иду",
+    "optionen": [
+     "иду",
+     "хожу"
+    ],
+    "de": "Ich gehe gerade nach Hause.",
+    "en": "I’m on my way home now.",
+    "warum_de": "*сейчас*, eine Richtung → *идти*.",
+    "warum_en": "*сейчас*, one direction → *идти*."
+   },
+   {
+    "satz": "Я ___ в спортзал три раза в неделю.",
+    "loesung": "хожу",
+    "optionen": [
+     "хожу",
+     "иду"
+    ],
+    "de": "Ich gehe dreimal pro Woche ins Fitnessstudio.",
+    "en": "I go to the gym three times a week.",
+    "warum_de": "Regelmäßig → *ходить*.",
+    "warum_en": "Regularly → *ходить*."
+   },
+   {
+    "satz": "Куда ты ___? – В магазин.",
+    "loesung": "идёшь",
+    "optionen": [
+     "идёшь",
+     "ходишь"
+    ],
+    "de": "Wohin gehst du? – In den Laden.",
+    "en": "Where are you going? – To the shop.",
+    "warum_de": "Jetzt, eine Richtung → *идти*.",
+    "warum_en": "Now, one direction → *идти*."
+   },
+   {
+    "satz": "Дети ___ в школу каждый день.",
+    "loesung": "ходят",
+    "optionen": [
+     "ходят",
+     "идут"
+    ],
+    "de": "Die Kinder gehen jeden Tag zur Schule.",
+    "en": "The children go to school every day.",
+    "warum_de": "*каждый день* → *ходить*.",
+    "warum_en": "*каждый день* → *ходить*."
+   },
+   {
+    "satz": "Смотри, вон ___ наш учитель.",
+    "loesung": "идёт",
+    "optionen": [
+     "идёт",
+     "ходит"
+    ],
+    "de": "Schau, da kommt unser Lehrer.",
+    "en": "Look, there goes our teacher.",
+    "warum_de": "Gerade unterwegs → *идти*.",
+    "warum_en": "On his way right now → *идти*."
+   },
+   {
+    "satz": "Ты часто ___ в театр?",
+    "loesung": "ходишь",
+    "optionen": [
+     "ходишь",
+     "идёшь"
+    ],
+    "de": "Gehst du oft ins Theater?",
+    "en": "Do you often go to the theatre?",
+    "warum_de": "*часто* → *ходить*.",
+    "warum_en": "*часто* → *ходить*."
+   },
+   {
+    "satz": "Вчера мы ___ в музей.",
+    "loesung": "ходили",
+    "optionen": [
+     "ходили",
+     "шли"
+    ],
+    "de": "Gestern waren wir im Museum.",
+    "en": "Yesterday we went to the museum.",
+    "warum_de": "Hin und zurück in der Vergangenheit → *ходили*.",
+    "warum_en": "Round trip in the past → *ходили*."
+   },
+   {
+    "satz": "Мы ___ в кино. Пойдёшь с нами?",
+    "loesung": "идём",
+    "optionen": [
+     "идём",
+     "ходим"
+    ],
+    "de": "Wir gehen (gerade) ins Kino. Kommst du mit?",
+    "en": "We’re off to the cinema. Coming?",
+    "warum_de": "Jetzt, eine Richtung → *идём*.",
+    "warum_en": "Now, one direction → *идём*."
+   },
+   {
+    "satz": "Наш сын уже ___!",
+    "loesung": "ходит",
+    "optionen": [
+     "ходит",
+     "идёт"
+    ],
+    "de": "Unser Sohn kann schon laufen!",
+    "en": "Our son can walk already!",
+    "warum_de": "Fähigkeit, allgemein → *ходить*.",
+    "warum_en": "Ability, in general → *ходить*."
+   },
+   {
+    "satz": "По субботам они ___ на рынок.",
+    "loesung": "ходят",
+    "optionen": [
+     "ходят",
+     "идут"
+    ],
+    "de": "Samstags gehen sie auf den Markt.",
+    "en": "On Saturdays they go to the market.",
+    "warum_de": "*по субботам* → *ходить*.",
+    "warum_en": "*по субботам* → *ходить*."
+   },
+   {
+    "satz": "Я ___ по улице и вдруг увидел Ивана.",
+    "loesung": "шёл",
+    "optionen": [
+     "шёл",
+     "ходил"
+    ],
+    "de": "Ich ging die Straße entlang und sah plötzlich Iwan.",
+    "en": "I was walking down the street when I saw Ivan.",
+    "warum_de": "Unterwegs in eine Richtung → *шёл* (von *идти*).",
+    "warum_en": "On the way in one direction → *шёл* (from *идти*)."
+   },
+   {
+    "satz": "Я никогда не ___ пешком на работу.",
+    "loesung": "хожу",
+    "optionen": [
+     "хожу",
+     "иду"
+    ],
+    "de": "Ich gehe nie zu Fuß zur Arbeit.",
+    "en": "I never walk to work.",
+    "warum_de": "*никогда* → *ходить*.",
+    "warum_en": "*никогда* → *ходить*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen идти und ходить?",
+    "*идти*: eine Richtung, gerade jetzt. *ходить*: regelmäßig, hin und zurück oder allgemein."
+   ],
+   [
+    "Was bedeutet „Я ходил в кино“?",
+    "Ich war im Kino – bin hin- und zurückgegangen. *Я шёл в кино* heißt: Ich war auf dem Weg ins Kino."
+   ],
+   [
+    "Gilt das auch für ехать und ездить?",
+    "Ja, genauso: *Я еду на дачу* (jetzt), *Мы ездим на дачу каждое лето* (regelmäßig)."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between идти and ходить?",
+    "*идти*: one direction, right now. *ходить*: habitually, round trips or in general."
+   ],
+   [
+    "What does “Я ходил в кино” mean?",
+    "I went to the cinema – there and back. *Я шёл в кино* means I was on my way to the cinema."
+   ],
+   [
+    "Does the same apply to ехать and ездить?",
+    "Yes: *Я еду на дачу* (now), *Мы ездим на дачу каждое лето* (every summer)."
+   ]
+  ]
+ },
+ {
+  "id": "aspekt-1",
+  "thema": "verben",
+  "niveau": "A2",
+  "ab_de": "2027-05-14",
+  "ab_en": "2027-05-14",
+  "slug_de": "russischer-aspekt-uebung",
+  "slug_en": "russian-aspect-exercise",
+  "stichworte_de": [
+   "Verbaspekt",
+   "vollendet unvollendet"
+  ],
+  "stichworte_en": [
+   "Russian aspect",
+   "perfective imperfective"
+  ],
+  "titel_de": "Der russische Verbaspekt – Übung mit Lösungen",
+  "titel_en": "Russian verb aspect – exercise with answers",
+  "kurz_titel_de": "Aspekt: делать oder сделать?",
+  "kurz_titel_en": "Aspect: делать or сделать?",
+  "seitentitel_de": "Russischer Aspekt Übung mit Lösungen (A2)",
+  "seitentitel_en": "Russian Aspect Exercise with Answers (A2)",
+  "beschreibung_de": "Читал или прочитал? Wann du den unvollendeten und wann den vollendeten Aspekt brauchst – mit Signalwörtern, 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Читал or прочитал? When to use the imperfective and when the perfective aspect – with signal words, 12 practice sentences and answers.",
+  "kurz_de": "Der **unvollendete Aspekt** beschreibt **Vorgang, Dauer oder Wiederholung**: *Я читал книгу* (ich habe gelesen). Der **vollendete Aspekt** beschreibt ein **Ergebnis oder einen einmaligen Abschluss**: *Я прочитал книгу* (ich habe sie ausgelesen). Signalwörter: *часто, каждый день, долго* → unvollendet; *уже, наконец, вдруг* → meist vollendet.",
+  "kurz_en": "The **imperfective** describes **process, duration or repetition**: *Я читал книгу* (I was reading / I read). The **perfective** describes a **result or one-off completion**: *Я прочитал книгу* (I finished the book). Signal words: *часто, каждый день, долго* → imperfective; *уже, наконец, вдруг* → usually perfective.",
+  "bild_titel_de": "Aspekt: делать oder сделать?",
+  "bild_titel_en": "Aspect: делать or сделать?",
+  "bild_unter_de": "Vorgang oder Ergebnis?",
+  "bild_unter_en": "Process or result?",
+  "bild_alt_de": "Infografik: russischer Verbaspekt mit Beispielpaaren",
+  "bild_alt_en": "Infographic: Russian verb aspect with example pairs",
+  "tafel_de": [
+   [
+    "machen",
+    "делать → сделать"
+   ],
+   [
+    "lesen",
+    "читать → прочитать"
+   ],
+   [
+    "schreiben",
+    "писать → написать"
+   ],
+   [
+    "kaufen",
+    "покупать → купить"
+   ],
+   [
+    "sagen",
+    "говорить → сказать"
+   ],
+   [
+    "geben",
+    "давать → дать"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "do, make",
+    "делать → сделать"
+   ],
+   [
+    "read",
+    "читать → прочитать"
+   ],
+   [
+    "write",
+    "писать → написать"
+   ],
+   [
+    "buy",
+    "покупать → купить"
+   ],
+   [
+    "say",
+    "говорить → сказать"
+   ],
+   [
+    "give",
+    "давать → дать"
+   ]
+  ],
+  "intro_de": [
+   "Fast jedes russische Verb gibt es doppelt. Die Theorie steht im Ratgeber zum Verbaspekt – hier übst du die Entscheidung im Satz."
+  ],
+  "intro_en": [
+   "Almost every Russian verb comes in a pair. Here you practise making the choice in real sentences."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "unvollendet (Vorgang)",
+     "vollendet (Ergebnis)",
+     "Signal"
+    ],
+    "tabelle": [
+     [
+      "*Я долго писал письмо.*",
+      "*Я написал письмо.*",
+      "*долго* ↔ Ergebnis"
+     ],
+     [
+      "*Каждый день он покупает хлеб.*",
+      "*Сегодня он купил торт.*",
+      "*каждый день* ↔ einmal"
+     ],
+     [
+      "*Что ты делал вчера?*",
+      "*Ты сделал домашнее задание?*",
+      "Tätigkeit ↔ erledigt?"
+     ],
+     [
+      "*Не надо звонить.*",
+      "*Позвони мне завтра!*",
+      "nach *не надо* unvollendet"
+     ]
+    ]
+   },
+   "Im Präsens gibt es nur unvollendete Verben. Vollendete Verben im Präsens-Form bedeuten Zukunft: *Я напишу* – ich werde schreiben (und fertig werden)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "imperfective (process)",
+     "perfective (result)",
+     "signal"
+    ],
+    "tabelle": [
+     [
+      "*Я долго писал письмо.*",
+      "*Я написал письмо.*",
+      "*долго* ↔ result"
+     ],
+     [
+      "*Каждый день он покупает хлеб.*",
+      "*Сегодня он купил торт.*",
+      "*каждый день* ↔ once"
+     ],
+     [
+      "*Что ты делал вчера?*",
+      "*Ты сделал домашнее задание?*",
+      "activity ↔ done?"
+     ],
+     [
+      "*Не надо звонить.*",
+      "*Позвони мне завтра!*",
+      "after *не надо*: imperfective"
+     ]
+    ]
+   },
+   "Only imperfective verbs have a present tense. Perfective verbs in present-tense form mean the future: *Я напишу* – I’ll write (and finish)."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Вчера я весь вечер ___ книгу.",
+    "loesung": "читал",
+    "optionen": [
+     "читал",
+     "прочитал"
+    ],
+    "de": "Gestern habe ich den ganzen Abend gelesen.",
+    "en": "Yesterday I spent all evening reading a book.",
+    "warum_de": "*весь вечер* = Dauer → unvollendet.",
+    "warum_en": "*весь вечер* = duration → imperfective."
+   },
+   {
+    "satz": "Я уже ___ эту книгу, можешь взять.",
+    "loesung": "прочитал",
+    "optionen": [
+     "прочитал",
+     "читал"
+    ],
+    "de": "Ich habe das Buch schon ausgelesen, du kannst es nehmen.",
+    "en": "I’ve already finished this book, you can have it.",
+    "warum_de": "*уже* + Ergebnis → vollendet.",
+    "warum_en": "*уже* + result → perfective."
+   },
+   {
+    "satz": "Каждое утро она ___ кофе.",
+    "loesung": "пьёт",
+    "optionen": [
+     "пьёт",
+     "выпьет"
+    ],
+    "de": "Jeden Morgen trinkt sie Kaffee.",
+    "en": "Every morning she drinks coffee.",
+    "warum_de": "*каждое утро* = Wiederholung → unvollendet.",
+    "warum_en": "*каждое утро* = repetition → imperfective."
+   },
+   {
+    "satz": "Ты ___ домашнее задание? – Да, всё готово.",
+    "loesung": "сделал",
+    "optionen": [
+     "сделал",
+     "делал"
+    ],
+    "de": "Hast du die Hausaufgaben gemacht? – Ja, alles fertig.",
+    "en": "Have you done your homework? – Yes, all done.",
+    "warum_de": "Ergebnis (*всё готово*) → vollendet.",
+    "warum_en": "Result (*всё готово*) → perfective."
+   },
+   {
+    "satz": "Что ты ___ вчера вечером?",
+    "loesung": "делал",
+    "optionen": [
+     "делал",
+     "сделал"
+    ],
+    "de": "Was hast du gestern Abend gemacht?",
+    "en": "What did you do last night?",
+    "warum_de": "Frage nach der Tätigkeit → unvollendet.",
+    "warum_en": "Asking about the activity → imperfective."
+   },
+   {
+    "satz": "Наконец он ___ правду.",
+    "loesung": "сказал",
+    "optionen": [
+     "сказал",
+     "говорил"
+    ],
+    "de": "Endlich hat er die Wahrheit gesagt.",
+    "en": "Finally he told the truth.",
+    "warum_de": "*наконец* + einmalig → vollendet.",
+    "warum_en": "*наконец* + one-off → perfective."
+   },
+   {
+    "satz": "Мы часто ___ продукты на рынке.",
+    "loesung": "покупаем",
+    "optionen": [
+     "покупаем",
+     "купим"
+    ],
+    "de": "Wir kaufen oft auf dem Markt ein.",
+    "en": "We often buy food at the market.",
+    "warum_de": "*часто* → unvollendet.",
+    "warum_en": "*часто* → imperfective."
+   },
+   {
+    "satz": "Завтра я ___ тебе письмо.",
+    "loesung": "напишу",
+    "optionen": [
+     "напишу",
+     "пишу"
+    ],
+    "de": "Morgen schreibe ich dir einen Brief.",
+    "en": "I’ll write you a letter tomorrow.",
+    "warum_de": "Einmaliges Ergebnis in der Zukunft → vollendet.",
+    "warum_en": "One-off result in the future → perfective."
+   },
+   {
+    "satz": "Он долго ___ , но не нашёл ключи.",
+    "loesung": "искал",
+    "optionen": [
+     "искал",
+     "нашёл"
+    ],
+    "de": "Er hat lange gesucht, aber die Schlüssel nicht gefunden.",
+    "en": "He searched for ages but didn’t find the keys.",
+    "warum_de": "*долго* = Vorgang → unvollendet.",
+    "warum_en": "*долго* = process → imperfective."
+   },
+   {
+    "satz": "___ мне, пожалуйста, завтра! (звонить / позвонить)",
+    "loesung": "Позвони",
+    "optionen": [
+     "Позвони",
+     "Звони"
+    ],
+    "de": "Ruf mich bitte morgen an!",
+    "en": "Please call me tomorrow!",
+    "warum_de": "Einmalige Bitte → vollendet.",
+    "warum_en": "One-off request → perfective."
+   },
+   {
+    "satz": "Вдруг ___ телефон.",
+    "loesung": "зазвонил",
+    "optionen": [
+     "зазвонил",
+     "звонил"
+    ],
+    "de": "Plötzlich klingelte das Telefon.",
+    "en": "Suddenly the phone rang.",
+    "warum_de": "*вдруг* → vollendet (Beginn).",
+    "warum_en": "*вдруг* → perfective (onset)."
+   },
+   {
+    "satz": "Не надо ___, я сам приду.",
+    "loesung": "звонить",
+    "optionen": [
+     "звонить",
+     "позвонить"
+    ],
+    "de": "Du musst nicht anrufen, ich komme selbst.",
+    "en": "No need to call, I’ll come myself.",
+    "warum_de": "Nach *не надо* steht unvollendet.",
+    "warum_en": "After *не надо* use the imperfective."
+   }
+  ],
+  "faq_de": [
+   [
+    "Woran erkenne ich, welcher Aspekt passt?",
+    "Frag dich: Geht es um den Vorgang oder die Wiederholung (unvollendet) – oder um das Ergebnis, einmal erledigt (vollendet)?"
+   ],
+   [
+    "Gibt es vollendete Verben im Präsens?",
+    "Nein. Die Präsensform eines vollendeten Verbs bedeutet Zukunft: *сделаю* – ich werde (es) machen."
+   ],
+   [
+    "Wie bilde ich die Paare?",
+    "Oft mit Vorsilbe (*читать → прочитать*), mit Suffixwechsel (*покупать → купить*) oder ganz anders (*говорить → сказать*). Lern die Paare zusammen."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I know which aspect to use?",
+    "Ask: is it about the process or repetition (imperfective) – or the result, done once (perfective)?"
+   ],
+   [
+    "Do perfective verbs have a present tense?",
+    "No. The present-tense form of a perfective verb means the future: *сделаю* – I’ll do (it)."
+   ],
+   [
+    "How are the pairs formed?",
+    "Often with a prefix (*читать → прочитать*), a suffix change (*покупать → купить*) or a different verb (*говорить → сказать*). Learn the pairs together."
+   ]
+  ]
+ },
+ {
+  "id": "zukunft-1",
+  "thema": "zeiten",
+  "niveau": "A1",
+  "ab_de": "2027-05-21",
+  "ab_en": "2027-05-21",
+  "slug_de": "russisch-zukunft-budu-uebung",
+  "slug_en": "russian-future-tense-exercise",
+  "stichworte_de": [
+   "Zukunft",
+   "буду"
+  ],
+  "stichworte_en": [
+   "Russian future tense",
+   "буду"
+  ],
+  "titel_de": "Die russische Zukunft mit буду – Übung mit Lösungen",
+  "titel_en": "Russian future tense with буду – exercise with answers",
+  "kurz_titel_de": "Zukunft mit буду",
+  "kurz_titel_en": "Future with буду",
+  "seitentitel_de": "Russische Zukunft Übung mit Lösungen (A1)",
+  "seitentitel_en": "Russian Future Tense Exercise with Answers (A1)",
+  "beschreibung_de": "Я буду работать, мы будем отдыхать: die zusammengesetzte Zukunft auf Russisch mit буду + Infinitiv – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Я буду работать, мы будем отдыхать: the compound future in Russian with буду + infinitive – with 12 practice sentences and answers.",
+  "kurz_de": "Die einfachste Zukunft bildest du mit **быть** (konjugiert) + **unvollendetem Infinitiv**: *Я буду работать.* Die Formen: **буду, будешь, будет, будем, будете, будут**. Allein heißt *буду* „ich werde sein“: *Завтра я буду дома.*",
+  "kurz_en": "The simplest future is **быть** (conjugated) + **imperfective infinitive**: *Я буду работать.* The forms: **буду, будешь, будет, будем, будете, будут**. On its own *буду* means “I will be”: *Завтра я буду дома.*",
+  "bild_titel_de": "Zukunft mit буду",
+  "bild_titel_en": "Future with буду",
+  "bild_unter_de": "Was wirst du tun?",
+  "bild_unter_en": "What will you do?",
+  "bild_alt_de": "Infografik: russische Zukunft mit буду",
+  "bild_alt_en": "Infographic: Russian future tense with буду",
+  "tafel_de": [
+   [
+    "я",
+    "буду"
+   ],
+   [
+    "ты",
+    "будешь"
+   ],
+   [
+    "он / она",
+    "будет"
+   ],
+   [
+    "мы",
+    "будем"
+   ],
+   [
+    "вы",
+    "будете"
+   ],
+   [
+    "они",
+    "будут"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "я",
+    "буду"
+   ],
+   [
+    "ты",
+    "будешь"
+   ],
+   [
+    "он / она",
+    "будет"
+   ],
+   [
+    "мы",
+    "будем"
+   ],
+   [
+    "вы",
+    "будете"
+   ],
+   [
+    "они",
+    "будут"
+   ]
+  ],
+  "intro_de": [
+   "Pläne fürs Wochenende, den Sommer, das nächste Jahr: Mit sechs Formen von *быть* und einem Infinitiv sprichst du über die Zukunft – fast wie im Deutschen mit „werden“."
+  ],
+  "intro_en": [
+   "Plans for the weekend, the summer, next year: with six forms of *быть* and an infinitive you can talk about the future – much like English “will”."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Person",
+     "быть",
+     "+ Infinitiv"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*буду*",
+      "*буду читать*"
+     ],
+     [
+      "ты",
+      "*будешь*",
+      "*будешь работать?*"
+     ],
+     [
+      "он / она",
+      "*будет*",
+      "*будет спать*"
+     ],
+     [
+      "мы",
+      "*будем*",
+      "*будем отдыхать*"
+     ],
+     [
+      "вы",
+      "*будете*",
+      "*будете ждать?*"
+     ],
+     [
+      "они",
+      "*будут*",
+      "*будут смотреть*"
+     ]
+    ]
+   },
+   "Nur mit **unvollendeten** Verben: *буду читать*, nie *буду прочитать*. Für ein Ergebnis nimmst du das vollendete Verb allein: *Я прочитаю.* – Ich werde (es) auslesen. Ohne Verb: *Я буду в Москве.* – Ich werde in Moskau sein."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Person",
+     "быть",
+     "+ infinitive"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*буду*",
+      "*буду читать*"
+     ],
+     [
+      "ты",
+      "*будешь*",
+      "*будешь работать?*"
+     ],
+     [
+      "он / она",
+      "*будет*",
+      "*будет спать*"
+     ],
+     [
+      "мы",
+      "*будем*",
+      "*будем отдыхать*"
+     ],
+     [
+      "вы",
+      "*будете*",
+      "*будете ждать?*"
+     ],
+     [
+      "они",
+      "*будут*",
+      "*будут смотреть*"
+     ]
+    ]
+   },
+   "Only with **imperfective** verbs: *буду читать*, never *буду прочитать*. For a result use the perfective verb on its own: *Я прочитаю.* – I’ll finish reading (it). Without a verb: *Я буду в Москве.* – I’ll be in Moscow."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Завтра я ___ работать дома.",
+    "loesung": "буду",
+    "optionen": [
+     "буду",
+     "будет",
+     "был"
+    ],
+    "de": "Morgen werde ich zu Hause arbeiten.",
+    "en": "Tomorrow I’ll be working from home.",
+    "warum_de": "*я* → *буду*.",
+    "warum_en": "*я* → *буду*."
+   },
+   {
+    "satz": "Что ты ___ делать в субботу?",
+    "loesung": "будешь",
+    "optionen": [
+     "будешь",
+     "будет",
+     "будете"
+    ],
+    "de": "Was machst du am Samstag?",
+    "en": "What are you doing on Saturday?",
+    "warum_de": "*ты* → *будешь*.",
+    "warum_en": "*ты* → *будешь*."
+   },
+   {
+    "satz": "Летом мы ___ отдыхать на море.",
+    "loesung": "будем",
+    "optionen": [
+     "будем",
+     "будут",
+     "буду"
+    ],
+    "de": "Im Sommer werden wir am Meer Urlaub machen.",
+    "en": "In summer we’ll be holidaying by the sea.",
+    "warum_de": "*мы* → *будем*.",
+    "warum_en": "*мы* → *будем*."
+   },
+   {
+    "satz": "Дети ___ смотреть мультфильмы.",
+    "loesung": "будут",
+    "optionen": [
+     "будут",
+     "будет",
+     "будем"
+    ],
+    "de": "Die Kinder werden Zeichentrickfilme schauen.",
+    "en": "The kids will watch cartoons.",
+    "warum_de": "*они* → *будут*.",
+    "warum_en": "*они* → *будут*."
+   },
+   {
+    "satz": "Вы ___ чай или кофе?",
+    "loesung": "будете",
+    "optionen": [
+     "будете",
+     "будешь",
+     "будут"
+    ],
+    "de": "Möchten Sie Tee oder Kaffee?",
+    "en": "Will you have tea or coffee?",
+    "warum_de": "*вы* → *будете*. Sehr üblich beim Anbieten.",
+    "warum_en": "*вы* → *будете*. Very common when offering."
+   },
+   {
+    "satz": "Анна ___ дома вечером.",
+    "loesung": "будет",
+    "optionen": [
+     "будет",
+     "будут",
+     "есть"
+    ],
+    "de": "Anna wird abends zu Hause sein.",
+    "en": "Anna will be at home this evening.",
+    "warum_de": "*она* → *будет*; ohne Verb = „sein“.",
+    "warum_en": "*она* → *будет*; without a verb = “be”."
+   },
+   {
+    "satz": "Я буду ___ русский каждый день.",
+    "loesung": "учить",
+    "optionen": [
+     "учить",
+     "выучить",
+     "учу"
+    ],
+    "de": "Ich werde jeden Tag Russisch lernen.",
+    "en": "I’ll study Russian every day.",
+    "warum_de": "Nach *буду* nur unvollendeter Infinitiv.",
+    "warum_en": "After *буду* only an imperfective infinitive."
+   },
+   {
+    "satz": "Мы ___ ждать вас у входа.",
+    "loesung": "будем",
+    "optionen": [
+     "будем",
+     "будет",
+     "будешь"
+    ],
+    "de": "Wir warten am Eingang auf Sie.",
+    "en": "We’ll wait for you at the entrance.",
+    "warum_de": "*мы* → *будем*.",
+    "warum_en": "*мы* → *будем*."
+   },
+   {
+    "satz": "В следующем году он ___ жить в Казани.",
+    "loesung": "будет",
+    "optionen": [
+     "будет",
+     "буду",
+     "будут"
+    ],
+    "de": "Nächstes Jahr wird er in Kasan wohnen.",
+    "en": "Next year he’ll be living in Kazan.",
+    "warum_de": "*он* → *будет*.",
+    "warum_en": "*он* → *будет*."
+   },
+   {
+    "satz": "Ты ___ завтра на работе?",
+    "loesung": "будешь",
+    "optionen": [
+     "будешь",
+     "будете",
+     "был"
+    ],
+    "de": "Bist du morgen auf der Arbeit?",
+    "en": "Will you be at work tomorrow?",
+    "warum_de": "*ты* → *будешь*; ohne Verb = „sein“.",
+    "warum_en": "*ты* → *будешь*; without a verb = “be”."
+   },
+   {
+    "satz": "Они ___ играть в футбол после школы.",
+    "loesung": "будут",
+    "optionen": [
+     "будут",
+     "будем",
+     "будет"
+    ],
+    "de": "Sie werden nach der Schule Fußball spielen.",
+    "en": "They’ll play football after school.",
+    "warum_de": "*они* → *будут*.",
+    "warum_en": "*они* → *будут*."
+   },
+   {
+    "satz": "Я не ___ есть мясо.",
+    "loesung": "буду",
+    "optionen": [
+     "буду",
+     "будем",
+     "была"
+    ],
+    "de": "Ich werde kein Fleisch essen.",
+    "en": "I won’t eat meat.",
+    "warum_de": "Verneinung: *не буду*.",
+    "warum_en": "Negation: *не буду*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wie bilde ich die Zukunft auf Russisch?",
+    "Mit *буду, будешь, будет, будем, будете, будут* + unvollendetem Infinitiv. Oder mit einem vollendeten Verb in Präsensform: *Я позвоню.*"
+   ],
+   [
+    "Was ist der Unterschied zwischen „буду читать“ und „прочитаю“?",
+    "*буду читать* – ich werde lesen (Tätigkeit). *прочитаю* – ich werde es auslesen (Ergebnis)."
+   ],
+   [
+    "Was bedeutet „Вы будете …?“ im Café?",
+    "„Was möchten Sie?“ – *Вы будете чай?* heißt „Möchten Sie Tee?“"
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I form the future in Russian?",
+    "With *буду, будешь, будет, будем, будете, будут* + an imperfective infinitive. Or with a perfective verb in present-tense form: *Я позвоню.*"
+   ],
+   [
+    "What’s the difference between “буду читать” and “прочитаю”?",
+    "*буду читать* – I’ll be reading (activity). *прочитаю* – I’ll finish reading it (result)."
+   ],
+   [
+    "What does “Вы будете …?” mean in a café?",
+    "“Will you have …?” – *Вы будете чай?* means “Would you like tea?”"
+   ]
+  ]
+ },
+ {
+  "id": "imperativ-1",
+  "thema": "verben",
+  "niveau": "A2",
+  "ab_de": "2027-05-28",
+  "ab_en": "2027-05-28",
+  "slug_de": "russischer-imperativ-uebung",
+  "slug_en": "russian-imperative-exercise",
+  "stichworte_de": [
+   "Imperativ",
+   "Befehlsform"
+  ],
+  "stichworte_en": [
+   "Russian imperative",
+   "commands in Russian"
+  ],
+  "titel_de": "Der russische Imperativ – Übung mit Lösungen",
+  "titel_en": "Russian imperative – exercise with answers",
+  "kurz_titel_de": "Imperativ",
+  "kurz_titel_en": "Imperative",
+  "seitentitel_de": "Russischer Imperativ Übung mit Lösungen (A2)",
+  "seitentitel_en": "Russian Imperative Exercise with Answers (A2)",
+  "beschreibung_de": "Читай! Говорите! Садитесь!: wie du den russischen Imperativ bildest – du- und Sie-Form, mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Читай! Говорите! Садитесь!: how to form the Russian imperative – informal and formal, with 12 practice sentences and answers.",
+  "kurz_de": "Den Imperativ bildest du vom **Präsensstamm** (sie-Form ohne Endung): *чита-ют → читай!*, *говор-ят → говори!* Endet der Stamm auf Vokal → **-й**, sonst meist **-и**. Für **вы** oder höflich hängst du **-те** an: *читайте, говорите*. Wichtige Sonderformen: *дай, ешь, пей*.",
+  "kurz_en": "Form the imperative from the **present stem** (they-form minus the ending): *чита-ют → читай!*, *говор-ят → говори!* Stem ends in a vowel → **-й**, otherwise usually **-и**. For **вы** or politeness, add **-те**: *читайте, говорите*. Key special forms: *дай, ешь, пей*.",
+  "bild_titel_de": "Imperativ",
+  "bild_titel_en": "Imperative",
+  "bild_unter_de": "Mach das!",
+  "bild_unter_en": "Do it!",
+  "bild_alt_de": "Infografik: russischer Imperativ in du- und Sie-Form",
+  "bild_alt_en": "Infographic: Russian imperative, informal and formal",
+  "tafel_de": [
+   [
+    "lies!",
+    "читай! / читайте!"
+   ],
+   [
+    "sprich!",
+    "говори! / говорите!"
+   ],
+   [
+    "setz dich!",
+    "садись! / садитесь!"
+   ],
+   [
+    "gib!",
+    "дай! / дайте!"
+   ],
+   [
+    "warte!",
+    "подожди! / подождите!"
+   ],
+   [
+    "schau!",
+    "смотри! / смотрите!"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "read!",
+    "читай! / читайте!"
+   ],
+   [
+    "speak!",
+    "говори! / говорите!"
+   ],
+   [
+    "sit down!",
+    "садись! / садитесь!"
+   ],
+   [
+    "give!",
+    "дай! / дайте!"
+   ],
+   [
+    "wait!",
+    "подожди! / подождите!"
+   ],
+   [
+    "look!",
+    "смотри! / смотрите!"
+   ]
+  ],
+  "intro_de": [
+   "*Подождите!*, *Скажите, пожалуйста …*, *Дайте, пожалуйста …* – der Imperativ ist im Russischen die normale, höfliche Art, um etwas zu bitten. Mit *пожалуйста* klingt er nie grob."
+  ],
+  "intro_en": [
+   "*Подождите!*, *Скажите, пожалуйста …*, *Дайте, пожалуйста …* – in Russian the imperative is the normal, polite way to ask for something. With *пожалуйста* it never sounds rude."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "sie-Form Präsens",
+     "Stamm",
+     "ты",
+     "вы"
+    ],
+    "tabelle": [
+     [
+      "*читают*",
+      "*чита-*",
+      "*читай*",
+      "*читайте*"
+     ],
+     [
+      "*говорят*",
+      "*говор-*",
+      "*говори*",
+      "*говорите*"
+     ],
+     [
+      "*пишут*",
+      "*пиш-*",
+      "*пиши*",
+      "*пишите*"
+     ],
+     [
+      "*садятся*",
+      "*сад-*",
+      "*садись*",
+      "*садитесь*"
+     ],
+     [
+      "*дают*",
+      "—",
+      "*дай*",
+      "*дайте*"
+     ],
+     [
+      "*едят*",
+      "—",
+      "*ешь*",
+      "*ешьте*"
+     ]
+    ]
+   },
+   "Reflexive Verben bekommen *-ся* nach Konsonant und *-сь* nach Vokal: *садись, садитесь*. Für Bitten nimmt man oft den vollendeten Aspekt: *Скажите, пожалуйста, где метро?*"
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "they-form",
+     "stem",
+     "ты",
+     "вы"
+    ],
+    "tabelle": [
+     [
+      "*читают*",
+      "*чита-*",
+      "*читай*",
+      "*читайте*"
+     ],
+     [
+      "*говорят*",
+      "*говор-*",
+      "*говори*",
+      "*говорите*"
+     ],
+     [
+      "*пишут*",
+      "*пиш-*",
+      "*пиши*",
+      "*пишите*"
+     ],
+     [
+      "*садятся*",
+      "*сад-*",
+      "*садись*",
+      "*садитесь*"
+     ],
+     [
+      "*дают*",
+      "—",
+      "*дай*",
+      "*дайте*"
+     ],
+     [
+      "*едят*",
+      "—",
+      "*ешь*",
+      "*ешьте*"
+     ]
+    ]
+   },
+   "Reflexive verbs add *-ся* after a consonant and *-сь* after a vowel: *садись, садитесь*. Requests often use the perfective: *Скажите, пожалуйста, где метро?*"
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "___ этот текст! (читать, ты)",
+    "loesung": "Читай",
+    "optionen": [
+     "Читай",
+     "Читаи",
+     "Читаешь"
+    ],
+    "de": "Lies diesen Text!",
+    "en": "Read this text!",
+    "warum_de": "Stamm auf Vokal → *-й*.",
+    "warum_en": "Stem ends in a vowel → *-й*."
+   },
+   {
+    "satz": "___ медленнее, пожалуйста. (говорить, вы)",
+    "loesung": "Говорите",
+    "optionen": [
+     "Говорите",
+     "Говорийте",
+     "Говори"
+    ],
+    "de": "Sprechen Sie bitte langsamer.",
+    "en": "Please speak more slowly.",
+    "warum_de": "*говор-* + *-и* + *-те*.",
+    "warum_en": "*говор-* + *-и* + *-те*."
+   },
+   {
+    "satz": "___, пожалуйста! (садиться, вы)",
+    "loesung": "Садитесь",
+    "optionen": [
+     "Садитесь",
+     "Садитеся",
+     "Садись"
+    ],
+    "de": "Setzen Sie sich bitte!",
+    "en": "Please sit down!",
+    "warum_de": "Nach Vokal *-сь*: *садитесь*.",
+    "warum_en": "After a vowel *-сь*: *садитесь*."
+   },
+   {
+    "satz": "___ мне воды, пожалуйста. (дать, вы)",
+    "loesung": "Дайте",
+    "optionen": [
+     "Дайте",
+     "Дадите",
+     "Давайте"
+    ],
+    "de": "Geben Sie mir bitte Wasser.",
+    "en": "Please give me some water.",
+    "warum_de": "Sonderform: *дай / дайте*.",
+    "warum_en": "Special form: *дай / дайте*."
+   },
+   {
+    "satz": "___ минуточку! (подождать, вы)",
+    "loesung": "Подождите",
+    "optionen": [
+     "Подождите",
+     "Подождайте",
+     "Подожди"
+    ],
+    "de": "Warten Sie einen Moment!",
+    "en": "Wait a moment!",
+    "warum_de": "*подожд-* + *-ите*.",
+    "warum_en": "*подожд-* + *-ите*."
+   },
+   {
+    "satz": "___, какая красота! (смотреть, ты)",
+    "loesung": "Смотри",
+    "optionen": [
+     "Смотри",
+     "Смотрий",
+     "Смотришь"
+    ],
+    "de": "Schau, wie schön!",
+    "en": "Look, how beautiful!",
+    "warum_de": "*смотр-* + *-и*.",
+    "warum_en": "*смотр-* + *-и*."
+   },
+   {
+    "satz": "___ мне завтра! (позвонить, ты)",
+    "loesung": "Позвони",
+    "optionen": [
+     "Позвони",
+     "Позвоний",
+     "Позвонишь"
+    ],
+    "de": "Ruf mich morgen an!",
+    "en": "Call me tomorrow!",
+    "warum_de": "*позвон-* + *-и*.",
+    "warum_en": "*позвон-* + *-и*."
+   },
+   {
+    "satz": "___, пожалуйста, где вокзал? (сказать, вы)",
+    "loesung": "Скажите",
+    "optionen": [
+     "Скажите",
+     "Сказайте",
+     "Скажи"
+    ],
+    "de": "Sagen Sie bitte, wo der Bahnhof ist?",
+    "en": "Could you tell me where the station is?",
+    "warum_de": "*скаж-* + *-ите*; höfliche Bitte.",
+    "warum_en": "*скаж-* + *-ите*; polite request."
+   },
+   {
+    "satz": "___ суп, он горячий! (есть, ты)",
+    "loesung": "Ешь",
+    "optionen": [
+     "Ешь",
+     "Еди",
+     "Ешьте"
+    ],
+    "de": "Iss die Suppe, sie ist heiß!",
+    "en": "Eat your soup, it’s hot!",
+    "warum_de": "Sonderform: *есть → ешь*.",
+    "warum_en": "Special form: *есть → ешь*."
+   },
+   {
+    "satz": "___ сюда! (идти, ты)",
+    "loesung": "Иди",
+    "optionen": [
+     "Иди",
+     "Идь",
+     "Идёшь"
+    ],
+    "de": "Komm her!",
+    "en": "Come here!",
+    "warum_de": "*ид-* + *-и*.",
+    "warum_en": "*ид-* + *-и*."
+   },
+   {
+    "satz": "___ письмо маме! (написать, ты)",
+    "loesung": "Напиши",
+    "optionen": [
+     "Напиши",
+     "Написай",
+     "Напишь"
+    ],
+    "de": "Schreib Mama einen Brief!",
+    "en": "Write Mum a letter!",
+    "warum_de": "*напиш-* + *-и*.",
+    "warum_en": "*напиш-* + *-и*."
+   },
+   {
+    "satz": "Не ___! Всё будет хорошо. (волноваться, ты)",
+    "loesung": "волнуйся",
+    "optionen": [
+     "волнуйся",
+     "волновайся",
+     "волнуйсь"
+    ],
+    "de": "Mach dir keine Sorgen! Alles wird gut.",
+    "en": "Don’t worry! Everything will be fine.",
+    "warum_de": "*волну-ют* → *волнуй* + *-ся*.",
+    "warum_en": "*волну-ют* → *волнуй* + *-ся*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wie bilde ich den Imperativ auf Russisch?",
+    "Vom Präsensstamm: nach Vokal *-й* (*читай*), nach Konsonant meist *-и* (*говори*). Für *вы* kommt *-те* dazu."
+   ],
+   [
+    "Ist der Imperativ im Russischen unhöflich?",
+    "Nein. Mit *пожалуйста* ist *Дайте, пожалуйста …* die ganz normale höfliche Bitte."
+   ],
+   [
+    "Welcher Aspekt im Imperativ?",
+    "Für einmalige Bitten meist vollendet (*Позвоните мне*), für Einladungen und Verneinungen oft unvollendet (*Садитесь! Не волнуйтесь!*)."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I form the imperative in Russian?",
+    "From the present stem: after a vowel *-й* (*читай*), after a consonant usually *-и* (*говори*). For *вы* add *-те*."
+   ],
+   [
+    "Is the imperative rude in Russian?",
+    "No. With *пожалуйста*, *Дайте, пожалуйста …* is the normal polite request."
+   ],
+   [
+    "Which aspect in the imperative?",
+    "One-off requests usually take the perfective (*Позвоните мне*); invitations and negatives often the imperfective (*Садитесь! Не волнуйтесь!*)."
+   ]
+  ]
  }
 ]

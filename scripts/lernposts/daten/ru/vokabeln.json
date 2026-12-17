@@ -4497,5 +4497,842 @@
     "On 2 May 2027 – five weeks after Western Easter."
    ]
   ]
+ },
+ {
+  "id": "arzt",
+  "thema": "gesundheit",
+  "niveau": "A2",
+  "ab_de": "2027-05-05",
+  "ab_en": "2027-05-05",
+  "slug_de": "beim-arzt-auf-russisch",
+  "slug_en": "at-the-doctor-in-russian",
+  "stichworte_de": [
+   "beim Arzt auf Russisch",
+   "Apotheke"
+  ],
+  "stichworte_en": [
+   "at the doctor in Russian",
+   "pharmacy in Russian"
+  ],
+  "titel_de": "Beim Arzt auf Russisch – Symptome, Apotheke, Notfall",
+  "titel_en": "At the doctor in Russian – symptoms, pharmacy, emergencies",
+  "seitentitel_de": "Beim Arzt auf Russisch: Sätze & Vokabeln",
+  "seitentitel_en": "At the Doctor in Russian: Phrases and Vocabulary",
+  "beschreibung_de": "У меня болит голова: die wichtigsten russischen Sätze für Arzt, Apotheke und Notfall – mit Beispielsätzen und der Notrufnummer.",
+  "beschreibung_en": "У меня болит голова: the key Russian phrases for the doctor, pharmacy and emergencies – with example sentences and the emergency number.",
+  "kurz_de": "Schmerzen beschreibst du mit **У меня болит …** (Mir tut … weh): *У меня болит голова.* Bei mehreren Körperteilen: **У меня болят ноги.** Fieber: *У меня температура.* In der Apotheke (*аптека*) sagst du: **Дайте, пожалуйста, что-нибудь от …** (… etwas gegen …). Notruf: **112**.",
+  "kurz_en": "Describe pain with **У меня болит …** (My … hurts): *У меня болит голова.* For plurals: **У меня болят ноги.** Fever: *У меня температура.* At the pharmacy (*аптека*) say **Дайте, пожалуйста, что-нибудь от …** (… something for …). Emergency: **112**.",
+  "bild_titel_de": "Beim Arzt auf Russisch",
+  "bild_titel_en": "At the doctor in Russian",
+  "bild_unter_de": "Что у вас болит?",
+  "bild_unter_en": "Что у вас болит?",
+  "bild_alt_de": "Infografik: russische Sätze für Arzt und Apotheke",
+  "bild_alt_en": "Infographic: Russian phrases for the doctor and pharmacy",
+  "intro_de": [
+   "Niemand will auf Reisen zum Arzt. Aber wenn es passiert, helfen ein paar sichere Sätze enorm. In Russland ist die Apotheke oft die erste Anlaufstelle – viele Mittel gibt es dort ohne Rezept."
+  ],
+  "intro_en": [
+   "Nobody wants to see a doctor while travelling. But if it happens, a few confident phrases help enormously. In Russia the pharmacy is often the first stop – many remedies are available without a prescription."
+  ],
+  "gruppen": [
+   {
+    "de": "Symptome",
+    "en": "Symptoms",
+    "woerter": [
+     [
+      "У меня болит …",
+      "Mir tut … weh",
+      "My … hurts",
+      "У меня болит горло.",
+      "Ich habe Halsschmerzen.",
+      "I have a sore throat."
+     ],
+     [
+      "У меня болят …",
+      "Mir tun … weh",
+      "My … hurt",
+      "У меня болят уши.",
+      "Ich habe Ohrenschmerzen.",
+      "My ears hurt."
+     ],
+     [
+      "температура",
+      "das Fieber",
+      "temperature, fever",
+      "У ребёнка высокая температура.",
+      "Das Kind hat hohes Fieber.",
+      "The child has a high temperature."
+     ],
+     [
+      "кашель",
+      "der Husten",
+      "the cough",
+      "У меня кашель уже три дня.",
+      "Ich habe seit drei Tagen Husten.",
+      "I’ve had a cough for three days."
+     ],
+     [
+      "насморк",
+      "der Schnupfen",
+      "a runny nose",
+      "У меня насморк.",
+      "Ich habe Schnupfen.",
+      "I have a runny nose."
+     ],
+     [
+      "простуда",
+      "die Erkältung",
+      "a cold",
+      "Кажется, у меня простуда.",
+      "Ich glaube, ich bin erkältet.",
+      "I think I’ve got a cold."
+     ],
+     [
+      "аллергия",
+      "die Allergie",
+      "the allergy",
+      "У меня аллергия на пенициллин.",
+      "Ich bin allergisch gegen Penicillin.",
+      "I’m allergic to penicillin."
+     ]
+    ]
+   },
+   {
+    "de": "Arzt und Apotheke",
+    "en": "Doctor and pharmacy",
+    "woerter": [
+     [
+      "врач",
+      "der Arzt, die Ärztin",
+      "the doctor",
+      "Мне нужен врач.",
+      "Ich brauche einen Arzt.",
+      "I need a doctor."
+     ],
+     [
+      "поликлиника",
+      "die Ambulanz, das Ärztehaus",
+      "the clinic",
+      "Поликлиника работает до восьми.",
+      "Das Ärztehaus hat bis acht geöffnet.",
+      "The clinic is open until eight."
+     ],
+     [
+      "скорая помощь",
+      "der Rettungswagen",
+      "the ambulance",
+      "Вызовите скорую помощь!",
+      "Rufen Sie einen Krankenwagen!",
+      "Call an ambulance!"
+     ],
+     [
+      "аптека",
+      "die Apotheke",
+      "the pharmacy",
+      "Где ближайшая аптека?",
+      "Wo ist die nächste Apotheke?",
+      "Where’s the nearest pharmacy?"
+     ],
+     [
+      "рецепт",
+      "das Rezept",
+      "the prescription",
+      "Это лекарство без рецепта?",
+      "Gibt es dieses Medikament ohne Rezept?",
+      "Is this medicine available without a prescription?"
+     ],
+     [
+      "лекарство",
+      "das Medikament",
+      "the medicine",
+      "Принимайте лекарство три раза в день.",
+      "Nehmen Sie das Medikament dreimal täglich.",
+      "Take the medicine three times a day."
+     ],
+     [
+      "что-нибудь от …",
+      "etwas gegen …",
+      "something for …",
+      "Дайте что-нибудь от головной боли.",
+      "Geben Sie mir etwas gegen Kopfschmerzen.",
+      "Give me something for a headache."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*У меня болит* funktioniert wie *у меня есть*: Der Körperteil ist das Subjekt. Darum *болит* bei einem (*голова*) und *болят* bei mehreren (*ноги*).",
+   {
+    "kasten": [
+     "Notruf in Russland vom Handy: **112**. Krankenwagen direkt: **103**."
+    ]
+   },
+   "„Gegen“ heißt bei Medikamenten *от* + Genitiv: *от кашля, от головной боли, от температуры*."
+  ],
+  "merk_en": [
+   "*У меня болит* works like *у меня есть*: the body part is the subject. So *болит* for one (*голова*) and *болят* for several (*ноги*).",
+   {
+    "kasten": [
+     "Emergency number in Russia from a mobile: **112**. Ambulance directly: **103**."
+    ]
+   },
+   "“For” with medicine is *от* + genitive: *от кашля, от головной боли, от температуры*."
+  ],
+  "faq_de": [
+   [
+    "Wie sage ich auf Russisch „Ich habe Kopfschmerzen“?",
+    "*У меня болит голова.* Mehrere Körperteile: *У меня болят ноги.*"
+   ],
+   [
+    "Was ist die Notrufnummer in Russland?",
+    "*112* vom Handy, für den Krankenwagen direkt *103*."
+   ],
+   [
+    "Wie frage ich in der Apotheke nach einem Mittel?",
+    "*Дайте, пожалуйста, что-нибудь от …* + Genitiv, etwa *от кашля* (gegen Husten)."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I say “I have a headache” in Russian?",
+    "*У меня болит голова.* Several body parts: *У меня болят ноги.*"
+   ],
+   [
+    "What’s the emergency number in Russia?",
+    "*112* from a mobile; for an ambulance directly, *103*."
+   ],
+   [
+    "How do I ask for a remedy at the pharmacy?",
+    "*Дайте, пожалуйста, что-нибудь от …* + genitive, e.g. *от кашля* (for a cough)."
+   ]
+  ]
+ },
+ {
+  "id": "hobbys",
+  "thema": "freizeit",
+  "niveau": "A1",
+  "ab_de": "2027-05-12",
+  "ab_en": "2027-05-12",
+  "slug_de": "hobbys-auf-russisch",
+  "slug_en": "hobbies-in-russian",
+  "stichworte_de": [
+   "Hobbys auf Russisch",
+   "Freizeit"
+  ],
+  "stichworte_en": [
+   "hobbies in Russian",
+   "free time in Russian"
+  ],
+  "titel_de": "Hobbys auf Russisch – über Freizeit sprechen",
+  "titel_en": "Hobbies in Russian – talking about your free time",
+  "seitentitel_de": "Hobbys auf Russisch: Vokabeln & Sätze",
+  "seitentitel_en": "Hobbies in Russian: Vocabulary and Phrases",
+  "beschreibung_de": "Читать, готовить, путешествовать: die wichtigsten Hobbys auf Russisch mit Beispielsätzen – und wie du fragst und erzählst, was du in deiner Freizeit machst.",
+  "beschreibung_en": "Читать, готовить, путешествовать: the most common hobbies in Russian with example sentences – plus how to ask and talk about your free time.",
+  "kurz_de": "Nach Hobbys fragst du mit **Что ты делаешь в свободное время?** Antworten kannst du mit **Я люблю + Infinitiv** (*Я люблю читать*) oder **Мне нравится + Infinitiv**. Häufige Hobbys: *читать, готовить, путешествовать, танцевать, рисовать, фотографировать, играть на гитаре*.",
+  "kurz_en": "Ask about hobbies with **Что ты делаешь в свободное время?** Answer with **Я люблю + infinitive** (*Я люблю читать*) or **Мне нравится + infinitive**. Common hobbies: *читать, готовить, путешествовать, танцевать, рисовать, фотографировать, играть на гитаре*.",
+  "bild_titel_de": "Hobbys auf Russisch",
+  "bild_titel_en": "Hobbies in Russian",
+  "bild_unter_de": "Свободное время",
+  "bild_unter_en": "Свободное время",
+  "bild_alt_de": "Infografik: russische Wörter für Hobbys und Freizeit",
+  "bild_alt_en": "Infographic: Russian words for hobbies and free time",
+  "intro_de": [
+   "Nach Name, Herkunft und Beruf kommt fast immer die Frage nach der Freizeit. Mit diesen Wörtern erzählst du, was dir Spaß macht – und hältst das Gespräch am Laufen."
+  ],
+  "intro_en": [
+   "After your name, where you’re from and what you do, the next question is usually about free time. These words let you talk about what you enjoy – and keep the conversation going."
+  ],
+  "gruppen": [
+   {
+    "de": "Fragen und Antworten",
+    "en": "Questions and answers",
+    "woerter": [
+     [
+      "свободное время",
+      "die Freizeit",
+      "free time",
+      "Что ты делаешь в свободное время?",
+      "Was machst du in deiner Freizeit?",
+      "What do you do in your free time?"
+     ],
+     [
+      "хобби",
+      "das Hobby",
+      "the hobby",
+      "Моё хобби – фотография.",
+      "Mein Hobby ist Fotografie.",
+      "My hobby is photography."
+     ],
+     [
+      "я люблю + Infinitiv",
+      "ich … gern",
+      "I love + -ing",
+      "Я очень люблю читать.",
+      "Ich lese sehr gern.",
+      "I really love reading."
+     ],
+     [
+      "по выходным",
+      "am Wochenende",
+      "at weekends",
+      "По выходным я встречаюсь с друзьями.",
+      "Am Wochenende treffe ich mich mit Freunden.",
+      "At weekends I meet up with friends."
+     ]
+    ]
+   },
+   {
+    "de": "Hobbys",
+    "en": "Hobbies",
+    "woerter": [
+     [
+      "читать",
+      "lesen",
+      "to read",
+      "Я читаю одну книгу в месяц.",
+      "Ich lese ein Buch pro Monat.",
+      "I read one book a month."
+     ],
+     [
+      "готовить",
+      "kochen",
+      "to cook",
+      "Папа хорошо готовит.",
+      "Papa kocht gut.",
+      "Dad’s a good cook."
+     ],
+     [
+      "путешествовать",
+      "reisen",
+      "to travel",
+      "Мы любим путешествовать.",
+      "Wir reisen gern.",
+      "We love travelling."
+     ],
+     [
+      "танцевать",
+      "tanzen",
+      "to dance",
+      "Она танцует в студии.",
+      "Sie tanzt in einem Studio.",
+      "She dances at a studio."
+     ],
+     [
+      "рисовать",
+      "malen, zeichnen",
+      "to draw, paint",
+      "Дети любят рисовать.",
+      "Kinder malen gern.",
+      "Children love drawing."
+     ],
+     [
+      "фотографировать",
+      "fotografieren",
+      "to take photos",
+      "Я фотографирую природу.",
+      "Ich fotografiere die Natur.",
+      "I photograph nature."
+     ],
+     [
+      "играть на гитаре",
+      "Gitarre spielen",
+      "to play the guitar",
+      "Мой брат играет на гитаре.",
+      "Mein Bruder spielt Gitarre.",
+      "My brother plays the guitar."
+     ],
+     [
+      "играть в шахматы",
+      "Schach spielen",
+      "to play chess",
+      "Дедушка играет в шахматы.",
+      "Opa spielt Schach.",
+      "Grandpa plays chess."
+     ],
+     [
+      "смотреть сериалы",
+      "Serien schauen",
+      "to watch series",
+      "Вечером я смотрю сериалы.",
+      "Abends schaue ich Serien.",
+      "In the evening I watch series."
+     ],
+     [
+      "гулять",
+      "spazieren gehen",
+      "to go for a walk",
+      "Мы гуляем в парке.",
+      "Wir gehen im Park spazieren.",
+      "We go for walks in the park."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "„Spielen“ hat im Russischen zwei Konstruktionen: **играть в** + Akkusativ für Spiele und Sport (*играть в шахматы, в футбол*), **играть на** + Präpositiv für Instrumente (*играть на гитаре, на пианино*).",
+   {
+    "kasten": [
+     "*Я люблю читать* ist im Russischen ganz normal für „Ich lese gern“ – *любить* ist bei Tätigkeiten kein großes Wort."
+    ]
+   },
+   "*хобби* ist unveränderlich und sächlich: *моё хобби, о моём хобби*."
+  ],
+  "merk_en": [
+   "“Play” has two constructions in Russian: **играть в** + accusative for games and sports (*играть в шахматы, в футбол*), **играть на** + prepositional for instruments (*играть на гитаре, на пианино*).",
+   {
+    "kasten": [
+     "*Я люблю читать* is completely normal for “I like reading” – with activities *любить* isn’t a big word."
+    ]
+   },
+   "*хобби* never changes and is neuter: *моё хобби, о моём хобби*."
+  ],
+  "faq_de": [
+   [
+    "Wie frage ich auf Russisch nach Hobbys?",
+    "*Что ты делаешь в свободное время?* oder *Какое у тебя хобби?*"
+   ],
+   [
+    "Heißt es „играть в гитару“?",
+    "Nein: Instrumente mit *на* + Präpositiv: *играть на гитаре*. *в* + Akkusativ steht bei Spielen: *играть в футбол*."
+   ],
+   [
+    "Was ist der Unterschied zwischen люблю und нравится?",
+    "Beides passt bei Hobbys: *Я люблю читать* (ich lese gern), *Мне нравится читать* (mir gefällt das Lesen). *люблю* klingt etwas stärker."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I ask about hobbies in Russian?",
+    "*Что ты делаешь в свободное время?* or *Какое у тебя хобби?*"
+   ],
+   [
+    "Is it “играть в гитару”?",
+    "No: instruments take *на* + prepositional: *играть на гитаре*. *в* + accusative is for games: *играть в футбол*."
+   ],
+   [
+    "What’s the difference between люблю and нравится?",
+    "Both work for hobbies: *Я люблю читать* (I love reading), *Мне нравится читать* (I like reading). *люблю* is a bit stronger."
+   ]
+  ]
+ },
+ {
+  "id": "sport",
+  "thema": "freizeit",
+  "niveau": "A1",
+  "ab_de": "2027-05-19",
+  "ab_en": "2027-05-19",
+  "slug_de": "sport-auf-russisch",
+  "slug_en": "sports-in-russian",
+  "stichworte_de": [
+   "Sport auf Russisch",
+   "Sportarten"
+  ],
+  "stichworte_en": [
+   "sports in Russian"
+  ],
+  "titel_de": "Sport auf Russisch – Sportarten, Fußball, Eishockey",
+  "titel_en": "Sports in Russian – sports, football and ice hockey",
+  "seitentitel_de": "Sport auf Russisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Sports in Russian: Vocabulary with Examples",
+  "beschreibung_de": "Футбол, хоккей, плавание: Sportarten auf Russisch mit Beispielsätzen – plus die wichtigsten Wörter rund um Spiel, Mannschaft und Fitnessstudio.",
+  "beschreibung_en": "Футбол, хоккей, плавание: sports in Russian with example sentences – plus the key words for matches, teams and the gym.",
+  "kurz_de": "Sport treiben heißt **заниматься спортом**. Spiele: **играть в** + Akkusativ: *играть в футбол, в хоккей, в теннис*. Andere Sportarten mit **заниматься** + Instrumental: *заниматься йогой, плаванием*. Ins Fitnessstudio: **ходить в спортзал**.",
+  "kurz_en": "Doing sport is **заниматься спортом**. Games: **играть в** + accusative: *играть в футбол, в хоккей, в теннис*. Other sports use **заниматься** + instrumental: *заниматься йогой, плаванием*. Going to the gym: **ходить в спортзал**.",
+  "bild_titel_de": "Sport auf Russisch",
+  "bild_titel_en": "Sports in Russian",
+  "bild_unter_de": "Спорт",
+  "bild_unter_en": "Спорт",
+  "bild_alt_de": "Infografik: russische Wörter für Sportarten",
+  "bild_alt_en": "Infographic: Russian words for sports",
+  "intro_de": [
+   "Eishockey, Fußball, Schach – in Russland wird über Sport leidenschaftlich diskutiert. Mit diesen Wörtern redest du mit und erzählst, wie du selbst fit bleibst."
+  ],
+  "intro_en": [
+   "Ice hockey, football, chess – Russians talk about sport with passion. These words let you join in and talk about how you stay fit."
+  ],
+  "gruppen": [
+   {
+    "de": "Sportarten",
+    "en": "Sports",
+    "woerter": [
+     [
+      "заниматься спортом",
+      "Sport treiben",
+      "to do sport",
+      "Ты занимаешься спортом?",
+      "Treibst du Sport?",
+      "Do you do any sport?"
+     ],
+     [
+      "футбол",
+      "der Fußball",
+      "football",
+      "Мы играем в футбол по субботам.",
+      "Samstags spielen wir Fußball.",
+      "We play football on Saturdays."
+     ],
+     [
+      "хоккей",
+      "das Eishockey",
+      "ice hockey",
+      "Хоккей – очень популярный спорт.",
+      "Eishockey ist ein sehr beliebter Sport.",
+      "Ice hockey is a very popular sport."
+     ],
+     [
+      "теннис",
+      "das Tennis",
+      "tennis",
+      "Давай сыграем в теннис!",
+      "Lass uns Tennis spielen!",
+      "Let’s play tennis!"
+     ],
+     [
+      "плавание",
+      "das Schwimmen",
+      "swimming",
+      "Я занимаюсь плаванием.",
+      "Ich gehe schwimmen (als Sport).",
+      "I do swimming."
+     ],
+     [
+      "бегать",
+      "laufen, joggen",
+      "to run",
+      "Утром я бегаю в парке.",
+      "Morgens jogge ich im Park.",
+      "In the morning I run in the park."
+     ],
+     [
+      "кататься на лыжах",
+      "Ski fahren",
+      "to ski",
+      "Зимой мы катаемся на лыжах.",
+      "Im Winter fahren wir Ski.",
+      "In winter we go skiing."
+     ],
+     [
+      "йога",
+      "das Yoga",
+      "yoga",
+      "Мама занимается йогой.",
+      "Mama macht Yoga.",
+      "Mum does yoga."
+     ]
+    ]
+   },
+   {
+    "de": "Spiel und Training",
+    "en": "Matches and training",
+    "woerter": [
+     [
+      "матч",
+      "das Spiel",
+      "the match",
+      "Во сколько начинается матч?",
+      "Um wie viel Uhr fängt das Spiel an?",
+      "What time does the match start?"
+     ],
+     [
+      "команда",
+      "die Mannschaft",
+      "the team",
+      "За какую команду ты болеешь?",
+      "Für welche Mannschaft bist du?",
+      "Which team do you support?"
+     ],
+     [
+      "болеть за",
+      "Fan sein von",
+      "to support",
+      "Я болею за «Спартак».",
+      "Ich bin Fan von Spartak.",
+      "I support Spartak."
+     ],
+     [
+      "выиграть / проиграть",
+      "gewinnen / verlieren",
+      "to win / to lose",
+      "Наши выиграли два – один!",
+      "Unsere haben zwei zu eins gewonnen!",
+      "Our team won two-one!"
+     ],
+     [
+      "спортзал",
+      "das Fitnessstudio",
+      "the gym",
+      "Я хожу в спортзал три раза в неделю.",
+      "Ich gehe dreimal pro Woche ins Fitnessstudio.",
+      "I go to the gym three times a week."
+     ],
+     [
+      "тренироваться",
+      "trainieren",
+      "to train",
+      "Он тренируется каждый день.",
+      "Er trainiert jeden Tag.",
+      "He trains every day."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*болеть* hat zwei Bedeutungen: *болеть за команду* – Fan einer Mannschaft sein, und *болеть* – krank sein. Ein Fan heißt darum *болельщик*.",
+   {
+    "kasten": [
+     "Sport „machen“ heißt *заниматься* + Instrumental: *заниматься спортом, йогой, плаванием, теннисом*."
+    ]
+   },
+   "Bei Wintersport: *кататься на лыжах* (Ski fahren), *кататься на коньках* (Schlittschuh laufen)."
+  ],
+  "merk_en": [
+   "*болеть* has two meanings: *болеть за команду* – to support a team, and *болеть* – to be ill. A fan is therefore a *болельщик*.",
+   {
+    "kasten": [
+     "“Doing” a sport is *заниматься* + instrumental: *заниматься спортом, йогой, плаванием, теннисом*."
+    ]
+   },
+   "For winter sports: *кататься на лыжах* (to ski), *кататься на коньках* (to ice-skate)."
+  ],
+  "faq_de": [
+   [
+    "Wie sagt man „Sport treiben“ auf Russisch?",
+    "*заниматься спортом* – mit dem Instrumental *спортом*."
+   ],
+   [
+    "Was heißt „болеть за команду“?",
+    "Fan einer Mannschaft sein: *Я болею за «Зенит».* – Ich bin Zenit-Fan."
+   ],
+   [
+    "Heißt es „играть футбол“?",
+    "Nein, mit *в* + Akkusativ: *играть в футбол, в хоккей, в шахматы*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do you say “do sport” in Russian?",
+    "*заниматься спортом* – with the instrumental *спортом*."
+   ],
+   [
+    "What does “болеть за команду” mean?",
+    "To support a team: *Я болею за «Зенит».* – I’m a Zenit fan."
+   ],
+   [
+    "Is it “играть футбол”?",
+    "No, with *в* + accusative: *играть в футбол, в хоккей, в шахматы*."
+   ]
+  ]
+ },
+ {
+  "id": "datscha",
+  "thema": "alltag",
+  "niveau": "A2",
+  "ab_de": "2027-05-26",
+  "ab_en": "2027-05-26",
+  "slug_de": "auf-der-datscha-russisch",
+  "slug_en": "at-the-dacha-in-russian",
+  "stichworte_de": [
+   "Datscha",
+   "auf der Datscha",
+   "Garten auf Russisch"
+  ],
+  "stichworte_en": [
+   "dacha",
+   "Russian dacha",
+   "garden in Russian"
+  ],
+  "titel_de": "Auf der Datscha – Garten, Grillen und Sommer auf Russisch",
+  "titel_en": "At the dacha – garden, barbecues and summer in Russian",
+  "seitentitel_de": "Auf der Datscha: russische Vokabeln für Garten und Sommer",
+  "seitentitel_en": "At the Dacha: Russian Vocabulary for Garden and Summer",
+  "beschreibung_de": "Дача, огород, шашлыки, баня: die wichtigsten Wörter rund um das russische Sommerhaus – mit Beispielsätzen und ein bisschen Kulturwissen.",
+  "beschreibung_en": "Дача, огород, шашлыки, баня: the key words for the Russian summer house – with example sentences and a little cultural background.",
+  "kurz_de": "Die **дача** ist das Sommerhaus mit Garten vor der Stadt. Dort gibt es den **огород** (Gemüsegarten), man grillt **шашлыки** und geht in die **баня** (Sauna). Man fährt **на дачу** und ist **на даче** – immer mit *на*.",
+  "kurz_en": "The **дача** is a summer house with a garden outside the city. It has an **огород** (vegetable patch), people grill **шашлыки** and go to the **баня** (sauna). You go **на дачу** and you’re **на даче** – always with *на*.",
+  "bild_titel_de": "Auf der Datscha",
+  "bild_titel_en": "At the dacha",
+  "bild_unter_de": "На даче",
+  "bild_unter_en": "На даче",
+  "bild_alt_de": "Infografik: russische Wörter rund um die Datscha",
+  "bild_alt_en": "Infographic: Russian words for the dacha",
+  "intro_de": [
+   "Sobald der Schnee geschmolzen ist, fahren Millionen Russen am Wochenende auf die Datscha: Beete umgraben, Gurken pflanzen, abends Schaschlik und Sauna. Wer diese Wörter kennt, versteht ein Stück russischen Alltag."
+  ],
+  "intro_en": [
+   "As soon as the snow melts, millions of Russians head to the dacha at weekends: digging beds, planting cucumbers, then shashlik and sauna in the evening. Know these words and you understand a slice of Russian life."
+  ],
+  "gruppen": [
+   {
+    "de": "Haus und Garten",
+    "en": "House and garden",
+    "woerter": [
+     [
+      "дача",
+      "die Datscha, das Sommerhaus",
+      "the dacha",
+      "В субботу мы едем на дачу.",
+      "Am Samstag fahren wir auf die Datscha.",
+      "On Saturday we’re going to the dacha."
+     ],
+     [
+      "огород",
+      "der Gemüsegarten",
+      "the vegetable patch",
+      "На огороде растут огурцы.",
+      "Im Gemüsegarten wachsen Gurken.",
+      "Cucumbers grow in the vegetable patch."
+     ],
+     [
+      "сад",
+      "der Garten (Obst)",
+      "the garden, orchard",
+      "В саду цветут яблони.",
+      "Im Garten blühen die Apfelbäume.",
+      "The apple trees are blossoming in the garden."
+     ],
+     [
+      "грядка",
+      "das Beet",
+      "the bed (garden)",
+      "Бабушка копает грядки.",
+      "Oma gräbt die Beete um.",
+      "Grandma is digging the beds."
+     ],
+     [
+      "сажать",
+      "pflanzen",
+      "to plant",
+      "В мае сажают картошку.",
+      "Im Mai pflanzt man Kartoffeln.",
+      "Potatoes are planted in May."
+     ],
+     [
+      "поливать",
+      "gießen",
+      "to water",
+      "Вечером надо поливать помидоры.",
+      "Abends muss man die Tomaten gießen.",
+      "The tomatoes need watering in the evening."
+     ],
+     [
+      "урожай",
+      "die Ernte",
+      "the harvest",
+      "В этом году хороший урожай.",
+      "Dieses Jahr ist die Ernte gut.",
+      "This year’s harvest is good."
+     ]
+    ]
+   },
+   {
+    "de": "Sommer auf dem Land",
+    "en": "Summer in the country",
+    "woerter": [
+     [
+      "шашлыки",
+      "das Schaschlik, das Grillen",
+      "shashlik, barbecue",
+      "Поехали на шашлыки!",
+      "Lass uns grillen fahren!",
+      "Let’s go for a barbecue!"
+     ],
+     [
+      "мангал",
+      "der Grill",
+      "the barbecue grill",
+      "Папа разжигает мангал.",
+      "Papa macht den Grill an.",
+      "Dad is lighting the grill."
+     ],
+     [
+      "баня",
+      "die Banja (russische Sauna)",
+      "the banya (sauna)",
+      "После работы в огороде – баня.",
+      "Nach der Gartenarbeit geht’s in die Banja.",
+      "After the gardening – the banya."
+     ],
+     [
+      "комары",
+      "die Mücken",
+      "the mosquitoes",
+      "Вечером много комаров.",
+      "Abends gibt es viele Mücken.",
+      "There are lots of mosquitoes in the evening."
+     ],
+     [
+      "речка",
+      "das Flüsschen",
+      "the little river",
+      "Дети купаются в речке.",
+      "Die Kinder baden im Fluss.",
+      "The children are swimming in the river."
+     ],
+     [
+      "собирать грибы",
+      "Pilze sammeln",
+      "to pick mushrooms",
+      "В августе мы собираем грибы.",
+      "Im August sammeln wir Pilze.",
+      "In August we go mushroom picking."
+     ],
+     [
+      "электричка",
+      "der Vorortzug",
+      "the suburban train",
+      "На дачу мы ездим на электричке.",
+      "Zur Datscha fahren wir mit dem Vorortzug.",
+      "We take the suburban train to the dacha."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*дача* steht immer mit *на*: *ехать на дачу* (wohin?), *быть на даче* (wo?), *вернуться с дачи* (woher?).",
+   {
+    "kasten": [
+     "Der Gemüsegarten (*огород*) ist für viele Familien wichtig: Gurken, Tomaten und Kartoffeln von der Datscha werden eingelegt und reichen bis in den Winter."
+    ]
+   },
+   "*шашлыки* steht meist im Plural und bedeutet sowohl das Fleisch als auch den Grillausflug: *поехать на шашлыки*."
+  ],
+  "merk_en": [
+   "*дача* always takes *на*: *ехать на дачу* (where to?), *быть на даче* (where?), *вернуться с дачи* (where from?).",
+   {
+    "kasten": [
+     "The vegetable patch (*огород*) matters to many families: cucumbers, tomatoes and potatoes from the dacha are pickled and last into winter."
+    ]
+   },
+   "*шашлыки* is usually plural and means both the meat and the barbecue outing: *поехать на шашлыки*."
+  ],
+  "faq_de": [
+   [
+    "Was ist eine Datscha?",
+    "Ein Sommerhaus mit Garten außerhalb der Stadt – von der einfachen Holzhütte bis zum großen Landhaus. Viele Russen verbringen dort Wochenenden und Ferien."
+   ],
+   [
+    "Heißt es „в дачу“ oder „на дачу“?",
+    "Immer *на*: *на дачу, на даче, с дачи*."
+   ],
+   [
+    "Was ist eine Banja?",
+    "Die russische Sauna mit feuchter Hitze. Dazu gehören Birkenzweige (*веник*) und danach Tee."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What is a dacha?",
+    "A summer house with a garden outside the city – from a simple wooden hut to a large country house. Many Russians spend weekends and holidays there."
+   ],
+   [
+    "Is it “в дачу” or “на дачу”?",
+    "Always *на*: *на дачу, на даче, с дачи*."
+   ],
+   [
+    "What’s a banya?",
+    "The Russian sauna with moist heat, birch switches (*веник*) and tea afterwards."
+   ]
+  ]
  }
 ]

@@ -1946,4 +1946,712 @@ export const RATGEBER_2027 = [
       "russisch-lernen-fuer-anfaenger"
     ]
   },
+  // ============================================================ Mai
+  {
+    "slug": "russische-verben-konjugieren",
+    "ab": "2027-05-03",
+    "datum": "2027-05-03",
+    "cluster": "grammatik",
+    "stichworte": [
+      "Konjugation",
+      "e-Konjugation",
+      "i-Konjugation"
+    ],
+    "emoji": "🔤",
+    "lesezeit": 8,
+    "seitentitel": "Russische Verben konjugieren: Die zwei Muster",
+    "titel": "Russische Verben konjugieren – die zwei Muster, die fast alles abdecken",
+    "beschreibung": "Russische Konjugation einfach erklärt: e-Konjugation und i-Konjugation im Präsens, die Vergangenheit mit nur vier Endungen und die wichtigsten unregelmäßigen Verben.",
+    "anreisser": "Wer zum ersten Mal *я читаю, ты читаешь, он читает* sieht, denkt an endlose Tabellen. Dabei folgen fast alle russischen Verben einem von nur zwei Mustern. Und die Vergangenheit ist sogar einfacher als im Deutschen.",
+    "abschnitte": [
+      {
+        "h2": "Die zwei Muster im Präsens",
+        "inhalt": [
+          "Russische Verben gehören fast alle zur **e-Konjugation** (Typ *читать*) oder zur **i-Konjugation** (Typ *говорить*). Erkennen kannst du sie oft an der Endung des Infinitivs: *-ать, -ять* meist e-Konjugation, *-ить* meist i-Konjugation.",
+          {
+            "kopf": [
+              "",
+              "e-Konjugation: читать",
+              "i-Konjugation: говорить"
+            ],
+            "tabelle": [
+              [
+                "я",
+                "*читаю*",
+                "*говорю*"
+              ],
+              [
+                "ты",
+                "*читаешь*",
+                "*говоришь*"
+              ],
+              [
+                "он / она",
+                "*читает*",
+                "*говорит*"
+              ],
+              [
+                "мы",
+                "*читаем*",
+                "*говорим*"
+              ],
+              [
+                "вы",
+                "*читаете*",
+                "*говорите*"
+              ],
+              [
+                "они",
+                "*читают*",
+                "*говорят*"
+              ]
+            ]
+          },
+          {
+            "kasten": [
+              "Merke dir die ты-Form: Sie verrät das Muster. *-ешь* → e-Konjugation, *-ишь* → i-Konjugation. Daraus ergeben sich alle anderen Formen."
+            ],
+            "titel": "Der Trick"
+          }
+        ]
+      },
+      {
+        "h2": "Stammwechsel in der ich-Form",
+        "inhalt": [
+          "Bei vielen i-Verben ändert sich in der ich-Form der letzte Konsonant: *ходить → хожу*, *видеть → вижу*, *любить → люблю*, *сидеть → сижу*. Die anderen Formen bleiben regelmäßig: *ходишь, ходит*.",
+          "Üben kannst du beide Muster in den Übungen zur [Konjugation](/uebungen/russische-verben-konjugation-uebung/) und zu den [Verben auf -ить](/uebungen/russische-verben-auf-it-uebung/)."
+        ]
+      },
+      {
+        "h2": "Die Vergangenheit: nur vier Endungen",
+        "inhalt": [
+          "Für die Vergangenheit nimmst du den Infinitiv ohne *-ть* und hängst eine Endung nach Geschlecht und Zahl an – die Person spielt keine Rolle:",
+          {
+            "kopf": [
+              "",
+              "Endung",
+              "читать",
+              "говорить"
+            ],
+            "tabelle": [
+              [
+                "männlich",
+                "*-л*",
+                "*читал*",
+                "*говорил*"
+              ],
+              [
+                "weiblich",
+                "*-ла*",
+                "*читала*",
+                "*говорила*"
+              ],
+              [
+                "sächlich",
+                "*-ло*",
+                "*читало*",
+                "*говорило*"
+              ],
+              [
+                "Plural",
+                "*-ли*",
+                "*читали*",
+                "*говорили*"
+              ]
+            ]
+          },
+          "Eine Frau sagt also *я читала*, ein Mann *я читал*. Mehr dazu in der [Übung zur Vergangenheit](/uebungen/russische-vergangenheit-uebung/)."
+        ]
+      },
+      {
+        "h2": "Die wichtigsten unregelmäßigen Verben",
+        "inhalt": [
+          {
+            "kopf": [
+              "Infinitiv",
+              "я",
+              "ты",
+              "они"
+            ],
+            "tabelle": [
+              [
+                "*хотеть* (wollen)",
+                "*хочу*",
+                "*хочешь*",
+                "*хотят*"
+              ],
+              [
+                "*мочь* (können)",
+                "*могу*",
+                "*можешь*",
+                "*могут*"
+              ],
+              [
+                "*есть* (essen)",
+                "*ем*",
+                "*ешь*",
+                "*едят*"
+              ],
+              [
+                "*дать* (geben)",
+                "*дам*",
+                "*дашь*",
+                "*дадут*"
+              ],
+              [
+                "*идти* (gehen)",
+                "*иду*",
+                "*идёшь*",
+                "*идут*"
+              ],
+              [
+                "*жить* (leben)",
+                "*живу*",
+                "*живёшь*",
+                "*живут*"
+              ]
+            ]
+          },
+          "Zu *хотеть* und *мочь* gibt es eigene Übungen: [хотеть](/uebungen/russisch-hotet-uebung/) und [мочь](/uebungen/russisch-moch-uebung/)."
+        ]
+      },
+      {
+        "h2": "Die Zukunft",
+        "inhalt": [
+          "Unvollendete Verben bilden die Zukunft mit *буду* + Infinitiv: *Я буду читать.* Vollendete Verben benutzen einfach ihre Präsensform als Zukunft: *Я прочитаю.* Wann welcher Aspekt passt, erklärt [Der russische Verbaspekt](/ratgeber/russischer-verbaspekt/)."
+        ]
+      },
+      {
+        "h2": "Konjugation üben mit Davaigo",
+        "inhalt": [
+          "In Davaigo lernst du Verben in ganzen, vertonten Sätzen statt in Tabellen – erst *читать* und *говорить*, dann Schritt für Schritt die Sonderfälle. Der Vokabeltrainer fragt die Formen ab, und mit **Katja** benutzt du sie im Gespräch."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Wie viele Konjugationen gibt es im Russischen?",
+        "antwort": "Zwei Hauptmuster: die e-Konjugation (*читаешь*) und die i-Konjugation (*говоришь*), dazu eine Handvoll unregelmäßiger Verben."
+      },
+      {
+        "frage": "Woran erkenne ich die Konjugation?",
+        "antwort": "An der ты-Form: *-ешь/-ёшь* = e-Konjugation, *-ишь* = i-Konjugation. Der Infinitiv gibt oft einen Hinweis, ist aber nicht immer eindeutig."
+      },
+      {
+        "frage": "Ist die russische Vergangenheit schwer?",
+        "antwort": "Nein, sie hat nur vier Endungen (*-л, -ла, -ло, -ли*), die sich nach Geschlecht und Zahl richten, nicht nach der Person."
+      }
+    ],
+    "weiter": [
+      "russischer-verbaspekt",
+      "russische-faelle-einfach-erklaert"
+    ]
+  },
+  {
+    "slug": "russisch-niveaus-a1-bis-c2",
+    "ab": "2027-05-10",
+    "datum": "2027-05-10",
+    "cluster": "start",
+    "stichworte": [
+      "Sprachniveau",
+      "Niveaustufen",
+      "TORFL"
+    ],
+    "emoji": "📶",
+    "lesezeit": 7,
+    "seitentitel": "Russisch-Niveaus A1 bis C2: Was du wann kannst",
+    "titel": "Russisch-Niveaus A1 bis C2 – was du auf welcher Stufe kannst",
+    "beschreibung": "A1 bis C2 im Russischen: was du auf jeder Stufe kannst, welche Grammatik dazugehört, wie lange du brauchst und welche Prüfung (TRKI/TORFL) es gibt.",
+    "anreisser": "„Ich kann ein bisschen Russisch“ – das kann alles heißen. Der Gemeinsame Europäische Referenzrahmen macht es messbar: sechs Stufen von A1 bis C2. Wer weiß, wo er steht, plant sein nächstes Ziel viel gezielter.",
+    "abschnitte": [
+      {
+        "h2": "Die sechs Stufen im Überblick",
+        "inhalt": [
+          {
+            "kopf": [
+              "Niveau",
+              "Du kannst …",
+              "Zeit bei 20–30 Min./Tag"
+            ],
+            "tabelle": [
+              [
+                "A1",
+                "Kyrillisch lesen, dich vorstellen, einkaufen, einfache Fragen",
+                "2–4 Monate"
+              ],
+              [
+                "A2",
+                "über Alltag, Familie, Arbeit und Vergangenes sprechen",
+                "6–12 Monate"
+              ],
+              [
+                "B1",
+                "die meisten Alltagssituationen meistern, Meinungen begründen",
+                "1,5–2,5 Jahre"
+              ],
+              [
+                "B2",
+                "fließend mit Muttersprachlern sprechen, Serien mit Untertiteln",
+                "3–4 Jahre"
+              ],
+              [
+                "C1",
+                "Studium und Beruf auf Russisch",
+                "5+ Jahre"
+              ],
+              [
+                "C2",
+                "nahezu muttersprachlich",
+                "viele Jahre"
+              ]
+            ]
+          },
+          {
+            "kasten": [
+              "Russisch braucht für dieselbe Stufe etwa doppelt so viel Zeit wie Spanisch – vor allem wegen Fällen, Aspekt und Wortschatz. Das ist normal, kein Zeichen mangelnden Talents."
+            ],
+            "titel": "Gut zu wissen"
+          }
+        ]
+      },
+      {
+        "h2": "A1 und A2: die Grundstufe",
+        "inhalt": [
+          "Auf A1 lernst du lesen, die wichtigsten 500 Wörter, das Präsens und die ersten Fälle (Präpositiv, Akkusativ). Auf A2 kommen Vergangenheit, Zukunft, Genitiv, Dativ und Instrumental in häufigen Wendungen und der Verbaspekt dazu.",
+          "Passende Übungen: [Präpositiv mit в und на](/uebungen/praepositiv-v-na-uebung/), [Akkusativ](/uebungen/russischer-akkusativ-uebung/), [Vergangenheit](/uebungen/russische-vergangenheit-uebung/)."
+        ]
+      },
+      {
+        "h2": "B1 und B2: die Mittelstufe",
+        "inhalt": [
+          "Auf B1 sitzen alle sechs Fälle in Singular und Plural, die Bewegungsverben mit Vorsilben und der Aspekt im Alltag. B2 ist das Niveau, auf dem Gespräche locker werden und du russische Filme wirklich genießen kannst.",
+          {
+            "kasten": [
+              "Zwischen A2 und B1 liegt beim Russischen der größte Sprung – hier kommen viele Endungen zusammen. Wer dranbleibt, merkt danach, wie das System „klick“ macht."
+            ],
+            "titel": "Der große Sprung"
+          }
+        ]
+      },
+      {
+        "h2": "C1 und C2: die Oberstufe",
+        "inhalt": [
+          "C1 brauchst du für ein Studium oder anspruchsvolle Arbeit auf Russisch, C2 ist praktisch muttersprachlich."
+        ]
+      },
+      {
+        "h2": "Prüfungen: TRKI / TORFL",
+        "inhalt": [
+          {
+            "liste": [
+              "**TRKI** (*ТРКИ*, englisch TORFL): die offizielle staatliche Prüfung, Stufen von A1 (*элементарный*) bis C2.",
+              "Die Stufen heißen anders: *ТЭУ* (A1), *ТБУ* (A2), *ТРКИ-1* (B1), *ТРКИ-2* (B2), *ТРКИ-3* (C1), *ТРКИ-4* (C2).",
+              "Angeboten wird sie an Universitäten und einigen Prüfungszentren, auch außerhalb Russlands."
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Dein Niveau mit Davaigo",
+        "inhalt": [
+          "Davaigo führt dich mit Lesekurs und 180 Lektionen in zehn Modulen von den ersten Buchstaben bis in die Mittelstufe – in fester Reihenfolge, mit über 4.000 Audios. Der Lesekurs und die ersten beiden Module sind kostenlos, also ein guter Test, wo du gerade stehst."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Wie lange dauert es bis B1 in Russisch?",
+        "antwort": "Mit 20–30 Minuten täglich etwa anderthalb bis zweieinhalb Jahre, mit Intensivkurs oder Aufenthalt deutlich schneller."
+      },
+      {
+        "frage": "Welches Niveau brauche ich für die Reise?",
+        "antwort": "Solides A1 mit Lesen und den wichtigsten Sätzen reicht für die meisten Situationen, A2 macht es entspannt."
+      },
+      {
+        "frage": "Wie heißt die offizielle Russischprüfung?",
+        "antwort": "TRKI (*ТРКИ*), international TORFL. Sie hat sechs Stufen von A1 bis C2."
+      }
+    ],
+    "weiter": [
+      "russisch-lernen-fuer-anfaenger",
+      "ist-russisch-schwer"
+    ]
+  },
+  {
+    "slug": "russisch-lernen-mit-musik",
+    "ab": "2027-05-17",
+    "datum": "2027-05-17",
+    "cluster": "hoeren",
+    "stichworte": [
+      "Musik",
+      "russische Lieder",
+      "Songs"
+    ],
+    "emoji": "🎵",
+    "lesezeit": 6,
+    "seitentitel": "Russisch lernen mit Musik: So klappt es",
+    "titel": "Russisch lernen mit Musik – wie aus Liedern Wortschatz wird",
+    "beschreibung": "Mit Musik Russisch lernen: warum Lieder so gut im Kopf bleiben, wie du ein Lied in eine Lektion verwandelst und welche Musik für welches Niveau passt – von Kinderliedern bis Rock.",
+    "anreisser": "Ein Lied, das dir gefällt, hörst du freiwillig zwanzigmal. Das schafft kein Lehrbuchdialog. Mit ein paar Kniffen wird aus einem Ohrwurm Wortschatz, der bleibt – und ein Gefühl für die russische Betonung.",
+    "abschnitte": [
+      {
+        "h2": "Warum Lieder so gut funktionieren",
+        "inhalt": [
+          "Melodie und Rhythmus sind Gedächtnisstützen: Was wir singen, behalten wir besser als das, was wir lesen. Bei Russisch kommt ein Bonus dazu: In Liedern hörst du die Betonung überdeutlich, weil sie oft auf den Taktschwerpunkt fällt.",
+          {
+            "kasten": [
+              "Liedtexte sind keine Grammatikvorlage: Für Reim und Rhythmus wird Sprache gebogen, Wortstellung und Betonung können ungewöhnlich sein. Nimm Wörter und Wendungen mit, keine Regeln."
+            ],
+            "titel": "Gut zu wissen"
+          }
+        ]
+      },
+      {
+        "h2": "So wird aus einem Lied eine Lektion",
+        "inhalt": [
+          {
+            "nummern": [
+              "**Erst nur hören.** Welche Wörter erkennst du?",
+              "**Text lesen.** Suche den russischen Text und lies mit – ein gutes Training fürs Kyrillisch-Lesen.",
+              "**Fünf Ausdrücke rauspicken.** Nicht alles übersetzen.",
+              "**Mitsingen.** Erst mit Text, dann ohne – Singen ist Aussprachetraining.",
+              "**Eine Woche dranbleiben.** Am Ende verstehst du das Lied ohne Text."
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Welche Musik für welches Niveau",
+        "inhalt": [
+          {
+            "kopf": [
+              "Niveau",
+              "Probier",
+              "Warum"
+            ],
+            "tabelle": [
+              [
+                "Anfänger",
+                "Kinder- und Zeichentricklieder, etwa aus *Чебурашка* oder *Ну, погоди!*",
+                "langsam, klar, einfache Wörter, viel Wiederholung"
+              ],
+              [
+                "Grundstufe",
+                "Klassiker zum Mitsingen wie *Катюша* oder Lieder aus sowjetischen Filmen",
+                "bekannte Melodien, deutliche Aussprache"
+              ],
+              [
+                "Mittelstufe",
+                "Liedermacher wie Bulat Okudschawa, Pop und Rock der 80er und 90er",
+                "reiche Sprache, Kulturwissen dazu"
+              ],
+              [
+                "Fortgeschritten",
+                "aktueller Rap und Indie",
+                "schnell, Slang, Wortspiele"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Lieder und Wortschatz verbinden",
+        "inhalt": [
+          "Lieder handeln von denselben Dingen wie dein Kurs: Liebe, Sehnsucht, Wetter, Nacht, Sommer. Die Liste [Gefühle auf Russisch](/vokabeln/gefuehle-auf-russisch/) passt zu erstaunlich vielen Refrains, [Wetter auf Russisch](/vokabeln/wetter-auf-russisch/) zu fast allen anderen. Mehr Hörmethoden stehen in [Russisch Hörverstehen verbessern](/ratgeber/russisch-hoerverstehen-verbessern/)."
+        ]
+      },
+      {
+        "h2": "Hörtraining mit Davaigo",
+        "inhalt": [
+          "Musik ist die Kür, Davaigo die Grundlage: über 4.000 Audios von Muttersprachlern, Dialoge in natürlichem Tempo, und mit **Katja** übst du das Sprechen. So erkennst du in Liedern immer mehr Wörter wieder."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Kann man mit Musik Russisch lernen?",
+        "antwort": "Als Ergänzung sehr gut: für Wortschatz, Aussprache und Hörverstehen. Grammatik und Grundwortschatz lernst du besser strukturiert."
+      },
+      {
+        "frage": "Welche russischen Lieder sind gut für Anfänger?",
+        "antwort": "Kinder- und Zeichentricklieder und bekannte Klassiker wie *Катюша* – langsam, klar und mit einfachem Wortschatz."
+      },
+      {
+        "frage": "Soll ich Liedtexte übersetzen?",
+        "antwort": "Nicht Wort für Wort. Such dir fünf Ausdrücke aus, die dir gefallen, und lern sie mit Ton."
+      }
+    ],
+    "weiter": [
+      "russisch-hoerverstehen-verbessern",
+      "russisch-lernen-mit-serien"
+    ]
+  },
+  {
+    "slug": "russische-schreibschrift",
+    "ab": "2027-05-24",
+    "datum": "2027-05-24",
+    "cluster": "alphabet",
+    "stichworte": [
+      "Schreibschrift",
+      "Handschrift",
+      "kursiv"
+    ],
+    "emoji": "✍️",
+    "lesezeit": 7,
+    "seitentitel": "Russische Schreibschrift lesen und schreiben",
+    "titel": "Russische Schreibschrift – so liest und schreibst du kyrillische Handschrift",
+    "beschreibung": "Die russische Schreibschrift sieht anders aus als Druckschrift: welche Buchstaben sich stark unterscheiden (т, д, г, и), wie du Handschrift liest und ob du sie selbst lernen musst.",
+    "anreisser": "Du kannst Kyrillisch lesen – und dann schreibt dir jemand eine Postkarte, und du erkennst kaum ein Wort. Die russische Schreibschrift (*пропись*) hat einige Buchstaben, die völlig anders aussehen. Mit diesem Überblick knackst du sie.",
+    "abschnitte": [
+      {
+        "h2": "Warum es eine eigene Schreibschrift gibt",
+        "inhalt": [
+          "In Russland schreibt man von Hand fast immer in verbundener Schreibschrift – in der Schule, auf Formularen, in Glückwunschkarten. Auch die Kursivschrift in Büchern und manche Schilder lehnen sich daran an.",
+          {
+            "kasten": [
+              "Lerne zuerst sicher die Druckschrift lesen. Die Schreibschrift baut darauf auf – siehe [Kyrillisch lernen](/ratgeber/kyrillisch-lernen/)."
+            ],
+            "titel": "Reihenfolge"
+          }
+        ]
+      },
+      {
+        "h2": "Die Buchstaben, die sich stark unterscheiden",
+        "inhalt": [
+          {
+            "kopf": [
+              "Druck",
+              "Schreibschrift sieht aus wie …",
+              "Achtung"
+            ],
+            "tabelle": [
+              [
+                "*т*",
+                "ein lateinisches *m*",
+                "der häufigste Stolperstein"
+              ],
+              [
+                "*д*",
+                "ein *g* mit Schlaufe nach unten (oder *∂*)",
+                "zwei Varianten üblich"
+              ],
+              [
+                "*г*",
+                "ein *s* oder umgedrehtes *z*",
+                "rund statt eckig"
+              ],
+              [
+                "*и*",
+                "ein lateinisches *u*",
+                "*й* = *u* mit Bogen"
+              ],
+              [
+                "*п*",
+                "ein lateinisches *n*",
+                "nicht mit *и* verwechseln"
+              ],
+              [
+                "*л, м*",
+                "beginnen mit kleinem Haken unten",
+                "immer mit Anstrich"
+              ]
+            ]
+          },
+          "Viele Russen setzen über *т* einen Strich und unter *ш* einen Strich, um sie von *m* und *и* zu unterscheiden."
+        ]
+      },
+      {
+        "h2": "So liest du Handschrift",
+        "inhalt": [
+          {
+            "nummern": [
+              "**Kurze, bekannte Wörter suchen**: *и, в, на, не, это* – sie geben dir Ankerpunkte.",
+              "**Bogen zählen**: Bei *ш* sind es drei, bei *и* zwei, bei *т* (wie *m*) drei Bögen nach unten.",
+              "**Den Kontext nutzen**: Glückwunschkarten haben feste Formeln, etwa *С днём рождения!*",
+              "**Laut lesen**: Oft erkennt man das Wort erst am Klang."
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Musst du Schreibschrift selbst schreiben?",
+        "inhalt": [
+          "Für Reisen und Gespräche nicht. Wer aber mit Familie schreibt, in Russland lebt oder eine Prüfung ablegt, profitiert davon – und es geht schneller als Druckbuchstaben. Ein Kompromiss: Druckschrift schreiben, Schreibschrift lesen können."
+        ]
+      },
+      {
+        "h2": "Kyrillisch lernen mit Davaigo",
+        "inhalt": [
+          "Der **Lesekurs** in Davaigo bringt dir die kyrillischen Buchstaben Schritt für Schritt bei – mit Ton, Übungen und ersten Wörtern. Er ist komplett kostenlos und die beste Grundlage, um danach auch Handschrift zu entziffern."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Warum sieht das russische т in Schreibschrift wie m aus?",
+        "antwort": "Die Schreibschrift hat sich aus schnellen, verbundenen Strichen entwickelt. Das kleine *т* wird als drei Bögen geschrieben – wie ein lateinisches *m*."
+      },
+      {
+        "frage": "Muss ich russische Schreibschrift lernen?",
+        "antwort": "Lesen können ist sehr nützlich, selbst schreiben nur, wenn du viel von Hand auf Russisch schreibst."
+      },
+      {
+        "frage": "Wie lange dauert es, Schreibschrift lesen zu lernen?",
+        "antwort": "Wer Druckschrift sicher liest, braucht meist nur ein paar Tage Übung für die abweichenden Buchstaben."
+      }
+    ],
+    "weiter": [
+      "kyrillisch-lernen",
+      "russische-aussprache-betonung"
+    ]
+  },
+  {
+    "slug": "russische-namen-und-anrede",
+    "ab": "2027-05-31",
+    "datum": "2027-05-31",
+    "cluster": "motivation",
+    "stichworte": [
+      "Vatersname",
+      "Anrede",
+      "russische Vornamen"
+    ],
+    "emoji": "🪪",
+    "lesezeit": 7,
+    "seitentitel": "Russische Namen und Anrede: Vatersname & Kosenamen",
+    "titel": "Russische Namen und Anrede – Vatersname, Kosenamen, du und Sie",
+    "beschreibung": "Wie spricht man Russen richtig an? Vorname, Vatersname und Familienname erklärt, warum aus Aleksandr „Sascha“ wird, und wann du ты oder вы sagst.",
+    "anreisser": "Iwan Petrowitsch, Sascha, Mascha, Wowa: Russische Namen verwirren. Wer weiß, wie sie aufgebaut sind und wann man welche Form benutzt, macht im ersten Gespräch einen sehr guten Eindruck.",
+    "abschnitte": [
+      {
+        "h2": "Drei Teile: Vorname, Vatersname, Familienname",
+        "inhalt": [
+          "Jeder Russe hat einen **Vornamen** (*имя*), einen **Vatersnamen** (*отчество*) und einen **Familiennamen** (*фамилия*): *Анна Сергеевна Иванова* – Anna, Tochter von Sergej, aus der Familie Iwanow.",
+          {
+            "kopf": [
+              "Vater",
+              "Sohn: -ович / -евич",
+              "Tochter: -овна / -евна"
+            ],
+            "tabelle": [
+              [
+                "*Иван*",
+                "*Иванович*",
+                "*Ивановна*"
+              ],
+              [
+                "*Сергей*",
+                "*Сергеевич*",
+                "*Сергеевна*"
+              ],
+              [
+                "*Пётр*",
+                "*Петрович*",
+                "*Петровна*"
+              ],
+              [
+                "*Никита*",
+                "*Никитич*",
+                "*Никитична*"
+              ]
+            ]
+          },
+          "Auch Familiennamen haben ein Geschlecht: *Иванов* (er), *Иванова* (sie); *Толстой*, *Толстая*."
+        ]
+      },
+      {
+        "h2": "Wann sagt man Vorname + Vatersname?",
+        "inhalt": [
+          "Die Kombination *Имя + Отчество* ist die respektvolle Anrede – für Lehrer, Vorgesetzte, ältere Menschen, die Schwiegereltern. *Анна Сергеевна, скажите, пожалуйста …*",
+          {
+            "kasten": [
+              "„Herr“ und „Frau“ benutzt man im Alltag praktisch nicht. Statt *господин Иванов* sagt man *Иван Петрович*. Unter Kollegen und Jüngeren reicht oft der Vorname mit *вы*."
+            ],
+            "titel": "Kein „Herr Iwanow“"
+          }
+        ]
+      },
+      {
+        "h2": "Kosenamen: aus Aleksandr wird Sascha",
+        "inhalt": [
+          {
+            "kopf": [
+              "Vorname",
+              "Kurzform",
+              "liebevoll"
+            ],
+            "tabelle": [
+              [
+                "*Александр / Александра*",
+                "*Саша*",
+                "*Сашенька*"
+              ],
+              [
+                "*Мария*",
+                "*Маша*",
+                "*Машенька*"
+              ],
+              [
+                "*Дмитрий*",
+                "*Дима*",
+                "*Димочка*"
+              ],
+              [
+                "*Владимир*",
+                "*Вова, Володя*",
+                "*Вовочка*"
+              ],
+              [
+                "*Екатерина*",
+                "*Катя*",
+                "*Катюша*"
+              ],
+              [
+                "*Михаил*",
+                "*Миша*",
+                "*Мишенька*"
+              ]
+            ]
+          },
+          "Die Kurzform (*Саша*) ist unter Freunden normal. Formen auf *-енька, -очка* sind zärtlich – für Kinder, Partner, enge Freunde."
+        ]
+      },
+      {
+        "h2": "ты oder вы?",
+        "inhalt": [
+          {
+            "liste": [
+              "**вы**: Fremde, Ältere, Vorgesetzte, Kunden – und mehrere Personen.",
+              "**ты**: Familie, Freunde, Kinder, Gleichaltrige in lockerer Runde.",
+              "Den Wechsel bietet meist der Ältere an: *Давай на ты?* – Wollen wir uns duzen?"
+            ]
+          },
+          "Die passenden Begrüßungen stehen in [Begrüßung auf Russisch](/vokabeln/begruessung-auf-russisch/), die Familienwörter in [Familie auf Russisch](/vokabeln/familie-auf-russisch/)."
+        ]
+      },
+      {
+        "h2": "Anrede üben mit Davaigo",
+        "inhalt": [
+          "In Davaigo lernst du die Anrede mit *ты* und *вы* von Anfang an in echten Dialogen. Mit **Katja** probierst du beides aus – und merkst schnell, welche Form wann passt."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Was ist ein Vatersname?",
+        "antwort": "Der zweite Name nach dem Vornamen des Vaters: *Сергеевич* (Sohn von Sergej), *Сергеевна* (Tochter von Sergej)."
+      },
+      {
+        "frage": "Wie spreche ich meine russische Schwiegermutter an?",
+        "antwort": "Am Anfang mit Vorname und Vatersname und *вы*, etwa *Ольга Ивановна*. Ob ihr später zu *ты* wechselt, entscheidet meist sie."
+      },
+      {
+        "frage": "Warum heißt Aleksandr „Sascha“?",
+        "antwort": "*Саша* ist die übliche Kurzform von *Александр* und *Александра*. Fast jeder russische Vorname hat eine solche Kurzform."
+      }
+    ],
+    "weiter": [
+      "russisch-lernen-fuer-partner",
+      "russisch-konversation-ueben"
+    ]
+  },
 ]
