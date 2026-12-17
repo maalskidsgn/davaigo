@@ -11,6 +11,10 @@
 FROM node:22-slim AS bauen
 WORKDIR /app
 
+# Python für die Lernposts (scripts/lernposts/lernposts.py): baut bei jedem Bau die heute fälligen
+# Vokabellisten und Übungen – so schaltet der Montag/Mittwoch/Freitag-Neubau sie frei.
+RUN apt-get update && apt-get install -y --no-install-recommends python3 tzdata && rm -rf /var/lib/apt/lists/*
+
 COPY package.json package-lock.json ./
 RUN npm ci
 

@@ -28,6 +28,8 @@ export const BEITRAEGE = [
   // ============================================================
   {
     slug: 'russisch-lernen-app',
+    cluster: 'apps',
+    stichworte: ['Russisch-App', 'App zum Russischlernen', 'Lern-Apps'],
     emoji: '📱',
     datum: '2026-10-09',
     lesezeit: 7,
@@ -127,6 +129,8 @@ export const BEITRAEGE = [
   // ============================================================
   {
     slug: 'russisch-kostenlos-lernen',
+    cluster: 'start',
+    stichworte: ['Russisch kostenlos', 'kostenlos lernen', 'kostenlos Russisch'],
     emoji: '🆓',
     datum: '2026-10-09',
     lesezeit: 6,
@@ -201,8 +205,8 @@ export const BEITRAEGE = [
       {
         h2: 'Was Davaigo kostenlos bietet',
         inhalt: [
-          'Alle 180 Lektionen sind kostenlos nutzbar, mit vertonten Wörtern und Sätzen und dem vollen Vokabeltrainer. Auch die Mediathek mit Videos und Liedern ist offen. Es gibt keine Werbung und keinen Weiterverkauf von Daten – das steht auch so in der [Datenschutzerklärung](/?recht=datenschutz).',
-          'Geld kostet nur Premium, und zwar für die Dinge, die bei uns echte Rechenkosten verursachen: unbegrenzte KI-Vokabellisten zu eigenen Themen und selbst erzeugte zweisprachige E-Books. Wer das nicht braucht, lernt kostenlos weiter.',
+          'Davaigo kannst du ohne Karte starten und ohne Zeitlimit kostenlos weiterlernen: den kompletten **Lesekurs** fürs kyrillische Alphabet, die **ersten beiden Module** des Kurses mit vertonten Wörtern und Sätzen, die **Mediathek** mit ausgewählten russischen Videos, den **Vokabeltrainer** für bis zu 500 Wörter und **zehn Minuten** im Monat mit Katja, der KI-Gesprächspartnerin. Es gibt keine Werbung und keinen Weiterverkauf von Daten – das steht auch so in der [Datenschutzerklärung](/?recht=datenschutz).',
+          'Premium schaltet alle zehn Module frei, eigene Videos, einen Trainer ohne Grenze und 120 Minuten Gespräch im Monat. Für den Einstieg und die ersten Wochen brauchst du das nicht.',
         ],
       },
     ],
@@ -228,6 +232,8 @@ export const BEITRAEGE = [
   // ============================================================
   {
     slug: 'russische-vokabeln-lernen',
+    cluster: 'vokabeln',
+    stichworte: ['Vokabeltrainer', 'Karteikarten', 'verteilte Wiederholung'],
     emoji: '🧠',
     datum: '2026-10-09',
     lesezeit: 7,
@@ -342,6 +348,8 @@ export const BEITRAEGE = [
   // ============================================================
   {
     slug: 'duolingo-russisch-alternative',
+    cluster: 'apps',
+    stichworte: ['Duolingo'],
     emoji: '🦉',
     datum: '2026-10-09',
     lesezeit: 6,
@@ -438,6 +446,8 @@ export const BEITRAEGE = [
   // ============================================================
   {
     slug: 'russisch-lernen-mit-videos',
+    cluster: 'hoeren',
+    stichworte: ['YouTube', 'russische Videos', 'mit Videos'],
     emoji: '🎬',
     datum: '2026-10-09',
     lesezeit: 6,
@@ -547,6 +557,8 @@ export const BEITRAEGE = [
   // ============================================================
   {
     slug: 'russisch-sprechen-ueben-ki',
+    cluster: 'sprechen',
+    stichworte: ['Gesprächspartnerin', 'KI-Gesprächspartner', 'Sprechen üben', 'mit einer KI'],
     emoji: '🎙️',
     datum: '2026-12-16',
     lesezeit: 7,
@@ -634,6 +646,8 @@ export const BEITRAEGE = [
   // ============================================================
   {
     slug: 'russisch-lernen-in-3-monaten',
+    cluster: 'start',
+    stichworte: ['drei Monaten', '3 Monaten', 'Lernplan'],
     emoji: '🗓️',
     datum: '2026-12-16',
     lesezeit: 8,
@@ -753,6 +767,8 @@ export const BEITRAEGE = [
   // ============================================================
   {
     slug: 'babbel-alternative-russisch',
+    cluster: 'apps',
+    stichworte: ['Babbel'],
     emoji: '⚖️',
     datum: '2026-12-16',
     lesezeit: 7,

@@ -19,7 +19,7 @@
 // Seite liegen bleiben, deren Beitrag es nicht mehr gibt.
 
 import { mkdir, writeFile, rm } from 'node:fs/promises'
-import { BEITRAEGE, SEITE } from '../inhalte/ratgeber.js'
+import { BEITRAEGE as ALLE, SEITE } from '../inhalte/ratgeber.js'
 
 const ZIEL = new URL('../public/ratgeber/', import.meta.url)
 
@@ -131,16 +131,79 @@ ${kopfzeile}
 await rm(ZIEL, { recursive: true, force: true })
 await mkdir(ZIEL, { recursive: true })
 
-const heute = new Date().toISOString().slice(0, 10)
+// Heutiges Datum in Berlin. FREIGABE_HEUTE=JJJJ-MM-TT überschreibt (zum Testen).
+const heute = process.env.FREIGABE_HEUTE || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin' }).format(new Date())
+
+// ---- Freigabe nach Datum + automatische interne Verlinkung ----
+// Gleiche Logik wie scripts/blog/verlinkung.py bei Habloo. Jeder Beitrag kann tragen:
+//   ab          'JJJJ-MM-TT' – erst ab diesem Tag gebaut (fehlt: sofort). Ohne abschnitte nie.
+//   cluster     Themengruppe für „Weiterlesen“ und die Übersicht
+//   stichworte  Wendungen, bei denen ANDERE Beiträge automatisch hierher verlinken
+//   weiter      feste Wunsch-Slugs (optional)
+// Der Server baut davaigo.de jeden Montag früh neu (/usr/local/bin/ratgeber-freigabe.sh),
+// dann erscheint der Beitrag der Woche, und alle älteren verlinken ihn.
+const tagVon = (b) => b.ab || b.datum || '2000-01-01'
+const neuesteZuerst = (l) => [...l].sort((a, b) => tagVon(b).localeCompare(tagVon(a)))
+const BEITRAEGE = neuesteZuerst(ALLE.filter((b) => b.abschnitte?.length && tagVon(b) <= heute))
+const GEPLANT = ALLE.filter((b) => !BEITRAEGE.includes(b))
+const adresse = (b) => '/ratgeber/' + b.slug + '/'
+const LINKS = {}
+
+function weiterWahl(b, n = 3) {
+  const andere = BEITRAEGE.filter((x) => x.slug !== b.slug)
+  const wahl = []
+  const nimm = (x) => x && !wahl.includes(x) && wahl.length < n && wahl.push(x)
+  nimm(andere[0])
+  for (const s of b.weiter || []) nimm(andere.find((x) => x.slug === s))
+  for (const x of andere) if (b.cluster && x.cluster === b.cluster) nimm(x)
+  for (const x of andere) nimm(x)
+  return wahl
+}
+
+const BU = '0-9A-Za-zÄÖÜäöüßА-Яа-яЁё'
+const SPERREN = new Set(['a', 'h1', 'h2', 'h3', 'summary', 'script', 'style', 'th', 'button'])
+function kontextlinks(html, b, hoechstens = 5) {
+  const vorhanden = new Set([...html.matchAll(/href="([^"#?]+)/g)].map((m) => m[1]))
+  const ziele = BEITRAEGE.filter((x) => x.slug !== b.slug && !vorhanden.has(adresse(x)))
+    .flatMap((x) => (x.stichworte || []).map((w) => [w, x]))
+    .sort((p, q) => q[0].length - p[0].length)
+  const gesetzt = []
+  const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  const verlinke = (s) => {
+    if (gesetzt.length >= hoechstens) return s
+    for (const [w, x] of ziele) {
+      if (gesetzt.includes(x.slug)) continue
+      const m = new RegExp(`(?<![${BU}-])${esc(w)}(?![${BU}-])`, 'i').exec(s)
+      if (m) {
+        gesetzt.push(x.slug)
+        return verlinke(s.slice(0, m.index)) + `<a href="${adresse(x)}">${m[0]}</a>` + verlinke(s.slice(m.index + m[0].length))
+      }
+    }
+    return s
+  }
+  const offen = []
+  const teile = html.split(/(<[^>]+>)/)
+  for (let i = 0; i < teile.length; i++) {
+    const t = teile[i]
+    if (t.startsWith('<')) {
+      const m = /^<(\/?)([a-zA-Z0-9]+)/.exec(t)
+      if (m && SPERREN.has(m[2].toLowerCase())) {
+        const n = m[2].toLowerCase()
+        if (m[1]) { const k = offen.lastIndexOf(n); if (k >= 0) offen.splice(k, 1) } else if (!t.endsWith('/>')) offen.push(n)
+      }
+    } else if (t.trim() && !offen.length) teile[i] = verlinke(t)
+  }
+  return [teile.join(''), gesetzt]
+}
 
 // --- Stilblatt (einmal für alle Seiten) ---
 await writeFile(new URL('ratgeber.css', ZIEL), STIL())
 
 // --- Die einzelnen Beiträge ---
 for (const b of BEITRAEGE) {
-  const andere = BEITRAEGE.filter((x) => x.slug !== b.slug).slice(0, 3)
+  const andere = weiterWahl(b)
 
-  const koerper = b.abschnitte
+  const [koerper, gesetzt] = kontextlinks(b.abschnitte
     .map((a, i) => {
       const teil = `<section><h2>${e(a.h2)}</h2>${a.inhalt.map(baustein).join('\n')}</section>`
       // Ein Handlungsaufruf in der Mitte, einer am Schluss. Mehr
@@ -148,7 +211,8 @@ for (const b of BEITRAEGE) {
       // eigentlich bleiben wollten.
       return i === Math.floor(b.abschnitte.length / 2) ? teil + aufruf(b.slug) : teil
     })
-    .join('\n')
+    .join('\n'), b)
+  LINKS[b.slug] = [...gesetzt, ...andere.map((x) => x.slug), ...[...koerper.matchAll(/href="\/ratgeber\/([a-z0-9-]+)\//g)].map((m) => m[1])]
 
   const faq = b.faq?.length
     ? `<section class="faq"><h2>Häufige Fragen</h2>${b.faq
@@ -172,8 +236,8 @@ for (const b of BEITRAEGE) {
       headline: b.titel,
       description: b.beschreibung,
       inLanguage: 'de-DE',
-      datePublished: b.datum,
-      dateModified: heute,
+      datePublished: tagVon(b),
+      dateModified: b.geaendert || tagVon(b),
       mainEntityOfPage: SEITE.basis + '/ratgeber/' + b.slug + '/',
       author: { '@type': 'Organization', name: 'Davaigo' },
       publisher: { '@type': 'Organization', name: 'Davaigo', url: SEITE.basis },
@@ -213,7 +277,9 @@ for (const b of BEITRAEGE) {
   )
 }
 
-// --- Übersichtsseite ---
+// --- Übersichtsseite: neueste drei, dann nach Themen ---
+const GRUPPEN = [['neu', 'Neu im Ratgeber'], ['start', 'Einstieg & Planung'], ['alphabet', 'Kyrillisch & Lesen'], ['apps', 'Apps im Vergleich'],
+  ['vokabeln', 'Vokabeln'], ['grammatik', 'Grammatik'], ['hoeren', 'Hören & Verstehen'], ['sprechen', 'Sprechen'], ['reise', 'Reise & Alltag'], ['motivation', 'Dranbleiben']]
 await writeFile(
   new URL('index.html', ZIEL),
   seite({
@@ -227,12 +293,15 @@ await writeFile(
   <h1>Ratgeber zum Russischlernen</h1>
   <p class="anreisser">Keine Werbetexte, sondern das, was wir beim Bauen einer Lern-App über das Lernen selbst gelernt haben.</p>
 </div>`,
-    inhalt: `<section><div class="karten karten-gross">${BEITRAEGE.map(
+    inhalt: GRUPPEN.map(([c, name]) => {
+      const teil = c === 'neu' ? BEITRAEGE.slice(0, 3) : BEITRAEGE.filter((b) => b.cluster === c)
+      return teil.length ? `<section><h2>${e(name)}</h2><div class="karten karten-gross">${teil.map(
       (b) =>
         `<a class="karte" href="/ratgeber/${b.slug}/"><span class="karte-emoji">${b.emoji}</span><span class="karte-titel">${e(
           b.titel
         )}</span><span class="karte-text">${e(b.beschreibung)}</span><span class="karte-mehr">Lesen →</span></a>`
-    ).join('')}</div></section>${aufruf("uebersicht")}`,
+    ).join('')}</div></section>` : ''
+    }).join('') + `${aufruf("uebersicht")}`,
   })
 )
 
@@ -240,7 +309,7 @@ await writeFile(
 const adressen = [
   { loc: SEITE.basis + '/', prio: '1.0' },
   { loc: SEITE.basis + '/ratgeber/', prio: '0.8' },
-  ...BEITRAEGE.map((b) => ({ loc: SEITE.basis + '/ratgeber/' + b.slug + '/', prio: '0.7' })),
+  ...BEITRAEGE.map((b) => ({ loc: SEITE.basis + '/ratgeber/' + b.slug + '/', prio: '0.7', tag: b.geaendert || tagVon(b) })),
   // Die Pflichtseiten (scripts/baue-recht.mjs). Niedrige Gewichtung –
   // sie sollen auffindbar sein, aber nicht um Rang kämpfen.
   { loc: SEITE.basis + '/impressum/', prio: '0.3' },
@@ -255,7 +324,7 @@ await writeFile(
   `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${adressen
-  .map((a) => `  <url><loc>${a.loc}</loc><lastmod>${heute}</lastmod><priority>${a.prio}</priority></url>`)
+  .map((a) => `  <url><loc>${a.loc}</loc><lastmod>${a.tag || heute}</lastmod><priority>${a.prio}</priority></url>`)
   .join('\n')}
 </urlset>
 `
@@ -267,10 +336,17 @@ await writeFile(
 Allow: /
 
 Sitemap: ${SEITE.basis}/sitemap.xml
+Sitemap: ${SEITE.basis}/sitemap-lernen.xml
 `
 )
 
-console.log(`${BEITRAEGE.length} Ratgeber, Übersicht, Sitemap und robots.txt geschrieben.`)
+console.log(`${BEITRAEGE.length} Ratgeber live, ${GEPLANT.length} geplant${GEPLANT.length ? ' bis ' + GEPLANT.map(tagVon).sort().at(-1) : ''} – Übersicht, Sitemap und robots.txt geschrieben.`)
+{
+  const ein = Object.fromEntries(BEITRAEGE.map((b) => [b.slug, 0]))
+  for (const [q, ziele] of Object.entries(LINKS)) for (const z of new Set(ziele)) if (z in ein && z !== q) ein[z]++
+  const schwach = Object.entries(ein).filter(([, n]) => n < 3).map(([s, n]) => `${s} (${n})`)
+  if (schwach.length) console.log('  ⚠ wenig eingehende Links: ' + schwach.join(', '))
+}
 for (const b of BEITRAEGE) {
   const woerter = JSON.stringify(b.abschnitte).split(/\s+/).length
   console.log(`  /ratgeber/${b.slug.padEnd(42)} ~${woerter} Wörter`)
