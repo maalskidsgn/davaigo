@@ -857,3 +857,7 @@ export const BEITRAEGE = [
     ],
   },
 ]
+
+// Ab 28.12.2026: ein Beitrag pro Montag, freigeschaltet nach Datum (`ab`).
+import { RATGEBER_2027 } from './ratgeber_2027.js'
+BEITRAEGE.push(...RATGEBER_2027)

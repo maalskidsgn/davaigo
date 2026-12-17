@@ -1,197 +1,1736 @@
 [
-  {
-    "id": "neujahr", "thema": "feste", "niveau": "A1",
-    "ab_de": "2026-12-21", "ab_en": "2026-12-21",
-    "slug_de": "neujahr-und-weihnachten-auf-russisch", "slug_en": "new-year-and-christmas-in-russian",
-    "stichworte_de": ["Neujahr auf Russisch", "С Новым годом"], "stichworte_en": ["New Year in Russian", "С Новым годом"],
-    "titel_de": "Neujahr und Weihnachten auf Russisch: 20 Wörter und Wünsche", "titel_en": "New Year and Christmas in Russian: 20 words and wishes",
-    "seitentitel_de": "Frohes neues Jahr auf Russisch: Wörter & Wünsche", "seitentitel_en": "Happy New Year in Russian: Words and Wishes",
-    "beschreibung_de": "С Новым годом! Die wichtigsten russischen Wörter für Neujahr und Weihnachten mit Beispielsätzen, Glückwünsche zum Kopieren und wie in Russland gefeiert wird.",
-    "beschreibung_en": "С Новым годом! The key Russian words for New Year and Christmas with example sentences, wishes to copy and how Russians celebrate.",
-    "kurz_de": "„Frohes neues Jahr“ heißt auf Russisch **С Новым годом!**, „Frohe Weihnachten“ **С Рождеством!**. Das große Familienfest ist in Russland Neujahr: Die Geschenke bringt *Дед Мороз* (Väterchen Frost) und legt sie unter die *ёлка*. Das orthodoxe Weihnachtsfest ist am 7. Januar.",
-    "kurz_en": "“Happy New Year” in Russian is **С Новым годом!**, “Merry Christmas” is **С Рождеством!**. In Russia the big family celebration is New Year: presents come from *Дед Мороз* (Grandfather Frost) and go under the *ёлка* (New Year tree). Orthodox Christmas is on 7 January.",
-    "bild_titel_de": "Neujahr auf Russisch", "bild_titel_en": "New Year in Russian",
-    "bild_unter_de": "Die wichtigsten Wörter für die Feiertage", "bild_unter_en": "The key words for the holidays",
-    "bild_alt_de": "Infografik: russische Wörter für Neujahr und Weihnachten mit deutscher Übersetzung", "bild_alt_en": "Infographic: Russian New Year and Christmas words with English translation",
-    "intro_de": ["In Russland ist der 31. Dezember der wichtigste Abend des Jahres: lange Tafel, Ansprache um Mitternacht, Sekt, Feuerwerk. Weihnachten folgt nach dem orthodoxen Kalender erst am 7. Januar. Mit diesen Wörtern kannst du gratulieren und mitfeiern."],
-    "intro_en": ["In Russia, 31 December is the biggest night of the year: a long dinner, the midnight address, sparkling wine and fireworks. Christmas follows on 7 January, according to the Orthodox calendar. With these words you can send wishes and join in."],
-    "gruppen": [
-      {"de": "Feste und Figuren", "en": "Holidays and characters", "woerter": [
-        ["Новый год", "Neujahr", "New Year", "Где ты встречаешь Новый год?", "Wo feierst du Silvester?", "Where are you celebrating New Year?"],
-        ["Рождество", "Weihnachten", "Christmas", "В России Рождество седьмого января.", "In Russland ist Weihnachten am 7. Januar.", "In Russia, Christmas is on 7 January."],
-        ["праздник", "das Fest, der Feiertag", "holiday, celebration", "Новый год – мой любимый праздник.", "Neujahr ist mein Lieblingsfest.", "New Year is my favourite holiday."],
-        ["ёлка", "der (Neujahrs-)Tannenbaum", "the New Year tree", "Мы наряжаем ёлку.", "Wir schmücken den Tannenbaum.", "We are decorating the tree."],
-        ["Дед Мороз", "Väterchen Frost", "Grandfather Frost", "Дед Мороз приносит подарки.", "Väterchen Frost bringt Geschenke.", "Grandfather Frost brings presents."],
-        ["Снегурочка", "Snegurotschka (Schneemädchen)", "the Snow Maiden", "Снегурочка – внучка Деда Мороза.", "Snegurotschka ist die Enkelin von Väterchen Frost.", "The Snow Maiden is Grandfather Frost’s granddaughter."],
-        ["подарок", "das Geschenk", "the present", "Это подарок для тебя.", "Das ist ein Geschenk für dich.", "This is a present for you."],
-        ["каникулы", "die Ferien", "the holidays (school)", "У детей зимние каникулы.", "Die Kinder haben Winterferien.", "The children are on their winter holidays."]
-      ]},
-      {"de": "Am Tisch und draußen", "en": "At the table and outside", "woerter": [
-        ["полночь", "Mitternacht", "midnight", "В полночь все загадывают желание.", "Um Mitternacht wünschen sich alle etwas.", "At midnight everyone makes a wish."],
-        ["шампанское", "der Sekt", "sparkling wine", "Открой шампанское!", "Mach den Sekt auf!", "Open the sparkling wine!"],
-        ["салат оливье", "der Olivier-Salat", "Olivier salad", "На столе стоит салат оливье.", "Auf dem Tisch steht Olivier-Salat.", "There’s Olivier salad on the table."],
-        ["мандарин", "die Mandarine", "the tangerine", "Новый год пахнет мандаринами.", "Neujahr riecht nach Mandarinen.", "New Year smells of tangerines."],
-        ["салют", "das Feuerwerk", "the fireworks", "Смотри, какой красивый салют!", "Schau, was für ein schönes Feuerwerk!", "Look, what beautiful fireworks!"],
-        ["снег", "der Schnee", "the snow", "Идёт снег.", "Es schneit.", "It’s snowing."],
-        ["мороз", "der Frost", "the frost", "На улице сильный мороз.", "Draußen ist strenger Frost.", "It’s freezing outside."]
-      ]},
-      {"de": "Wünsche", "en": "Wishes", "woerter": [
-        ["С Новым годом!", "Frohes neues Jahr!", "Happy New Year!", "С Новым годом, мама!", "Frohes neues Jahr, Mama!", "Happy New Year, Mum!"],
-        ["С Рождеством!", "Frohe Weihnachten!", "Merry Christmas!", "С Рождеством, друзья!", "Frohe Weihnachten, ihr Lieben!", "Merry Christmas, friends!"],
-        ["С наступающим!", "Guten Rutsch! (zum kommenden Fest)", "Happy holidays! (before the day)", "С наступающим Новым годом!", "Einen guten Rutsch ins neue Jahr!", "Have a happy New Year!"],
-        ["поздравлять", "gratulieren, Glück wünschen", "to congratulate", "Я поздравляю тебя с Новым годом!", "Ich wünsche dir ein frohes neues Jahr!", "Happy New Year to you!"],
-        ["желать", "wünschen", "to wish", "Желаю тебе счастья и здоровья!", "Ich wünsche dir Glück und Gesundheit!", "I wish you happiness and good health!"]
-      ]}
-    ],
-    "merk_de": [
-      "*С Новым годом* heißt wörtlich „mit dem neuen Jahr“ – gemeint ist „(ich gratuliere dir) zum neuen Jahr“. Dasselbe Muster gilt für alle Feste: *С Рождеством!*, *С днём рождения!* (Alles Gute zum Geburtstag!), *С праздником!*",
-      {"kasten": ["Vor dem Fest sagt man *С наступающим!* – „zum kommenden (Fest)“. Wer schon am 30. Dezember *С Новым годом!* sagt, ist zu früh dran."]},
-      "Zum Üben: Schreib drei Neujahrskarten auf Russisch – an Familie, Freunde, Kollegen – jeweils mit *С Новым годом!* und einem Wunsch mit *Желаю …*"
-    ],
-    "merk_en": [
-      "*С Новым годом* literally means “with the New Year” – short for “(I congratulate you) on the New Year”. Every holiday works the same way: *С Рождеством!*, *С днём рождения!* (Happy birthday!), *С праздником!*",
-      {"kasten": ["Before the day itself, Russians say *С наступающим!* – “on the coming (holiday)”. Saying *С Новым годом!* on 30 December is a little early."]},
-      "To practise: write three New Year cards in Russian – to family, friends and colleagues – each with *С Новым годом!* and a wish starting with *Желаю …*"
-    ],
-    "faq_de": [
-      ["Wie sagt man „Frohes neues Jahr“ auf Russisch?", "*С Новым годом!* – gesprochen etwa „s nówym gódom“. Vor Silvester sagt man *С наступающим!*"],
-      ["Warum feiert man in Russland Weihnachten am 7. Januar?", "Die russisch-orthodoxe Kirche richtet sich nach dem julianischen Kalender, der heute 13 Tage hinter dem gregorianischen liegt. Der 25. Dezember fällt dort auf unseren 7. Januar."],
-      ["Wer bringt in Russland die Geschenke?", "*Дед Мороз* (Väterchen Frost), meist zusammen mit seiner Enkelin *Снегурочка*, in der Neujahrsnacht."]
-    ],
-    "faq_en": [
-      ["How do you say “Happy New Year” in Russian?", "*С Новым годом!* – roughly “s NO-vym GO-dam”. Before the day, say *С наступающим!*"],
-      ["Why is Christmas on 7 January in Russia?", "The Russian Orthodox Church follows the Julian calendar, which is currently 13 days behind the Gregorian one. Its 25 December falls on our 7 January."],
-      ["Who brings the presents in Russia?", "*Дед Мороз* (Grandfather Frost), usually with his granddaughter *Снегурочка* (the Snow Maiden), on New Year’s Eve."]
+ {
+  "id": "neujahr",
+  "thema": "feste",
+  "niveau": "A1",
+  "ab_de": "2026-12-21",
+  "ab_en": "2026-12-21",
+  "slug_de": "neujahr-und-weihnachten-auf-russisch",
+  "slug_en": "new-year-and-christmas-in-russian",
+  "stichworte_de": [
+   "Neujahr auf Russisch",
+   "С Новым годом"
+  ],
+  "stichworte_en": [
+   "New Year in Russian",
+   "С Новым годом"
+  ],
+  "titel_de": "Neujahr und Weihnachten auf Russisch: 20 Wörter und Wünsche",
+  "titel_en": "New Year and Christmas in Russian: 20 words and wishes",
+  "seitentitel_de": "Frohes neues Jahr auf Russisch: Wörter & Wünsche",
+  "seitentitel_en": "Happy New Year in Russian: Words and Wishes",
+  "beschreibung_de": "С Новым годом! Die wichtigsten russischen Wörter für Neujahr und Weihnachten mit Beispielsätzen, Glückwünsche zum Kopieren und wie in Russland gefeiert wird.",
+  "beschreibung_en": "С Новым годом! The key Russian words for New Year and Christmas with example sentences, wishes to copy and how Russians celebrate.",
+  "kurz_de": "„Frohes neues Jahr“ heißt auf Russisch **С Новым годом!**, „Frohe Weihnachten“ **С Рождеством!**. Das große Familienfest ist in Russland Neujahr: Die Geschenke bringt *Дед Мороз* (Väterchen Frost) und legt sie unter die *ёлка*. Das orthodoxe Weihnachtsfest ist am 7. Januar.",
+  "kurz_en": "“Happy New Year” in Russian is **С Новым годом!**, “Merry Christmas” is **С Рождеством!**. In Russia the big family celebration is New Year: presents come from *Дед Мороз* (Grandfather Frost) and go under the *ёлка* (New Year tree). Orthodox Christmas is on 7 January.",
+  "bild_titel_de": "Neujahr auf Russisch",
+  "bild_titel_en": "New Year in Russian",
+  "bild_unter_de": "Die wichtigsten Wörter für die Feiertage",
+  "bild_unter_en": "The key words for the holidays",
+  "bild_alt_de": "Infografik: russische Wörter für Neujahr und Weihnachten mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian New Year and Christmas words with English translation",
+  "intro_de": [
+   "In Russland ist der 31. Dezember der wichtigste Abend des Jahres: lange Tafel, Ansprache um Mitternacht, Sekt, Feuerwerk. Weihnachten folgt nach dem orthodoxen Kalender erst am 7. Januar. Mit diesen Wörtern kannst du gratulieren und mitfeiern."
+  ],
+  "intro_en": [
+   "In Russia, 31 December is the biggest night of the year: a long dinner, the midnight address, sparkling wine and fireworks. Christmas follows on 7 January, according to the Orthodox calendar. With these words you can send wishes and join in."
+  ],
+  "gruppen": [
+   {
+    "de": "Feste und Figuren",
+    "en": "Holidays and characters",
+    "woerter": [
+     [
+      "Новый год",
+      "Neujahr",
+      "New Year",
+      "Где ты встречаешь Новый год?",
+      "Wo feierst du Silvester?",
+      "Where are you celebrating New Year?"
+     ],
+     [
+      "Рождество",
+      "Weihnachten",
+      "Christmas",
+      "В России Рождество седьмого января.",
+      "In Russland ist Weihnachten am 7. Januar.",
+      "In Russia, Christmas is on 7 January."
+     ],
+     [
+      "праздник",
+      "das Fest, der Feiertag",
+      "holiday, celebration",
+      "Новый год – мой любимый праздник.",
+      "Neujahr ist mein Lieblingsfest.",
+      "New Year is my favourite holiday."
+     ],
+     [
+      "ёлка",
+      "der (Neujahrs-)Tannenbaum",
+      "the New Year tree",
+      "Мы наряжаем ёлку.",
+      "Wir schmücken den Tannenbaum.",
+      "We are decorating the tree."
+     ],
+     [
+      "Дед Мороз",
+      "Väterchen Frost",
+      "Grandfather Frost",
+      "Дед Мороз приносит подарки.",
+      "Väterchen Frost bringt Geschenke.",
+      "Grandfather Frost brings presents."
+     ],
+     [
+      "Снегурочка",
+      "Snegurotschka (Schneemädchen)",
+      "the Snow Maiden",
+      "Снегурочка – внучка Деда Мороза.",
+      "Snegurotschka ist die Enkelin von Väterchen Frost.",
+      "The Snow Maiden is Grandfather Frost’s granddaughter."
+     ],
+     [
+      "подарок",
+      "das Geschenk",
+      "the present",
+      "Это подарок для тебя.",
+      "Das ist ein Geschenk für dich.",
+      "This is a present for you."
+     ],
+     [
+      "каникулы",
+      "die Ferien",
+      "the holidays (school)",
+      "У детей зимние каникулы.",
+      "Die Kinder haben Winterferien.",
+      "The children are on their winter holidays."
+     ]
     ]
-  },
-  {
-    "id": "zahlen", "thema": "zahlen", "niveau": "A1",
-    "ab_de": "2026-12-23", "ab_en": "2026-12-23",
-    "slug_de": "russische-zahlen-1-bis-100", "slug_en": "russian-numbers-1-to-100",
-    "stichworte_de": ["Zahlen auf Russisch", "russischen Zahlen"], "stichworte_en": ["numbers in Russian", "Russian numbers"],
-    "titel_de": "Russische Zahlen von 1 bis 100 – mit Regeln und Beispielen", "titel_en": "Russian numbers 1 to 100 – with rules and examples",
-    "seitentitel_de": "Russische Zahlen 1 bis 100: Liste & Regeln", "seitentitel_en": "Russian Numbers 1 to 100: List and Rules",
-    "beschreibung_de": "Die russischen Zahlen von 1 bis 100 in Kyrillisch, die Regeln für 11–19 und die Zehner, Beispielsätze für Preis, Alter und Uhrzeit und ein Selbsttest.",
-    "beschreibung_en": "Russian numbers from 1 to 100 in Cyrillic, the rules for 11–19 and the tens, example sentences for prices, age and time, plus a quick self-test.",
-    "kurz_de": "1 bis 10: *один, два, три, четыре, пять, шесть, семь, восемь, девять, десять*. 11 bis 19 bilden sich mit **-надцать** (*одиннадцать, двенадцать*), 50 bis 80 mit **-десят** (*пятьдесят*). Ausnahmen: **сорок** (40) und **девяносто** (90). 100 ist **сто**. Zusammengesetzte Zahlen schreibt man getrennt: *двадцать один*.",
-    "kurz_en": "1 to 10: *один, два, три, четыре, пять, шесть, семь, восемь, девять, десять*. 11 to 19 are formed with **-надцать** (*одиннадцать, двенадцать*), 50 to 80 with **-десят** (*пятьдесят*). Exceptions: **сорок** (40) and **девяносто** (90). 100 is **сто**. Compound numbers are written as separate words: *двадцать один*.",
-    "bild_titel_de": "Russische Zahlen", "bild_titel_en": "Russian numbers",
-    "bild_unter_de": "Die wichtigsten Zahlen auf einen Blick", "bild_unter_en": "The key numbers at a glance",
-    "bild_alt_de": "Infografik: russische Zahlen in Kyrillisch mit deutscher Übersetzung", "bild_alt_en": "Infographic: Russian numbers in Cyrillic with English translation",
-    "intro_de": ["Zahlen sind im Russischen ein doppeltes Training: Du übst Kyrillisch lesen und lernst Wörter, die du jeden Tag brauchst – für Preise, Uhrzeiten, Telefonnummern und dein Alter."],
-    "intro_en": ["Numbers are double practice in Russian: you train your Cyrillic reading and learn words you need every day – for prices, times, phone numbers and your age."],
-    "gruppen": [
-      {"de": "1 bis 10", "en": "1 to 10", "woerter": [
-        ["один", "eins", "one", "Один кофе, пожалуйста.", "Einen Kaffee, bitte.", "One coffee, please."],
-        ["два", "zwei", "two", "У меня два брата.", "Ich habe zwei Brüder.", "I have two brothers."],
-        ["три", "drei", "three", "Сейчас три часа.", "Es ist drei Uhr.", "It’s three o’clock."],
-        ["четыре", "vier", "four", "Четыре билета, пожалуйста.", "Vier Fahrkarten, bitte.", "Four tickets, please."],
-        ["пять", "fünf", "five", "Это стоит пять евро.", "Das kostet fünf Euro.", "That costs five euros."],
-        ["шесть", "sechs", "six", "Урок в шесть часов.", "Der Unterricht ist um sechs Uhr.", "The lesson is at six o’clock."],
-        ["семь", "sieben", "seven", "В неделе семь дней.", "Eine Woche hat sieben Tage.", "A week has seven days."],
-        ["восемь", "acht", "eight", "Я встаю в восемь.", "Ich stehe um acht auf.", "I get up at eight."],
-        ["девять", "neun", "nine", "Моей дочке девять лет.", "Meine Tochter ist neun.", "My daughter is nine."],
-        ["десять", "zehn", "ten", "Подожди десять минут.", "Warte zehn Minuten.", "Wait ten minutes."]
-      ]},
-      {"de": "11 bis 20", "en": "11 to 20", "woerter": [
-        ["одиннадцать", "elf", "eleven", "Поезд в одиннадцать.", "Der Zug fährt um elf.", "The train is at eleven."],
-        ["двенадцать", "zwölf", "twelve", "Сейчас двенадцать часов.", "Es ist zwölf Uhr.", "It’s twelve o’clock."],
-        ["пятнадцать", "fünfzehn", "fifteen", "Я буду через пятнадцать минут.", "Ich bin in fünfzehn Minuten da.", "I’ll be there in fifteen minutes."],
-        ["двадцать", "zwanzig", "twenty", "Мне двадцать лет.", "Ich bin zwanzig.", "I’m twenty."]
-      ]},
-      {"de": "Zehner und 100", "en": "Tens and 100", "woerter": [
-        ["тридцать", "dreißig", "thirty", "Тридцать рублей.", "Dreißig Rubel.", "Thirty roubles."],
-        ["сорок", "vierzig", "forty", "Сорок минут на метро.", "Vierzig Minuten mit der Metro.", "Forty minutes by metro."],
-        ["пятьдесят", "fünfzig", "fifty", "Скидка пятьдесят процентов.", "Fünfzig Prozent Rabatt.", "Fifty percent off."],
-        ["шестьдесят", "sechzig", "sixty", "В часе шестьдесят минут.", "Eine Stunde hat sechzig Minuten.", "An hour has sixty minutes."],
-        ["семьдесят", "siebzig", "seventy", "Дедушке семьдесят лет.", "Opa ist siebzig.", "Grandpa is seventy."],
-        ["восемьдесят", "achtzig", "eighty", "Бабушке восемьдесят лет.", "Oma ist achtzig.", "Grandma is eighty."],
-        ["девяносто", "neunzig", "ninety", "Девяносто девять рублей.", "Neunundneunzig Rubel.", "Ninety-nine roubles."],
-        ["сто", "hundert", "one hundred", "Сто грамм сыра, пожалуйста.", "Hundert Gramm Käse, bitte.", "A hundred grams of cheese, please."]
-      ]}
-    ],
-    "merk_de": [
-      {"h3": "Die Regeln"},
-      {"liste": ["**11 bis 19:** Zahl + *-надцать*: *одиннадцать, двенадцать, тринадцать … девятнадцать*.", "**20 und 30:** *двадцать, тридцать* (zwei/drei + *дцать*).", "**50 bis 80:** Zahl + *-десят*: *пятьдесят, шестьдесят, семьдесят, восемьдесят*.", "**Ausnahmen:** *сорок* (40), *девяносто* (90), *сто* (100).", "**Dazwischen:** getrennt geschrieben, ohne „und“: *тридцать пять* = 35."]},
-      {"kasten": ["Nach Zahlen ändert sich das Nomen: *один рубль*, *два / три / четыре рубля*, ab *пять рублей*. Dasselbe beim Alter: *один год*, *два года*, *пять лет*."]}
-    ],
-    "merk_en": [
-      {"h3": "The rules"},
-      {"liste": ["**11 to 19:** number + *-надцать*: *одиннадцать, двенадцать, тринадцать … девятнадцать*.", "**20 and 30:** *двадцать, тридцать* (two/three + *дцать*).", "**50 to 80:** number + *-десят*: *пятьдесят, шестьдесят, семьдесят, восемьдесят*.", "**Exceptions:** *сорок* (40), *девяносто* (90), *сто* (100).", "**In between:** separate words, no “and”: *тридцать пять* = 35."]},
-      {"kasten": ["The noun changes after numbers: *один рубль*, *два / три / четыре рубля*, from five *пять рублей*. The same goes for age: *один год*, *два года*, *пять лет*."]}
-    ],
-    "faq_de": [
-      ["Warum heißt 40 „сорок“ und nicht „четырьдесят“?", "*сорок* ist ein altes Wort, das sich gehalten hat – eine der wenigen Ausnahmen. Ebenso *девяносто* (90)."],
-      ["Wie sage ich mein Alter auf Russisch?", "Mit dem Dativ: *Мне тридцать лет* – wörtlich „mir sind 30 Jahre“. Bei 1, 21, 31 … *год*, bei 2–4 *года*, sonst *лет*."],
-      ["Ist das „о“ in „сорок“ wie ein o gesprochen?", "Nur in der betonten Silbe: *со́рок* klingt etwa wie „ssórak“. Unbetontes *о* wird im Russischen zu einem a-ähnlichen Laut."]
-    ],
-    "faq_en": [
-      ["Why is 40 “сорок” and not “четырьдесят”?", "*сорок* is an old word that survived – one of the few exceptions. So is *девяносто* (90)."],
-      ["How do I say my age in Russian?", "With the dative: *Мне тридцать лет* – literally “to me are 30 years”. With 1, 21, 31 … use *год*, with 2–4 *года*, otherwise *лет*."],
-      ["Is the “о” in “сорок” pronounced like an o?", "Only in the stressed syllable: *со́рок* sounds roughly like “SO-rak”. An unstressed *о* turns into an a-like sound in Russian."]
+   },
+   {
+    "de": "Am Tisch und draußen",
+    "en": "At the table and outside",
+    "woerter": [
+     [
+      "полночь",
+      "Mitternacht",
+      "midnight",
+      "В полночь все загадывают желание.",
+      "Um Mitternacht wünschen sich alle etwas.",
+      "At midnight everyone makes a wish."
+     ],
+     [
+      "шампанское",
+      "der Sekt",
+      "sparkling wine",
+      "Открой шампанское!",
+      "Mach den Sekt auf!",
+      "Open the sparkling wine!"
+     ],
+     [
+      "салат оливье",
+      "der Olivier-Salat",
+      "Olivier salad",
+      "На столе стоит салат оливье.",
+      "Auf dem Tisch steht Olivier-Salat.",
+      "There’s Olivier salad on the table."
+     ],
+     [
+      "мандарин",
+      "die Mandarine",
+      "the tangerine",
+      "Новый год пахнет мандаринами.",
+      "Neujahr riecht nach Mandarinen.",
+      "New Year smells of tangerines."
+     ],
+     [
+      "салют",
+      "das Feuerwerk",
+      "the fireworks",
+      "Смотри, какой красивый салют!",
+      "Schau, was für ein schönes Feuerwerk!",
+      "Look, what beautiful fireworks!"
+     ],
+     [
+      "снег",
+      "der Schnee",
+      "the snow",
+      "Идёт снег.",
+      "Es schneit.",
+      "It’s snowing."
+     ],
+     [
+      "мороз",
+      "der Frost",
+      "the frost",
+      "На улице сильный мороз.",
+      "Draußen ist strenger Frost.",
+      "It’s freezing outside."
+     ]
     ]
-  },
-  {
-    "id": "familie", "thema": "familie", "niveau": "A1",
-    "ab_de": "2026-12-30", "ab_en": "2026-12-30",
-    "slug_de": "familie-auf-russisch", "slug_en": "family-in-russian",
-    "stichworte_de": ["Familie auf Russisch", "Familienmitglieder"], "stichworte_en": ["family in Russian", "family members"],
-    "titel_de": "Familie auf Russisch: 20 Wörter mit Beispielsätzen", "titel_en": "Family in Russian: 20 words with example sentences",
-    "seitentitel_de": "Familie auf Russisch: Vokabeln mit Beispielen", "seitentitel_en": "Family in Russian: Vocabulary with Examples",
-    "beschreibung_de": "Mama, Papa, Schwiegermutter: die russischen Wörter für die Familie in Kyrillisch mit Beispielsätzen, die Sache mit dem Vatersnamen und ein Selbsttest.",
-    "beschreibung_en": "Mum, dad, mother-in-law: the Russian words for family members in Cyrillic with example sentences, how patronymics work and a quick self-test.",
-    "kurz_de": "Die wichtigsten Wörter: *мама* (Mama), *папа* (Papa), *родители* (Eltern), *брат* (Bruder), *сестра* (Schwester), *сын* (Sohn), *дочь* (Tochter), *бабушка* und *дедушка* (Oma und Opa). „Ich habe einen Bruder“ heißt *У меня есть брат* – wörtlich „bei mir ist ein Bruder“.",
-    "kurz_en": "The key words: *мама* (mum), *папа* (dad), *родители* (parents), *брат* (brother), *сестра* (sister), *сын* (son), *дочь* (daughter), *бабушка* and *дедушка* (grandma and grandpa). “I have a brother” is *У меня есть брат* – literally “by me there is a brother”.",
-    "bild_titel_de": "Familie auf Russisch", "bild_titel_en": "Family in Russian",
-    "bild_unter_de": "Von den Großeltern bis zu den Enkeln", "bild_unter_en": "From grandparents to grandchildren",
-    "bild_alt_de": "Infografik: russische Wörter für Familienmitglieder in Kyrillisch mit deutscher Übersetzung", "bild_alt_en": "Infographic: Russian words for family members in Cyrillic with English translation",
-    "intro_de": ["Familie ist eines der ersten Gesprächsthemen, wenn du Russen kennenlernst – und eines der dankbarsten zum Lernen: kurze Wörter, viele davon kennst du schon (*мама, папа*)."],
-    "intro_en": ["Family is one of the first topics that comes up when you meet Russian speakers – and one of the easiest to learn: short words, and you already know some of them (*мама, папа*)."],
-    "gruppen": [
-      {"de": "Die engste Familie", "en": "Close family", "woerter": [
-        ["семья", "die Familie", "the family", "У меня большая семья.", "Ich habe eine große Familie.", "I have a big family."],
-        ["мама", "die Mama", "mum", "Моя мама – врач.", "Meine Mama ist Ärztin.", "My mum is a doctor."],
-        ["папа", "der Papa", "dad", "Папа работает в Москве.", "Papa arbeitet in Moskau.", "Dad works in Moscow."],
-        ["родители", "die Eltern", "the parents", "Мои родители живут в Казани.", "Meine Eltern wohnen in Kasan.", "My parents live in Kazan."],
-        ["брат", "der Bruder", "the brother", "У меня есть старший брат.", "Ich habe einen älteren Bruder.", "I have an older brother."],
-        ["сестра", "die Schwester", "the sister", "Моя сестра учится в университете.", "Meine Schwester studiert.", "My sister is at university."],
-        ["сын", "der Sohn", "the son", "Наш сын ходит в школу.", "Unser Sohn geht zur Schule.", "Our son goes to school."],
-        ["дочь", "die Tochter", "the daughter", "Это моя дочь Аня.", "Das ist meine Tochter Anja.", "This is my daughter Anya."],
-        ["муж", "der Ehemann", "the husband", "Мой муж из Петербурга.", "Mein Mann ist aus Petersburg.", "My husband is from St Petersburg."],
-        ["жена", "die Ehefrau", "the wife", "Познакомься, это моя жена.", "Darf ich vorstellen, das ist meine Frau.", "Meet my wife."],
-        ["дети", "die Kinder", "the children", "У вас есть дети?", "Haben Sie Kinder?", "Do you have children?"]
-      ]},
-      {"de": "Die weitere Familie", "en": "Extended family", "woerter": [
-        ["бабушка", "die Oma", "grandma", "Бабушка печёт блины.", "Oma backt Blini.", "Grandma is making blini."],
-        ["дедушка", "der Opa", "grandpa", "Дедушка любит рыбалку.", "Opa angelt gern.", "Grandpa loves fishing."],
-        ["внук", "der Enkel", "the grandson", "У них три внука.", "Sie haben drei Enkel.", "They have three grandsons."],
-        ["дядя", "der Onkel", "the uncle", "Мой дядя живёт в Сочи.", "Mein Onkel wohnt in Sotschi.", "My uncle lives in Sochi."],
-        ["тётя", "die Tante", "the aunt", "Тётя Оля очень весёлая.", "Tante Olja ist sehr lustig.", "Aunt Olya is great fun."],
-        ["двоюродный брат", "der Cousin", "the cousin", "Мой двоюродный брат – мой лучший друг.", "Mein Cousin ist mein bester Freund.", "My cousin is my best friend."],
-        ["племянница", "die Nichte", "the niece", "Моей племяннице пять лет.", "Meine Nichte ist fünf.", "My niece is five."],
-        ["свекровь", "Schwiegermutter (Mutter des Mannes)", "mother-in-law (husband’s mother)", "Свекровь – это мама мужа.", "Swekrow ist die Mutter des Mannes.", "Svekrov is the husband’s mother."],
-        ["тёща", "Schwiegermutter (Mutter der Frau)", "mother-in-law (wife’s mother)", "Тёща – это мама жены.", "Tjoschtscha ist die Mutter der Frau.", "Tyoshcha is the wife’s mother."]
-      ]}
-    ],
-    "merk_de": [
-      "„Haben“ sagt man im Russischen meist mit *у меня есть* – „bei mir ist“: *У меня есть сестра.* Fragen geht genauso: *У тебя есть дети?* – Hast du Kinder?",
-      {"kasten": ["Russen haben drei Namen: Vorname, Vatersname und Nachname. Aus dem Vater *Иван* wird beim Sohn *Иванович*, bei der Tochter *Ивановна*. Höflich spricht man mit Vor- und Vatersnamen an: *Анна Ивановна*."]},
-      "Russisch unterscheidet bei den Schwiegereltern, von welcher Seite sie kommen: *свекровь* und *свёкор* sind die Eltern des Mannes, *тёща* und *тесть* die Eltern der Frau."
-    ],
-    "merk_en": [
-      "Russian usually expresses “to have” with *у меня есть* – “by me there is”: *У меня есть сестра.* Questions work the same way: *У тебя есть дети?* – Do you have children?",
-      {"kasten": ["Russians have three names: first name, patronymic and surname. A father called *Иван* gives his son the patronymic *Иванович* and his daughter *Ивановна*. To be polite, use first name + patronymic: *Анна Ивановна*."]},
-      "Russian distinguishes which side your in-laws are on: *свекровь* and *свёкор* are the husband’s parents, *тёща* and *тесть* the wife’s parents."
-    ],
-    "faq_de": [
-      ["Wie sage ich „Ich habe Geschwister“ auf Russisch?", "*У меня есть брат и сестра* – ich habe einen Bruder und eine Schwester. Ein eigenes Wort für „Geschwister“ wird im Alltag selten benutzt."],
-      ["Was ist ein Vatersname?", "Der zweite Name, gebildet aus dem Vornamen des Vaters: *Сергеевич* (Sohn von Sergej), *Сергеевна* (Tochter von Sergej). Er gehört in jeden Ausweis."],
-      ["Sagt man „мать“ oder „мама“?", "Im Alltag *мама*. *мать* ist neutral bis förmlich und kommt in Formularen oder Texten vor."]
-    ],
-    "faq_en": [
-      ["How do I say “I have brothers and sisters” in Russian?", "*У меня есть брат и сестра* – I have a brother and a sister. Russian rarely uses a separate word for “siblings” in everyday speech."],
-      ["What is a patronymic?", "The middle name formed from the father’s first name: *Сергеевич* (son of Sergei), *Сергеевна* (daughter of Sergei). It appears in every passport."],
-      ["Is it “мать” or “мама”?", "In everyday speech, *мама*. *мать* is neutral to formal and appears in forms and written texts."]
+   },
+   {
+    "de": "Wünsche",
+    "en": "Wishes",
+    "woerter": [
+     [
+      "С Новым годом!",
+      "Frohes neues Jahr!",
+      "Happy New Year!",
+      "С Новым годом, мама!",
+      "Frohes neues Jahr, Mama!",
+      "Happy New Year, Mum!"
+     ],
+     [
+      "С Рождеством!",
+      "Frohe Weihnachten!",
+      "Merry Christmas!",
+      "С Рождеством, друзья!",
+      "Frohe Weihnachten, ihr Lieben!",
+      "Merry Christmas, friends!"
+     ],
+     [
+      "С наступающим!",
+      "Guten Rutsch! (zum kommenden Fest)",
+      "Happy holidays! (before the day)",
+      "С наступающим Новым годом!",
+      "Einen guten Rutsch ins neue Jahr!",
+      "Have a happy New Year!"
+     ],
+     [
+      "поздравлять",
+      "gratulieren, Glück wünschen",
+      "to congratulate",
+      "Я поздравляю тебя с Новым годом!",
+      "Ich wünsche dir ein frohes neues Jahr!",
+      "Happy New Year to you!"
+     ],
+     [
+      "желать",
+      "wünschen",
+      "to wish",
+      "Желаю тебе счастья и здоровья!",
+      "Ich wünsche dir Glück und Gesundheit!",
+      "I wish you happiness and good health!"
+     ]
     ]
-  }
+   }
+  ],
+  "merk_de": [
+   "*С Новым годом* heißt wörtlich „mit dem neuen Jahr“ – gemeint ist „(ich gratuliere dir) zum neuen Jahr“. Dasselbe Muster gilt für alle Feste: *С Рождеством!*, *С днём рождения!* (Alles Gute zum Geburtstag!), *С праздником!*",
+   {
+    "kasten": [
+     "Vor dem Fest sagt man *С наступающим!* – „zum kommenden (Fest)“. Wer schon am 30. Dezember *С Новым годом!* sagt, ist zu früh dran."
+    ]
+   },
+   "Zum Üben: Schreib drei Neujahrskarten auf Russisch – an Familie, Freunde, Kollegen – jeweils mit *С Новым годом!* und einem Wunsch mit *Желаю …*"
+  ],
+  "merk_en": [
+   "*С Новым годом* literally means “with the New Year” – short for “(I congratulate you) on the New Year”. Every holiday works the same way: *С Рождеством!*, *С днём рождения!* (Happy birthday!), *С праздником!*",
+   {
+    "kasten": [
+     "Before the day itself, Russians say *С наступающим!* – “on the coming (holiday)”. Saying *С Новым годом!* on 30 December is a little early."
+    ]
+   },
+   "To practise: write three New Year cards in Russian – to family, friends and colleagues – each with *С Новым годом!* and a wish starting with *Желаю …*"
+  ],
+  "faq_de": [
+   [
+    "Wie sagt man „Frohes neues Jahr“ auf Russisch?",
+    "*С Новым годом!* – gesprochen etwa „s nówym gódom“. Vor Silvester sagt man *С наступающим!*"
+   ],
+   [
+    "Warum feiert man in Russland Weihnachten am 7. Januar?",
+    "Die russisch-orthodoxe Kirche richtet sich nach dem julianischen Kalender, der heute 13 Tage hinter dem gregorianischen liegt. Der 25. Dezember fällt dort auf unseren 7. Januar."
+   ],
+   [
+    "Wer bringt in Russland die Geschenke?",
+    "*Дед Мороз* (Väterchen Frost), meist zusammen mit seiner Enkelin *Снегурочка*, in der Neujahrsnacht."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do you say “Happy New Year” in Russian?",
+    "*С Новым годом!* – roughly “s NO-vym GO-dam”. Before the day, say *С наступающим!*"
+   ],
+   [
+    "Why is Christmas on 7 January in Russia?",
+    "The Russian Orthodox Church follows the Julian calendar, which is currently 13 days behind the Gregorian one. Its 25 December falls on our 7 January."
+   ],
+   [
+    "Who brings the presents in Russia?",
+    "*Дед Мороз* (Grandfather Frost), usually with his granddaughter *Снегурочка* (the Snow Maiden), on New Year’s Eve."
+   ]
+  ]
+ },
+ {
+  "id": "zahlen",
+  "thema": "zahlen",
+  "niveau": "A1",
+  "ab_de": "2026-12-23",
+  "ab_en": "2026-12-23",
+  "slug_de": "russische-zahlen-1-bis-100",
+  "slug_en": "russian-numbers-1-to-100",
+  "stichworte_de": [
+   "Zahlen auf Russisch",
+   "russischen Zahlen"
+  ],
+  "stichworte_en": [
+   "numbers in Russian",
+   "Russian numbers"
+  ],
+  "titel_de": "Russische Zahlen von 1 bis 100 – mit Regeln und Beispielen",
+  "titel_en": "Russian numbers 1 to 100 – with rules and examples",
+  "seitentitel_de": "Russische Zahlen 1 bis 100: Liste & Regeln",
+  "seitentitel_en": "Russian Numbers 1 to 100: List and Rules",
+  "beschreibung_de": "Die russischen Zahlen von 1 bis 100 in Kyrillisch, die Regeln für 11–19 und die Zehner, Beispielsätze für Preis, Alter und Uhrzeit und ein Selbsttest.",
+  "beschreibung_en": "Russian numbers from 1 to 100 in Cyrillic, the rules for 11–19 and the tens, example sentences for prices, age and time, plus a quick self-test.",
+  "kurz_de": "1 bis 10: *один, два, три, четыре, пять, шесть, семь, восемь, девять, десять*. 11 bis 19 bilden sich mit **-надцать** (*одиннадцать, двенадцать*), 50 bis 80 mit **-десят** (*пятьдесят*). Ausnahmen: **сорок** (40) und **девяносто** (90). 100 ist **сто**. Zusammengesetzte Zahlen schreibt man getrennt: *двадцать один*.",
+  "kurz_en": "1 to 10: *один, два, три, четыре, пять, шесть, семь, восемь, девять, десять*. 11 to 19 are formed with **-надцать** (*одиннадцать, двенадцать*), 50 to 80 with **-десят** (*пятьдесят*). Exceptions: **сорок** (40) and **девяносто** (90). 100 is **сто**. Compound numbers are written as separate words: *двадцать один*.",
+  "bild_titel_de": "Russische Zahlen",
+  "bild_titel_en": "Russian numbers",
+  "bild_unter_de": "Die wichtigsten Zahlen auf einen Blick",
+  "bild_unter_en": "The key numbers at a glance",
+  "bild_alt_de": "Infografik: russische Zahlen in Kyrillisch mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian numbers in Cyrillic with English translation",
+  "intro_de": [
+   "Zahlen sind im Russischen ein doppeltes Training: Du übst Kyrillisch lesen und lernst Wörter, die du jeden Tag brauchst – für Preise, Uhrzeiten, Telefonnummern und dein Alter."
+  ],
+  "intro_en": [
+   "Numbers are double practice in Russian: you train your Cyrillic reading and learn words you need every day – for prices, times, phone numbers and your age."
+  ],
+  "gruppen": [
+   {
+    "de": "1 bis 10",
+    "en": "1 to 10",
+    "woerter": [
+     [
+      "один",
+      "eins",
+      "one",
+      "Один кофе, пожалуйста.",
+      "Einen Kaffee, bitte.",
+      "One coffee, please."
+     ],
+     [
+      "два",
+      "zwei",
+      "two",
+      "У меня два брата.",
+      "Ich habe zwei Brüder.",
+      "I have two brothers."
+     ],
+     [
+      "три",
+      "drei",
+      "three",
+      "Сейчас три часа.",
+      "Es ist drei Uhr.",
+      "It’s three o’clock."
+     ],
+     [
+      "четыре",
+      "vier",
+      "four",
+      "Четыре билета, пожалуйста.",
+      "Vier Fahrkarten, bitte.",
+      "Four tickets, please."
+     ],
+     [
+      "пять",
+      "fünf",
+      "five",
+      "Это стоит пять евро.",
+      "Das kostet fünf Euro.",
+      "That costs five euros."
+     ],
+     [
+      "шесть",
+      "sechs",
+      "six",
+      "Урок в шесть часов.",
+      "Der Unterricht ist um sechs Uhr.",
+      "The lesson is at six o’clock."
+     ],
+     [
+      "семь",
+      "sieben",
+      "seven",
+      "В неделе семь дней.",
+      "Eine Woche hat sieben Tage.",
+      "A week has seven days."
+     ],
+     [
+      "восемь",
+      "acht",
+      "eight",
+      "Я встаю в восемь.",
+      "Ich stehe um acht auf.",
+      "I get up at eight."
+     ],
+     [
+      "девять",
+      "neun",
+      "nine",
+      "Моей дочке девять лет.",
+      "Meine Tochter ist neun.",
+      "My daughter is nine."
+     ],
+     [
+      "десять",
+      "zehn",
+      "ten",
+      "Подожди десять минут.",
+      "Warte zehn Minuten.",
+      "Wait ten minutes."
+     ]
+    ]
+   },
+   {
+    "de": "11 bis 20",
+    "en": "11 to 20",
+    "woerter": [
+     [
+      "одиннадцать",
+      "elf",
+      "eleven",
+      "Поезд в одиннадцать.",
+      "Der Zug fährt um elf.",
+      "The train is at eleven."
+     ],
+     [
+      "двенадцать",
+      "zwölf",
+      "twelve",
+      "Сейчас двенадцать часов.",
+      "Es ist zwölf Uhr.",
+      "It’s twelve o’clock."
+     ],
+     [
+      "пятнадцать",
+      "fünfzehn",
+      "fifteen",
+      "Я буду через пятнадцать минут.",
+      "Ich bin in fünfzehn Minuten da.",
+      "I’ll be there in fifteen minutes."
+     ],
+     [
+      "двадцать",
+      "zwanzig",
+      "twenty",
+      "Мне двадцать лет.",
+      "Ich bin zwanzig.",
+      "I’m twenty."
+     ]
+    ]
+   },
+   {
+    "de": "Zehner und 100",
+    "en": "Tens and 100",
+    "woerter": [
+     [
+      "тридцать",
+      "dreißig",
+      "thirty",
+      "Тридцать рублей.",
+      "Dreißig Rubel.",
+      "Thirty roubles."
+     ],
+     [
+      "сорок",
+      "vierzig",
+      "forty",
+      "Сорок минут на метро.",
+      "Vierzig Minuten mit der Metro.",
+      "Forty minutes by metro."
+     ],
+     [
+      "пятьдесят",
+      "fünfzig",
+      "fifty",
+      "Скидка пятьдесят процентов.",
+      "Fünfzig Prozent Rabatt.",
+      "Fifty percent off."
+     ],
+     [
+      "шестьдесят",
+      "sechzig",
+      "sixty",
+      "В часе шестьдесят минут.",
+      "Eine Stunde hat sechzig Minuten.",
+      "An hour has sixty minutes."
+     ],
+     [
+      "семьдесят",
+      "siebzig",
+      "seventy",
+      "Дедушке семьдесят лет.",
+      "Opa ist siebzig.",
+      "Grandpa is seventy."
+     ],
+     [
+      "восемьдесят",
+      "achtzig",
+      "eighty",
+      "Бабушке восемьдесят лет.",
+      "Oma ist achtzig.",
+      "Grandma is eighty."
+     ],
+     [
+      "девяносто",
+      "neunzig",
+      "ninety",
+      "Девяносто девять рублей.",
+      "Neunundneunzig Rubel.",
+      "Ninety-nine roubles."
+     ],
+     [
+      "сто",
+      "hundert",
+      "one hundred",
+      "Сто грамм сыра, пожалуйста.",
+      "Hundert Gramm Käse, bitte.",
+      "A hundred grams of cheese, please."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   {
+    "h3": "Die Regeln"
+   },
+   {
+    "liste": [
+     "**11 bis 19:** Zahl + *-надцать*: *одиннадцать, двенадцать, тринадцать … девятнадцать*.",
+     "**20 und 30:** *двадцать, тридцать* (zwei/drei + *дцать*).",
+     "**50 bis 80:** Zahl + *-десят*: *пятьдесят, шестьдесят, семьдесят, восемьдесят*.",
+     "**Ausnahmen:** *сорок* (40), *девяносто* (90), *сто* (100).",
+     "**Dazwischen:** getrennt geschrieben, ohne „und“: *тридцать пять* = 35."
+    ]
+   },
+   {
+    "kasten": [
+     "Nach Zahlen ändert sich das Nomen: *один рубль*, *два / три / четыре рубля*, ab *пять рублей*. Dasselbe beim Alter: *один год*, *два года*, *пять лет*."
+    ]
+   }
+  ],
+  "merk_en": [
+   {
+    "h3": "The rules"
+   },
+   {
+    "liste": [
+     "**11 to 19:** number + *-надцать*: *одиннадцать, двенадцать, тринадцать … девятнадцать*.",
+     "**20 and 30:** *двадцать, тридцать* (two/three + *дцать*).",
+     "**50 to 80:** number + *-десят*: *пятьдесят, шестьдесят, семьдесят, восемьдесят*.",
+     "**Exceptions:** *сорок* (40), *девяносто* (90), *сто* (100).",
+     "**In between:** separate words, no “and”: *тридцать пять* = 35."
+    ]
+   },
+   {
+    "kasten": [
+     "The noun changes after numbers: *один рубль*, *два / три / четыре рубля*, from five *пять рублей*. The same goes for age: *один год*, *два года*, *пять лет*."
+    ]
+   }
+  ],
+  "faq_de": [
+   [
+    "Warum heißt 40 „сорок“ und nicht „четырьдесят“?",
+    "*сорок* ist ein altes Wort, das sich gehalten hat – eine der wenigen Ausnahmen. Ebenso *девяносто* (90)."
+   ],
+   [
+    "Wie sage ich mein Alter auf Russisch?",
+    "Mit dem Dativ: *Мне тридцать лет* – wörtlich „mir sind 30 Jahre“. Bei 1, 21, 31 … *год*, bei 2–4 *года*, sonst *лет*."
+   ],
+   [
+    "Ist das „о“ in „сорок“ wie ein o gesprochen?",
+    "Nur in der betonten Silbe: *со́рок* klingt etwa wie „ssórak“. Unbetontes *о* wird im Russischen zu einem a-ähnlichen Laut."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Why is 40 “сорок” and not “четырьдесят”?",
+    "*сорок* is an old word that survived – one of the few exceptions. So is *девяносто* (90)."
+   ],
+   [
+    "How do I say my age in Russian?",
+    "With the dative: *Мне тридцать лет* – literally “to me are 30 years”. With 1, 21, 31 … use *год*, with 2–4 *года*, otherwise *лет*."
+   ],
+   [
+    "Is the “о” in “сорок” pronounced like an o?",
+    "Only in the stressed syllable: *со́рок* sounds roughly like “SO-rak”. An unstressed *о* turns into an a-like sound in Russian."
+   ]
+  ]
+ },
+ {
+  "id": "familie",
+  "thema": "familie",
+  "niveau": "A1",
+  "ab_de": "2026-12-30",
+  "ab_en": "2026-12-30",
+  "slug_de": "familie-auf-russisch",
+  "slug_en": "family-in-russian",
+  "stichworte_de": [
+   "Familie auf Russisch",
+   "Familienmitglieder"
+  ],
+  "stichworte_en": [
+   "family in Russian",
+   "family members"
+  ],
+  "titel_de": "Familie auf Russisch: 20 Wörter mit Beispielsätzen",
+  "titel_en": "Family in Russian: 20 words with example sentences",
+  "seitentitel_de": "Familie auf Russisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Family in Russian: Vocabulary with Examples",
+  "beschreibung_de": "Mama, Papa, Schwiegermutter: die russischen Wörter für die Familie in Kyrillisch mit Beispielsätzen, die Sache mit dem Vatersnamen und ein Selbsttest.",
+  "beschreibung_en": "Mum, dad, mother-in-law: the Russian words for family members in Cyrillic with example sentences, how patronymics work and a quick self-test.",
+  "kurz_de": "Die wichtigsten Wörter: *мама* (Mama), *папа* (Papa), *родители* (Eltern), *брат* (Bruder), *сестра* (Schwester), *сын* (Sohn), *дочь* (Tochter), *бабушка* und *дедушка* (Oma und Opa). „Ich habe einen Bruder“ heißt *У меня есть брат* – wörtlich „bei mir ist ein Bruder“.",
+  "kurz_en": "The key words: *мама* (mum), *папа* (dad), *родители* (parents), *брат* (brother), *сестра* (sister), *сын* (son), *дочь* (daughter), *бабушка* and *дедушка* (grandma and grandpa). “I have a brother” is *У меня есть брат* – literally “by me there is a brother”.",
+  "bild_titel_de": "Familie auf Russisch",
+  "bild_titel_en": "Family in Russian",
+  "bild_unter_de": "Von den Großeltern bis zu den Enkeln",
+  "bild_unter_en": "From grandparents to grandchildren",
+  "bild_alt_de": "Infografik: russische Wörter für Familienmitglieder in Kyrillisch mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian words for family members in Cyrillic with English translation",
+  "intro_de": [
+   "Familie ist eines der ersten Gesprächsthemen, wenn du Russen kennenlernst – und eines der dankbarsten zum Lernen: kurze Wörter, viele davon kennst du schon (*мама, папа*)."
+  ],
+  "intro_en": [
+   "Family is one of the first topics that comes up when you meet Russian speakers – and one of the easiest to learn: short words, and you already know some of them (*мама, папа*)."
+  ],
+  "gruppen": [
+   {
+    "de": "Die engste Familie",
+    "en": "Close family",
+    "woerter": [
+     [
+      "семья",
+      "die Familie",
+      "the family",
+      "У меня большая семья.",
+      "Ich habe eine große Familie.",
+      "I have a big family."
+     ],
+     [
+      "мама",
+      "die Mama",
+      "mum",
+      "Моя мама – врач.",
+      "Meine Mama ist Ärztin.",
+      "My mum is a doctor."
+     ],
+     [
+      "папа",
+      "der Papa",
+      "dad",
+      "Папа работает в Москве.",
+      "Papa arbeitet in Moskau.",
+      "Dad works in Moscow."
+     ],
+     [
+      "родители",
+      "die Eltern",
+      "the parents",
+      "Мои родители живут в Казани.",
+      "Meine Eltern wohnen in Kasan.",
+      "My parents live in Kazan."
+     ],
+     [
+      "брат",
+      "der Bruder",
+      "the brother",
+      "У меня есть старший брат.",
+      "Ich habe einen älteren Bruder.",
+      "I have an older brother."
+     ],
+     [
+      "сестра",
+      "die Schwester",
+      "the sister",
+      "Моя сестра учится в университете.",
+      "Meine Schwester studiert.",
+      "My sister is at university."
+     ],
+     [
+      "сын",
+      "der Sohn",
+      "the son",
+      "Наш сын ходит в школу.",
+      "Unser Sohn geht zur Schule.",
+      "Our son goes to school."
+     ],
+     [
+      "дочь",
+      "die Tochter",
+      "the daughter",
+      "Это моя дочь Аня.",
+      "Das ist meine Tochter Anja.",
+      "This is my daughter Anya."
+     ],
+     [
+      "муж",
+      "der Ehemann",
+      "the husband",
+      "Мой муж из Петербурга.",
+      "Mein Mann ist aus Petersburg.",
+      "My husband is from St Petersburg."
+     ],
+     [
+      "жена",
+      "die Ehefrau",
+      "the wife",
+      "Познакомься, это моя жена.",
+      "Darf ich vorstellen, das ist meine Frau.",
+      "Meet my wife."
+     ],
+     [
+      "дети",
+      "die Kinder",
+      "the children",
+      "У вас есть дети?",
+      "Haben Sie Kinder?",
+      "Do you have children?"
+     ]
+    ]
+   },
+   {
+    "de": "Die weitere Familie",
+    "en": "Extended family",
+    "woerter": [
+     [
+      "бабушка",
+      "die Oma",
+      "grandma",
+      "Бабушка печёт блины.",
+      "Oma backt Blini.",
+      "Grandma is making blini."
+     ],
+     [
+      "дедушка",
+      "der Opa",
+      "grandpa",
+      "Дедушка любит рыбалку.",
+      "Opa angelt gern.",
+      "Grandpa loves fishing."
+     ],
+     [
+      "внук",
+      "der Enkel",
+      "the grandson",
+      "У них три внука.",
+      "Sie haben drei Enkel.",
+      "They have three grandsons."
+     ],
+     [
+      "дядя",
+      "der Onkel",
+      "the uncle",
+      "Мой дядя живёт в Сочи.",
+      "Mein Onkel wohnt in Sotschi.",
+      "My uncle lives in Sochi."
+     ],
+     [
+      "тётя",
+      "die Tante",
+      "the aunt",
+      "Тётя Оля очень весёлая.",
+      "Tante Olja ist sehr lustig.",
+      "Aunt Olya is great fun."
+     ],
+     [
+      "двоюродный брат",
+      "der Cousin",
+      "the cousin",
+      "Мой двоюродный брат – мой лучший друг.",
+      "Mein Cousin ist mein bester Freund.",
+      "My cousin is my best friend."
+     ],
+     [
+      "племянница",
+      "die Nichte",
+      "the niece",
+      "Моей племяннице пять лет.",
+      "Meine Nichte ist fünf.",
+      "My niece is five."
+     ],
+     [
+      "свекровь",
+      "Schwiegermutter (Mutter des Mannes)",
+      "mother-in-law (husband’s mother)",
+      "Свекровь – это мама мужа.",
+      "Swekrow ist die Mutter des Mannes.",
+      "Svekrov is the husband’s mother."
+     ],
+     [
+      "тёща",
+      "Schwiegermutter (Mutter der Frau)",
+      "mother-in-law (wife’s mother)",
+      "Тёща – это мама жены.",
+      "Tjoschtscha ist die Mutter der Frau.",
+      "Tyoshcha is the wife’s mother."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "„Haben“ sagt man im Russischen meist mit *у меня есть* – „bei mir ist“: *У меня есть сестра.* Fragen geht genauso: *У тебя есть дети?* – Hast du Kinder?",
+   {
+    "kasten": [
+     "Russen haben drei Namen: Vorname, Vatersname und Nachname. Aus dem Vater *Иван* wird beim Sohn *Иванович*, bei der Tochter *Ивановна*. Höflich spricht man mit Vor- und Vatersnamen an: *Анна Ивановна*."
+    ]
+   },
+   "Russisch unterscheidet bei den Schwiegereltern, von welcher Seite sie kommen: *свекровь* und *свёкор* sind die Eltern des Mannes, *тёща* und *тесть* die Eltern der Frau."
+  ],
+  "merk_en": [
+   "Russian usually expresses “to have” with *у меня есть* – “by me there is”: *У меня есть сестра.* Questions work the same way: *У тебя есть дети?* – Do you have children?",
+   {
+    "kasten": [
+     "Russians have three names: first name, patronymic and surname. A father called *Иван* gives his son the patronymic *Иванович* and his daughter *Ивановна*. To be polite, use first name + patronymic: *Анна Ивановна*."
+    ]
+   },
+   "Russian distinguishes which side your in-laws are on: *свекровь* and *свёкор* are the husband’s parents, *тёща* and *тесть* the wife’s parents."
+  ],
+  "faq_de": [
+   [
+    "Wie sage ich „Ich habe Geschwister“ auf Russisch?",
+    "*У меня есть брат и сестра* – ich habe einen Bruder und eine Schwester. Ein eigenes Wort für „Geschwister“ wird im Alltag selten benutzt."
+   ],
+   [
+    "Was ist ein Vatersname?",
+    "Der zweite Name, gebildet aus dem Vornamen des Vaters: *Сергеевич* (Sohn von Sergej), *Сергеевна* (Tochter von Sergej). Er gehört in jeden Ausweis."
+   ],
+   [
+    "Sagt man „мать“ oder „мама“?",
+    "Im Alltag *мама*. *мать* ist neutral bis förmlich und kommt in Formularen oder Texten vor."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I say “I have brothers and sisters” in Russian?",
+    "*У меня есть брат и сестра* – I have a brother and a sister. Russian rarely uses a separate word for “siblings” in everyday speech."
+   ],
+   [
+    "What is a patronymic?",
+    "The middle name formed from the father’s first name: *Сергеевич* (son of Sergei), *Сергеевна* (daughter of Sergei). It appears in every passport."
+   ],
+   [
+    "Is it “мать” or “мама”?",
+    "In everyday speech, *мама*. *мать* is neutral to formal and appears in forms and written texts."
+   ]
+  ]
+ },
+ {
+  "id": "restaurant",
+  "thema": "essen",
+  "niveau": "A1",
+  "ab_de": "2027-01-06",
+  "ab_en": "2027-01-06",
+  "slug_de": "im-restaurant-auf-russisch",
+  "slug_en": "ordering-food-in-russian",
+  "stichworte_de": [
+   "im Restaurant auf Russisch",
+   "auf Russisch bestellen"
+  ],
+  "stichworte_en": [
+   "ordering food in Russian",
+   "at a restaurant in Russian"
+  ],
+  "titel_de": "Im Restaurant auf Russisch: Wörter und Sätze zum Bestellen",
+  "titel_en": "Ordering food in Russian: words and phrases for restaurants",
+  "seitentitel_de": "Im Restaurant auf Russisch bestellen: Vokabeln",
+  "seitentitel_en": "Ordering Food in Russian: Restaurant Vocabulary",
+  "beschreibung_de": "Speisekarte, Rechnung, „Ich hätte gern …“: die wichtigsten russischen Wörter und Sätze fürs Restaurant und Café in Kyrillisch, mit Beispielsätzen.",
+  "beschreibung_en": "Menu, bill, “I’d like …”: the key Russian words and phrases for restaurants and cafés in Cyrillic, with example sentences.",
+  "kurz_de": "Bestellen geht mit **Можно …, пожалуйста?** (Kann ich … bekommen, bitte?) oder **Я буду …** (Ich nehme …). Die Speisekarte heißt **меню**, die Rechnung **счёт**: *Счёт, пожалуйста!* Den Kellner rufst du höflich mit **Извините!** (Entschuldigung!).",
+  "kurz_en": "Order with **Можно …, пожалуйста?** (Could I have …, please?) or **Я буду …** (I’ll have …). The menu is **меню**, the bill **счёт**: *Счёт, пожалуйста!* Get the waiter’s attention politely with **Извините!** (Excuse me!).",
+  "bild_titel_de": "Im Restaurant",
+  "bild_titel_en": "At the restaurant",
+  "bild_unter_de": "Russisch zum Bestellen",
+  "bild_unter_en": "Russian for ordering food",
+  "bild_alt_de": "Infografik: russische Wörter fürs Restaurant in Kyrillisch mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian restaurant words in Cyrillic with English translation",
+  "intro_de": [
+   "Im Restaurant wird Russisch schnell praktisch: wenige feste Sätze, viele Wörter, die du schon kennst (*кофе, чай, суп, салат*). Mit dieser Liste bestellst du, ohne auf die Karte zu zeigen."
+  ],
+  "intro_en": [
+   "At a restaurant, Russian gets practical fast: a few set phrases and lots of words you already know (*кофе, чай, суп, салат*). With this list you can order without pointing at the menu."
+  ],
+  "gruppen": [
+   {
+    "de": "Auf dem Tisch",
+    "en": "On the table",
+    "woerter": [
+     [
+      "меню",
+      "die Speisekarte",
+      "the menu",
+      "Можно меню, пожалуйста?",
+      "Kann ich die Karte haben, bitte?",
+      "Could I have the menu, please?"
+     ],
+     [
+      "официант",
+      "der Kellner",
+      "the waiter",
+      "Официант, можно вас?",
+      "Herr Ober, kommen Sie bitte?",
+      "Waiter, could you come over?"
+     ],
+     [
+      "суп",
+      "die Suppe",
+      "the soup",
+      "Я буду суп дня.",
+      "Ich nehme die Tagessuppe.",
+      "I’ll have the soup of the day."
+     ],
+     [
+      "салат",
+      "der Salat",
+      "the salad",
+      "Один салат и два супа.",
+      "Einen Salat und zwei Suppen.",
+      "One salad and two soups."
+     ],
+     [
+      "горячее",
+      "das Hauptgericht (warm)",
+      "the main course",
+      "Что у вас на горячее?",
+      "Was haben Sie als Hauptgericht?",
+      "What do you have for mains?"
+     ],
+     [
+      "десерт",
+      "der Nachtisch",
+      "the dessert",
+      "На десерт – блины.",
+      "Zum Nachtisch Blini.",
+      "Blini for dessert."
+     ],
+     [
+      "чай",
+      "der Tee",
+      "the tea",
+      "Чёрный чай с лимоном, пожалуйста.",
+      "Schwarzen Tee mit Zitrone, bitte.",
+      "Black tea with lemon, please."
+     ],
+     [
+      "кофе",
+      "der Kaffee",
+      "the coffee",
+      "Можно кофе с молоком?",
+      "Kann ich einen Kaffee mit Milch haben?",
+      "Could I have a coffee with milk?"
+     ],
+     [
+      "вода",
+      "das Wasser",
+      "the water",
+      "Бутылку воды без газа.",
+      "Eine Flasche stilles Wasser.",
+      "A bottle of still water."
+     ]
+    ]
+   },
+   {
+    "de": "Sätze zum Bestellen",
+    "en": "Phrases for ordering",
+    "woerter": [
+     [
+      "Извините!",
+      "Entschuldigung!",
+      "Excuse me!",
+      "Извините, можно заказать?",
+      "Entschuldigung, können wir bestellen?",
+      "Excuse me, can we order?"
+     ],
+     [
+      "Можно …?",
+      "Kann ich … haben?",
+      "Could I have …?",
+      "Можно ещё хлеба?",
+      "Kann ich noch Brot haben?",
+      "Could I have some more bread?"
+     ],
+     [
+      "Я буду …",
+      "Ich nehme …",
+      "I’ll have …",
+      "Я буду пельмени.",
+      "Ich nehme Pelmeni.",
+      "I’ll have the pelmeni."
+     ],
+     [
+      "Что вы посоветуете?",
+      "Was empfehlen Sie?",
+      "What do you recommend?",
+      "Мы здесь первый раз. Что вы посоветуете?",
+      "Wir sind zum ersten Mal hier. Was empfehlen Sie?",
+      "It’s our first time here. What do you recommend?"
+     ],
+     [
+      "без мяса",
+      "ohne Fleisch",
+      "without meat",
+      "У вас есть что-нибудь без мяса?",
+      "Haben Sie etwas ohne Fleisch?",
+      "Do you have anything without meat?"
+     ],
+     [
+      "Счёт, пожалуйста.",
+      "Die Rechnung, bitte.",
+      "The bill, please.",
+      "Извините, счёт, пожалуйста.",
+      "Entschuldigung, die Rechnung, bitte.",
+      "Excuse me, the bill, please."
+     ],
+     [
+      "Можно картой?",
+      "Kann ich mit Karte zahlen?",
+      "Can I pay by card?",
+      "Можно картой или только наличными?",
+      "Mit Karte oder nur bar?",
+      "Card, or cash only?"
+     ],
+     [
+      "Очень вкусно!",
+      "Sehr lecker!",
+      "Delicious!",
+      "Спасибо, всё было очень вкусно!",
+      "Danke, alles war sehr lecker!",
+      "Thank you, everything was delicious!"
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*Можно* ist das Zauberwort für höfliche Bitten: *Можно меню? Можно счёт? Можно картой?* Mit *пожалуйста* dahinter klingt es noch freundlicher.",
+   {
+    "kasten": [
+     "*Я буду …* heißt wörtlich „ich werde … sein“ – im Restaurant aber „ich nehme …“. Das Gericht steht dabei im Akkusativ, bei weiblichen Wörtern ändert sich die Endung: *Я буду рыб**у**.* (Ich nehme den Fisch.)"
+    ]
+   },
+   "*кофе* ist offiziell männlich: *чёрный кофе*. Im Alltag hört man auch sächlich – beides wird verstanden."
+  ],
+  "merk_en": [
+   "*Можно* is the magic word for polite requests: *Можно меню? Можно счёт? Можно картой?* Add *пожалуйста* to sound even friendlier.",
+   {
+    "kasten": [
+     "*Я буду …* literally means “I will be …” – in a restaurant it means “I’ll have …”. The dish goes into the accusative, so feminine nouns change their ending: *Я буду рыб**у**.* (I’ll have the fish.)"
+    ]
+   },
+   "*кофе* is officially masculine: *чёрный кофе*. In everyday speech you’ll also hear it treated as neuter – both are understood."
+  ],
+  "faq_de": [
+   [
+    "Wie bestelle ich auf Russisch?",
+    "Mit *Я буду …* (Ich nehme …) oder *Можно …, пожалуйста?* (Kann ich … haben, bitte?)."
+   ],
+   [
+    "Wie rufe ich den Kellner?",
+    "Mit *Извините!* oder *Девушка! / Молодой человек!* (junge Frau / junger Mann) – das ist in Russland normal und nicht unhöflich."
+   ],
+   [
+    "Wie frage ich nach der Rechnung?",
+    "*Счёт, пожалуйста.* Gesprochen etwa „schtschot, paschalsta“."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I order in Russian?",
+    "With *Я буду …* (I’ll have …) or *Можно …, пожалуйста?* (Could I have …, please?)."
+   ],
+   [
+    "How do I call the waiter?",
+    "With *Извините!* or *Девушка! / Молодой человек!* (young woman / young man) – perfectly normal and polite in Russia."
+   ],
+   [
+    "How do I ask for the bill?",
+    "*Счёт, пожалуйста.* Roughly “shchot, pa-ZHAL-sta”."
+   ]
+  ]
+ },
+ {
+  "id": "begruessung",
+  "thema": "begruessung",
+  "niveau": "A1",
+  "ab_de": "2027-01-13",
+  "ab_en": "2027-01-13",
+  "slug_de": "begruessung-auf-russisch",
+  "slug_en": "russian-greetings",
+  "stichworte_de": [
+   "Begrüßung auf Russisch",
+   "Hallo auf Russisch"
+  ],
+  "stichworte_en": [
+   "Russian greetings",
+   "hello in Russian"
+  ],
+  "titel_de": "Hallo auf Russisch: Begrüßen, Vorstellen, Verabschieden",
+  "titel_en": "Hello in Russian: greetings, introductions and goodbyes",
+  "seitentitel_de": "Hallo auf Russisch: Begrüßungen mit Beispielen",
+  "seitentitel_en": "Hello in Russian: Greetings with Examples",
+  "beschreibung_de": "Привет oder Здравствуйте? Die russischen Begrüßungen, wie du dich vorstellst und verabschiedest – in Kyrillisch, mit Aussprache-Tipps und Beispielsätzen.",
+  "beschreibung_en": "Привет or Здравствуйте? Russian greetings, how to introduce yourself and say goodbye – in Cyrillic, with pronunciation tips and example sentences.",
+  "kurz_de": "**Привет** (Hallo) sagst du zu Freunden, **Здравствуйте** (Guten Tag) zu allen, die du siezt. Vorstellen: **Меня зовут …** (Ich heiße …). Verabschieden: **Пока** (Tschüss) oder **До свидания** (Auf Wiedersehen). „Wie geht’s?“ heißt **Как дела?**",
+  "kurz_en": "Say **Привет** (Hi) to friends and **Здравствуйте** (Hello) to anyone you’d address formally. Introduce yourself with **Меня зовут …** (My name is …). Say goodbye with **Пока** (Bye) or **До свидания** (Goodbye). “How are you?” is **Как дела?**",
+  "bild_titel_de": "Hallo auf Russisch",
+  "bild_titel_en": "Hello in Russian",
+  "bild_unter_de": "Begrüßen und verabschieden",
+  "bild_unter_en": "Greetings and goodbyes",
+  "bild_alt_de": "Infografik: russische Begrüßungen in Kyrillisch mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian greetings in Cyrillic with English translation",
+  "intro_de": [
+   "Die ersten Sätze auf Russisch entscheiden, wie ein Gespräch beginnt. Wichtig ist vor allem eine Frage: duzt oder siezt du? Danach richtet sich fast jede Begrüßung."
+  ],
+  "intro_en": [
+   "Your first sentences in Russian set the tone of the conversation. One question matters most: are you being informal or formal? Almost every greeting depends on it."
+  ],
+  "gruppen": [
+   {
+    "de": "Begrüßen",
+    "en": "Greetings",
+    "woerter": [
+     [
+      "Привет!",
+      "Hallo! (locker)",
+      "Hi!",
+      "Привет, Маша! Как дела?",
+      "Hallo, Mascha! Wie geht’s?",
+      "Hi, Masha! How are you?"
+     ],
+     [
+      "Здравствуйте!",
+      "Guten Tag! (höflich)",
+      "Hello! (formal)",
+      "Здравствуйте, Анна Петровна!",
+      "Guten Tag, Anna Petrowna!",
+      "Hello, Anna Petrovna!"
+     ],
+     [
+      "Доброе утро!",
+      "Guten Morgen!",
+      "Good morning!",
+      "Доброе утро! Кофе будешь?",
+      "Guten Morgen! Willst du Kaffee?",
+      "Good morning! Want some coffee?"
+     ],
+     [
+      "Добрый день!",
+      "Guten Tag!",
+      "Good afternoon!",
+      "Добрый день, чем могу помочь?",
+      "Guten Tag, wie kann ich helfen?",
+      "Good afternoon, how can I help?"
+     ],
+     [
+      "Добрый вечер!",
+      "Guten Abend!",
+      "Good evening!",
+      "Добрый вечер, у нас столик на двоих.",
+      "Guten Abend, wir haben einen Tisch für zwei.",
+      "Good evening, we have a table for two."
+     ],
+     [
+      "Как дела?",
+      "Wie geht’s?",
+      "How are you?",
+      "Привет! Как дела? – Хорошо, спасибо!",
+      "Hallo! Wie geht’s? – Gut, danke!",
+      "Hi! How are you? – Good, thanks!"
+     ],
+     [
+      "Как вы?",
+      "Wie geht es Ihnen?",
+      "How are you? (formal)",
+      "Как вы? Давно не виделись!",
+      "Wie geht es Ihnen? Lange nicht gesehen!",
+      "How are you? Long time no see!"
+     ]
+    ]
+   },
+   {
+    "de": "Vorstellen und verabschieden",
+    "en": "Introductions and goodbyes",
+    "woerter": [
+     [
+      "Меня зовут …",
+      "Ich heiße …",
+      "My name is …",
+      "Меня зовут Том. А вас?",
+      "Ich heiße Tom. Und Sie?",
+      "My name is Tom. And yours?"
+     ],
+     [
+      "Как тебя зовут?",
+      "Wie heißt du?",
+      "What’s your name?",
+      "Как тебя зовут? – Лена.",
+      "Wie heißt du? – Lena.",
+      "What’s your name? – Lena."
+     ],
+     [
+      "Очень приятно!",
+      "Freut mich!",
+      "Nice to meet you!",
+      "Меня зовут Олег. – Очень приятно!",
+      "Ich heiße Oleg. – Freut mich!",
+      "I’m Oleg. – Nice to meet you!"
+     ],
+     [
+      "Я из Германии.",
+      "Ich komme aus Deutschland.",
+      "I’m from Germany.",
+      "Я из Германии, из Берлина.",
+      "Ich bin aus Deutschland, aus Berlin.",
+      "I’m from Germany, from Berlin."
+     ],
+     [
+      "Пока!",
+      "Tschüss!",
+      "Bye!",
+      "Пока, до завтра!",
+      "Tschüss, bis morgen!",
+      "Bye, see you tomorrow!"
+     ],
+     [
+      "До свидания!",
+      "Auf Wiedersehen!",
+      "Goodbye!",
+      "Спасибо, до свидания!",
+      "Danke, auf Wiedersehen!",
+      "Thank you, goodbye!"
+     ],
+     [
+      "До встречи!",
+      "Bis bald!",
+      "See you!",
+      "До встречи в субботу!",
+      "Bis Samstag!",
+      "See you on Saturday!"
+     ],
+     [
+      "Спокойной ночи!",
+      "Gute Nacht!",
+      "Good night!",
+      "Спокойной ночи, сладких снов!",
+      "Gute Nacht, süße Träume!",
+      "Good night, sweet dreams!"
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*Здравствуйте* ist lang, aber in der Aussprache verschluckt man das erste *в*: etwa „SDRAST-wui-tje“. Zu Freunden, Kindern und Gleichaltrigen in lockerer Runde sagst du *Привет*.",
+   {
+    "kasten": [
+     "„Wie geht’s?“ ist auf Russisch eine echte Frage. Auf *Как дела?* antworten viele ehrlich – auch mit *Нормально* (geht so) oder *Так себе* (mittelmäßig). Ein strahlendes *Отлично!* ist nicht Pflicht."
+    ]
+   },
+   "*Меня зовут* heißt wörtlich „mich nennt man“. Deshalb fragt man *Как тебя зовут?* – „Wie nennt man dich?“."
+  ],
+  "merk_en": [
+   "*Здравствуйте* looks long, but the first *в* is swallowed: roughly “ZDRAST-vooy-tye”. Use *Привет* with friends, children and people your age in casual settings.",
+   {
+    "kasten": [
+     "“How are you?” is a real question in Russian. Many people answer *Как дела?* honestly – with *Нормально* (OK) or *Так себе* (so-so). A beaming *Отлично!* isn’t expected."
+    ]
+   },
+   "*Меня зовут* literally means “they call me”. That’s why you ask *Как тебя зовут?* – “What do they call you?”."
+  ],
+  "faq_de": [
+   [
+    "Wie sagt man „Hallo“ auf Russisch?",
+    "*Привет* (locker) oder *Здравствуйте* (höflich). Im Zweifel nimm *Здравствуйте* – das ist nie falsch."
+   ],
+   [
+    "Wie spricht man „Здравствуйте“ aus?",
+    "Etwa „SDRAST-wui-tje“. Das erste *в* fällt in der Aussprache weg, betont wird die erste Silbe."
+   ],
+   [
+    "Was antwortet man auf „Как дела?“",
+    "*Хорошо, спасибо. А у тебя?* – Gut, danke. Und dir? Ehrlicher: *Нормально* (geht so)."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do you say “hello” in Russian?",
+    "*Привет* (casual) or *Здравствуйте* (formal). When in doubt, use *Здравствуйте* – it’s never wrong."
+   ],
+   [
+    "How do you pronounce “Здравствуйте”?",
+    "Roughly “ZDRAST-vooy-tye”. The first *в* is silent and the stress is on the first syllable."
+   ],
+   [
+    "How do you answer “Как дела?”",
+    "*Хорошо, спасибо. А у тебя?* – Good, thanks. And you? More honestly: *Нормально* (OK)."
+   ]
+  ]
+ },
+ {
+  "id": "wochentage",
+  "thema": "zeit",
+  "niveau": "A1",
+  "ab_de": "2027-01-20",
+  "ab_en": "2027-01-20",
+  "slug_de": "wochentage-und-monate-auf-russisch",
+  "slug_en": "days-and-months-in-russian",
+  "stichworte_de": [
+   "Wochentage auf Russisch",
+   "Monate auf Russisch"
+  ],
+  "stichworte_en": [
+   "days of the week in Russian",
+   "months in Russian"
+  ],
+  "titel_de": "Wochentage und Monate auf Russisch – mit „am Montag“ und „im Januar“",
+  "titel_en": "Days and months in Russian – with “on Monday” and “in January”",
+  "seitentitel_de": "Wochentage und Monate auf Russisch: Liste",
+  "seitentitel_en": "Days and Months in Russian: List and Examples",
+  "beschreibung_de": "понедельник bis воскресенье, январь bis декабрь: alle Wochentage und Monate auf Russisch, wie man „am Montag“ und „im Januar“ sagt, mit Beispielen.",
+  "beschreibung_en": "понедельник to воскресенье, январь to декабрь: all the days and months in Russian, how to say “on Monday” and “in January”, with examples.",
+  "kurz_de": "Die Wochentage: *понедельник, вторник, среда, четверг, пятница, суббота, воскресенье*. „Am Montag“ heißt **в понедельник**, „am Mittwoch“ **в среду**. Die Monate ähneln den deutschen (*январь, февраль, март …*); „im Januar“ heißt **в январе**. Alles wird **klein** geschrieben.",
+  "kurz_en": "The days: *понедельник, вторник, среда, четверг, пятница, суббота, воскресенье*. “On Monday” is **в понедельник**, “on Wednesday” **в среду**. The months look familiar (*январь, февраль, март …*); “in January” is **в январе**. Everything is written in **lower case**.",
+  "bild_titel_de": "Wochentage auf Russisch",
+  "bild_titel_en": "Days in Russian",
+  "bild_unter_de": "Die Woche und das Jahr",
+  "bild_unter_en": "The week and the year",
+  "bild_alt_de": "Infografik: russische Wochentage und Monate in Kyrillisch mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian days of the week and months in Cyrillic with English translation",
+  "intro_de": [
+   "Die russischen Monate sind ein Geschenk für Anfänger: Fast alle erkennst du sofort, wenn du Kyrillisch lesen kannst. Die Wochentage sind ungewohnter – dafür steckt in ihnen eine kleine Zählhilfe."
+  ],
+  "intro_en": [
+   "Russian months are a gift for beginners: once you can read Cyrillic, you’ll recognise almost all of them. The days are less familiar – but they hide a little counting trick."
+  ],
+  "gruppen": [
+   {
+    "de": "Die Wochentage",
+    "en": "Days of the week",
+    "woerter": [
+     [
+      "понедельник",
+      "Montag",
+      "Monday",
+      "В понедельник я работаю.",
+      "Am Montag arbeite ich.",
+      "I work on Monday."
+     ],
+     [
+      "вторник",
+      "Dienstag",
+      "Tuesday",
+      "Во вторник у нас урок.",
+      "Am Dienstag haben wir Unterricht.",
+      "We have a lesson on Tuesday."
+     ],
+     [
+      "среда",
+      "Mittwoch",
+      "Wednesday",
+      "Встретимся в среду?",
+      "Treffen wir uns am Mittwoch?",
+      "Shall we meet on Wednesday?"
+     ],
+     [
+      "четверг",
+      "Donnerstag",
+      "Thursday",
+      "В четверг я иду в кино.",
+      "Am Donnerstag gehe ich ins Kino.",
+      "I’m going to the cinema on Thursday."
+     ],
+     [
+      "пятница",
+      "Freitag",
+      "Friday",
+      "Наконец пятница!",
+      "Endlich Freitag!",
+      "Finally, Friday!"
+     ],
+     [
+      "суббота",
+      "Samstag",
+      "Saturday",
+      "В субботу мы едем на дачу.",
+      "Am Samstag fahren wir auf die Datscha.",
+      "We’re going to the dacha on Saturday."
+     ],
+     [
+      "воскресенье",
+      "Sonntag",
+      "Sunday",
+      "В воскресенье я отдыхаю.",
+      "Am Sonntag ruhe ich mich aus.",
+      "I relax on Sunday."
+     ],
+     [
+      "выходные",
+      "das Wochenende",
+      "the weekend",
+      "Что ты делаешь в выходные?",
+      "Was machst du am Wochenende?",
+      "What are you doing at the weekend?"
+     ]
+    ]
+   },
+   {
+    "de": "Die Monate",
+    "en": "The months",
+    "woerter": [
+     [
+      "январь",
+      "Januar",
+      "January",
+      "В январе очень холодно.",
+      "Im Januar ist es sehr kalt.",
+      "It’s very cold in January."
+     ],
+     [
+      "февраль",
+      "Februar",
+      "February",
+      "Мой день рождения в феврале.",
+      "Mein Geburtstag ist im Februar.",
+      "My birthday is in February."
+     ],
+     [
+      "март",
+      "März",
+      "March",
+      "В марте начинается весна.",
+      "Im März beginnt der Frühling.",
+      "Spring starts in March."
+     ],
+     [
+      "апрель",
+      "April",
+      "April",
+      "В апреле мы едем в Петербург.",
+      "Im April fahren wir nach Petersburg.",
+      "We’re going to St Petersburg in April."
+     ],
+     [
+      "май",
+      "Mai",
+      "May",
+      "В мае всё цветёт.",
+      "Im Mai blüht alles.",
+      "Everything blooms in May."
+     ],
+     [
+      "июнь",
+      "Juni",
+      "June",
+      "В июне белые ночи.",
+      "Im Juni sind die weißen Nächte.",
+      "June is the time of the white nights."
+     ],
+     [
+      "июль",
+      "Juli",
+      "July",
+      "В июле у меня отпуск.",
+      "Im Juli habe ich Urlaub.",
+      "I’m on holiday in July."
+     ],
+     [
+      "август",
+      "August",
+      "August",
+      "В августе мы на море.",
+      "Im August sind wir am Meer.",
+      "We’re at the seaside in August."
+     ],
+     [
+      "сентябрь",
+      "September",
+      "September",
+      "Первого сентября дети идут в школу.",
+      "Am 1. September gehen die Kinder zur Schule.",
+      "Children go back to school on 1 September."
+     ],
+     [
+      "октябрь",
+      "Oktober",
+      "October",
+      "В октябре идут дожди.",
+      "Im Oktober regnet es.",
+      "It rains in October."
+     ],
+     [
+      "ноябрь",
+      "November",
+      "November",
+      "В ноябре темно и холодно.",
+      "Im November ist es dunkel und kalt.",
+      "It’s dark and cold in November."
+     ],
+     [
+      "декабрь",
+      "Dezember",
+      "December",
+      "В декабре мы покупаем ёлку.",
+      "Im Dezember kaufen wir einen Tannenbaum.",
+      "We buy a tree in December."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Die Zählhilfe: *вторник* kommt von *второй* (zweiter), *четверг* von *четыре* (vier), *пятница* von *пять* (fünf). *среда* heißt „Mitte“ – die Mitte der Woche.",
+   {
+    "kasten": [
+     "„Am“ + Wochentag = **в** + Akkusativ. Bei den weiblichen Tagen ändert sich die Endung: *в сред**у**, в пятниц**у**, в суббот**у***. Vor *вторник* wird *в* zu **во**: *во вторник*."
+    ]
+   },
+   "„Im“ + Monat = **в** + Präpositiv mit der Endung **-е**: *в январе, в марте, в мае*."
+  ],
+  "merk_en": [
+   "The counting trick: *вторник* comes from *второй* (second), *четверг* from *четыре* (four), *пятница* from *пять* (five). *среда* means “middle” – the middle of the week.",
+   {
+    "kasten": [
+     "“On” + day = **в** + accusative. Feminine days change their ending: *в сред**у**, в пятниц**у**, в суббот**у***. Before *вторник*, *в* becomes **во**: *во вторник*."
+    ]
+   },
+   "“In” + month = **в** + prepositional ending in **-е**: *в январе, в марте, в мае*."
+  ],
+  "faq_de": [
+   [
+    "Werden russische Wochentage großgeschrieben?",
+    "Nein, Wochentage und Monate werden kleingeschrieben – außer am Satzanfang."
+   ],
+   [
+    "Wie sage ich „am Wochenende“?",
+    "*в выходные* – zum Beispiel *Что ты делаешь в выходные?*"
+   ],
+   [
+    "Warum heißt es „во вторник“ und nicht „в вторник“?",
+    "Zwei *в* hintereinander sind schwer zu sprechen, deshalb wird *в* vor *вторник* zu *во*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Are Russian days of the week capitalised?",
+    "No, days and months are written in lower case – except at the start of a sentence."
+   ],
+   [
+    "How do I say “at the weekend”?",
+    "*в выходные* – for example *Что ты делаешь в выходные?*"
+   ],
+   [
+    "Why “во вторник” and not “в вторник”?",
+    "Two *в* sounds in a row are hard to say, so *в* becomes *во* before *вторник*."
+   ]
+  ]
+ },
+ {
+  "id": "farben",
+  "thema": "farben",
+  "niveau": "A1",
+  "ab_de": "2027-01-27",
+  "ab_en": "2027-01-27",
+  "slug_de": "farben-auf-russisch",
+  "slug_en": "colours-in-russian",
+  "stichworte_de": [
+   "Farben auf Russisch"
+  ],
+  "stichworte_en": [
+   "colours in Russian",
+   "colors in Russian"
+  ],
+  "titel_de": "Farben auf Russisch – mit männlicher, weiblicher und sächlicher Form",
+  "titel_en": "Colours in Russian – with masculine, feminine and neuter forms",
+  "seitentitel_de": "Farben auf Russisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Colours in Russian: Vocabulary with Examples",
+  "beschreibung_de": "красный, синий, голубой: die russischen Farben in Kyrillisch, warum es zwei Wörter für Blau gibt und wie sich die Endung nach dem Nomen richtet.",
+  "beschreibung_en": "красный, синий, голубой: the Russian colours in Cyrillic, why there are two words for blue, and how the ending follows the noun.",
+  "kurz_de": "Die wichtigsten Farben: *красный* (rot), *синий* (dunkelblau), *голубой* (hellblau), *зелёный* (grün), *жёлтый* (gelb), *белый* (weiß), *чёрный* (schwarz). Farben sind Adjektive und passen sich an: **красный дом**, **красная машина**, **красное платье**, **красные цветы**.",
+  "kurz_en": "Key colours: *красный* (red), *синий* (dark blue), *голубой* (light blue), *зелёный* (green), *жёлтый* (yellow), *белый* (white), *чёрный* (black). Colours are adjectives and agree with the noun: **красный дом**, **красная машина**, **красное платье**, **красные цветы**.",
+  "bild_titel_de": "Farben auf Russisch",
+  "bild_titel_en": "Colours in Russian",
+  "bild_unter_de": "Mit Beispielen",
+  "bild_unter_en": "With examples",
+  "bild_alt_de": "Infografik: russische Farbwörter in Kyrillisch mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian colour words in Cyrillic with English translation",
+  "intro_de": [
+   "Farben sind die perfekte erste Adjektiv-Übung: kurze Wörter, sofort benutzbar – und mit einer russischen Besonderheit, die viele überrascht."
+  ],
+  "intro_en": [
+   "Colours are the perfect first adjectives: short words you can use straight away – plus a Russian quirk that surprises many learners."
+  ],
+  "gruppen": [
+   {
+    "de": "Grundfarben",
+    "en": "Basic colours",
+    "woerter": [
+     [
+      "красный",
+      "rot",
+      "red",
+      "Красная площадь в центре Москвы.",
+      "Der Rote Platz liegt im Zentrum Moskaus.",
+      "Red Square is in the centre of Moscow."
+     ],
+     [
+      "синий",
+      "(dunkel)blau",
+      "(dark) blue",
+      "У меня синяя куртка.",
+      "Ich habe eine blaue Jacke.",
+      "I have a blue jacket."
+     ],
+     [
+      "голубой",
+      "hellblau",
+      "light blue",
+      "Сегодня голубое небо.",
+      "Heute ist der Himmel hellblau.",
+      "The sky is light blue today."
+     ],
+     [
+      "зелёный",
+      "grün",
+      "green",
+      "Я люблю зелёный чай.",
+      "Ich mag grünen Tee.",
+      "I like green tea."
+     ],
+     [
+      "жёлтый",
+      "gelb",
+      "yellow",
+      "Жёлтое такси ждёт.",
+      "Das gelbe Taxi wartet.",
+      "The yellow taxi is waiting."
+     ],
+     [
+      "белый",
+      "weiß",
+      "white",
+      "Зимой всё белое.",
+      "Im Winter ist alles weiß.",
+      "Everything is white in winter."
+     ],
+     [
+      "чёрный",
+      "schwarz",
+      "black",
+      "Чёрный кофе без сахара.",
+      "Schwarzer Kaffee ohne Zucker.",
+      "Black coffee, no sugar."
+     ]
+    ]
+   },
+   {
+    "de": "Weitere Farben",
+    "en": "More colours",
+    "woerter": [
+     [
+      "серый",
+      "grau",
+      "grey",
+      "Серый кот спит.",
+      "Die graue Katze schläft.",
+      "The grey cat is asleep."
+     ],
+     [
+      "коричневый",
+      "braun",
+      "brown",
+      "У него коричневые глаза.",
+      "Er hat braune Augen.",
+      "He has brown eyes."
+     ],
+     [
+      "розовый",
+      "rosa",
+      "pink",
+      "Розовое платье – моё любимое.",
+      "Das rosa Kleid ist mein Lieblingskleid.",
+      "The pink dress is my favourite."
+     ],
+     [
+      "оранжевый",
+      "orange",
+      "orange",
+      "Оранжевый апельсин.",
+      "Eine orange Orange.",
+      "An orange orange."
+     ],
+     [
+      "фиолетовый",
+      "lila",
+      "purple",
+      "Фиолетовый – мой любимый цвет.",
+      "Lila ist meine Lieblingsfarbe.",
+      "Purple is my favourite colour."
+     ],
+     [
+      "цвет",
+      "die Farbe",
+      "the colour",
+      "Какой твой любимый цвет?",
+      "Was ist deine Lieblingsfarbe?",
+      "What’s your favourite colour?"
+     ],
+     [
+      "светлый / тёмный",
+      "hell / dunkel",
+      "light / dark",
+      "Мне нравится тёмно-синий.",
+      "Mir gefällt Dunkelblau.",
+      "I like dark blue."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Russisch hat zwei Grundwörter für Blau: *синий* (dunkelblau, wie Tinte oder die Nacht) und *голубой* (hellblau, wie der Himmel). Für Russen sind das zwei verschiedene Farben – wie für uns Rot und Rosa.",
+   {
+    "kasten": [
+     "Die Endung richtet sich nach dem Nomen: männlich **-ый/-ий/-ой** (*красный дом*), weiblich **-ая/-яя** (*красная машина*), sächlich **-ое/-ее** (*красное вино*), Plural **-ые/-ие** (*красные розы*)."
+    ]
+   },
+   "„Hell-“ und „Dunkel-“ bildet man mit *светло-* und *тёмно-*: *светло-зелёный* (hellgrün), *тёмно-красный* (dunkelrot)."
+  ],
+  "merk_en": [
+   "Russian has two basic words for blue: *синий* (dark blue, like ink or the night) and *голубой* (light blue, like the sky). To Russians these are two different colours – like red and pink in English.",
+   {
+    "kasten": [
+     "The ending follows the noun: masculine **-ый/-ий/-ой** (*красный дом*), feminine **-ая/-яя** (*красная машина*), neuter **-ое/-ее** (*красное вино*), plural **-ые/-ие** (*красные розы*)."
+    ]
+   },
+   "Light and dark shades use *светло-* and *тёмно-*: *светло-зелёный* (light green), *тёмно-красный* (dark red)."
+  ],
+  "faq_de": [
+   [
+    "Warum gibt es auf Russisch zwei Wörter für Blau?",
+    "*синий* und *голубой* gelten als zwei eigene Grundfarben: dunkelblau und hellblau. Das Meer kann *синее* sein, der Himmel ist meist *голубое*."
+   ],
+   [
+    "Wie sage ich „Meine Lieblingsfarbe ist …“?",
+    "*Мой любимый цвет – зелёный.* Das Wort *цвет* ist männlich, deshalb *мой любимый*."
+   ],
+   [
+    "Warum heißt es „Красная площадь“ – Roter Platz?",
+    "*красный* hieß im Altrussischen auch „schön“. Der Name bedeutete ursprünglich „der schöne Platz“."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Why are there two words for blue in Russian?",
+    "*синий* and *голубой* count as two separate basic colours: dark blue and light blue. The sea can be *синее*, the sky is usually *голубое*."
+   ],
+   [
+    "How do I say “My favourite colour is …”?",
+    "*Мой любимый цвет – зелёный.* *цвет* is masculine, hence *мой любимый*."
+   ],
+   [
+    "Why is it called “Красная площадь” – Red Square?",
+    "In Old Russian, *красный* also meant “beautiful”. The name originally meant “the beautiful square”."
+   ]
+  ]
+ }
 ]

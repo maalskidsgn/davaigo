@@ -1,110 +1,2240 @@
 [
-  {
-    "id": "pronomen-1", "thema": "pronomen", "niveau": "A1",
-    "ab_de": "2026-12-25", "ab_en": "2026-12-25",
-    "slug_de": "russische-personalpronomen-uebung", "slug_en": "russian-personal-pronouns-exercise",
-    "stichworte_de": ["Personalpronomen", "russischen Personalpronomen"], "stichworte_en": ["personal pronouns", "Russian pronouns"],
-    "titel_de": "Russische Personalpronomen: Übung mit 12 Sätzen und Lösungen", "titel_en": "Russian personal pronouns: exercise with 12 sentences and answers",
-    "kurz_titel_de": "Personalpronomen", "kurz_titel_en": "personal pronouns",
-    "seitentitel_de": "Russische Personalpronomen – Übung mit Lösungen (A1)", "seitentitel_en": "Russian Personal Pronouns Exercise with Answers (A1)",
-    "beschreibung_de": "я, ты, он, она, мы, вы, они: die russischen Personalpronomen auf einen Blick und 12 Übungssätze, in denen dir die Verbendung verrät, welches Pronomen fehlt.",
-    "beschreibung_en": "я, ты, он, она, мы, вы, они: the Russian personal pronouns at a glance and 12 practice sentences where the verb ending tells you which pronoun is missing.",
-    "kurz_de": "Die russischen Personalpronomen sind **я** (ich), **ты** (du), **он / она / оно** (er / sie / es), **мы** (wir), **вы** (ihr / Sie) und **они** (sie, Plural). Die Verbendung passt immer zum Pronomen: *я читаю*, *ты читаешь*, *мы читаем*. Wer die Endung erkennt, findet das Pronomen.",
-    "kurz_en": "The Russian personal pronouns are **я** (I), **ты** (you, informal), **он / она / оно** (he / she / it), **мы** (we), **вы** (you, plural or formal) and **они** (they). The verb ending always matches the pronoun: *я читаю*, *ты читаешь*, *мы читаем*. Spot the ending and you’ve found the pronoun.",
-    "bild_titel_de": "Personalpronomen", "bild_titel_en": "Personal pronouns",
-    "bild_unter_de": "Russisch – mit der passenden Verbform", "bild_unter_en": "Russian – with the matching verb form",
-    "bild_alt_de": "Infografik: russische Personalpronomen mit deutscher Übersetzung und Verbform von читать", "bild_alt_en": "Infographic: Russian personal pronouns with English translation and the verb читать",
-    "tafel_de": [["ich", "я читаю"], ["du", "ты читаешь"], ["er", "он читает"], ["sie (Singular)", "она читает"], ["wir", "мы читаем"], ["ihr / Sie", "вы читаете"], ["sie (Plural)", "они читают"]],
-    "tafel_en": [["I", "я читаю"], ["you (informal)", "ты читаешь"], ["he", "он читает"], ["she", "она читает"], ["we", "мы читаем"], ["you (plural / formal)", "вы читаете"], ["they", "они читают"]],
-    "intro_de": ["Personalpronomen sind das Gerüst jedes russischen Satzes – und die beste Gelegenheit, gleich die Verbendungen mitzulernen. In dieser Übung verrät dir meist die Endung des Verbs, welches Pronomen in die Lücke gehört."],
-    "intro_en": ["Personal pronouns are the backbone of every Russian sentence – and the perfect chance to learn the verb endings along with them. In this exercise, the verb ending usually tells you which pronoun goes in the gap."],
-    "regel_de": [
-      {"kopf": ["Pronomen", "Deutsch", "читать (lesen)"], "tabelle": [["*я*", "ich", "*читаю*"], ["*ты*", "du", "*читаешь*"], ["*он / она / оно*", "er / sie / es", "*читает*"], ["*мы*", "wir", "*читаем*"], ["*вы*", "ihr / Sie", "*читаете*"], ["*они*", "sie (Plural)", "*читают*"]]},
-      "*вы* ist zugleich das höfliche „Sie“. Unbekannte Erwachsene sprichst du mit *вы* an, Freunde, Familie und Kinder mit *ты*."
+ {
+  "id": "pronomen-1",
+  "thema": "pronomen",
+  "niveau": "A1",
+  "ab_de": "2026-12-25",
+  "ab_en": "2026-12-25",
+  "slug_de": "russische-personalpronomen-uebung",
+  "slug_en": "russian-personal-pronouns-exercise",
+  "stichworte_de": [
+   "Personalpronomen",
+   "russischen Personalpronomen"
+  ],
+  "stichworte_en": [
+   "personal pronouns",
+   "Russian pronouns"
+  ],
+  "titel_de": "Russische Personalpronomen: Übung mit 12 Sätzen und Lösungen",
+  "titel_en": "Russian personal pronouns: exercise with 12 sentences and answers",
+  "kurz_titel_de": "Personalpronomen",
+  "kurz_titel_en": "personal pronouns",
+  "seitentitel_de": "Russische Personalpronomen – Übung mit Lösungen (A1)",
+  "seitentitel_en": "Russian Personal Pronouns Exercise with Answers (A1)",
+  "beschreibung_de": "я, ты, он, она, мы, вы, они: die russischen Personalpronomen auf einen Blick und 12 Übungssätze, in denen dir die Verbendung verrät, welches Pronomen fehlt.",
+  "beschreibung_en": "я, ты, он, она, мы, вы, они: the Russian personal pronouns at a glance and 12 practice sentences where the verb ending tells you which pronoun is missing.",
+  "kurz_de": "Die russischen Personalpronomen sind **я** (ich), **ты** (du), **он / она / оно** (er / sie / es), **мы** (wir), **вы** (ihr / Sie) und **они** (sie, Plural). Die Verbendung passt immer zum Pronomen: *я читаю*, *ты читаешь*, *мы читаем*. Wer die Endung erkennt, findet das Pronomen.",
+  "kurz_en": "The Russian personal pronouns are **я** (I), **ты** (you, informal), **он / она / оно** (he / she / it), **мы** (we), **вы** (you, plural or formal) and **они** (they). The verb ending always matches the pronoun: *я читаю*, *ты читаешь*, *мы читаем*. Spot the ending and you’ve found the pronoun.",
+  "bild_titel_de": "Personalpronomen",
+  "bild_titel_en": "Personal pronouns",
+  "bild_unter_de": "Russisch – mit der passenden Verbform",
+  "bild_unter_en": "Russian – with the matching verb form",
+  "bild_alt_de": "Infografik: russische Personalpronomen mit deutscher Übersetzung und Verbform von читать",
+  "bild_alt_en": "Infographic: Russian personal pronouns with English translation and the verb читать",
+  "tafel_de": [
+   [
+    "ich",
+    "я читаю"
+   ],
+   [
+    "du",
+    "ты читаешь"
+   ],
+   [
+    "er",
+    "он читает"
+   ],
+   [
+    "sie (Singular)",
+    "она читает"
+   ],
+   [
+    "wir",
+    "мы читаем"
+   ],
+   [
+    "ihr / Sie",
+    "вы читаете"
+   ],
+   [
+    "sie (Plural)",
+    "они читают"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I",
+    "я читаю"
+   ],
+   [
+    "you (informal)",
+    "ты читаешь"
+   ],
+   [
+    "he",
+    "он читает"
+   ],
+   [
+    "she",
+    "она читает"
+   ],
+   [
+    "we",
+    "мы читаем"
+   ],
+   [
+    "you (plural / formal)",
+    "вы читаете"
+   ],
+   [
+    "they",
+    "они читают"
+   ]
+  ],
+  "intro_de": [
+   "Personalpronomen sind das Gerüst jedes russischen Satzes – und die beste Gelegenheit, gleich die Verbendungen mitzulernen. In dieser Übung verrät dir meist die Endung des Verbs, welches Pronomen in die Lücke gehört."
+  ],
+  "intro_en": [
+   "Personal pronouns are the backbone of every Russian sentence – and the perfect chance to learn the verb endings along with them. In this exercise, the verb ending usually tells you which pronoun goes in the gap."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Pronomen",
+     "Deutsch",
+     "читать (lesen)"
     ],
-    "regel_en": [
-      {"kopf": ["Pronoun", "English", "читать (to read)"], "tabelle": [["*я*", "I", "*читаю*"], ["*ты*", "you (informal)", "*читаешь*"], ["*он / она / оно*", "he / she / it", "*читает*"], ["*мы*", "we", "*читаем*"], ["*вы*", "you (plural / formal)", "*читаете*"], ["*они*", "they", "*читают*"]]},
-      "*вы* is also the polite form of “you”. Use *вы* with adults you don’t know, and *ты* with friends, family and children."
-    ],
-    "aufgabe_de": "Wähle das passende Pronomen. Tipp: Schau auf die Verbendung. Dann auf **Prüfen** tippen.",
-    "aufgabe_en": "Choose the right pronoun. Tip: look at the verb ending. Then tap **Check**.",
-    "aufgaben": [
-      {"satz": "___ читаю книгу.", "loesung": "я", "optionen": ["я", "ты", "он", "мы", "вы", "они"], "de": "Ich lese ein Buch.", "en": "I’m reading a book.", "warum_de": "Die Endung -ю (*читаю*) gehört zu *я*.", "warum_en": "The ending -ю (*читаю*) goes with *я*."},
-      {"satz": "___ говоришь по-русски?", "loesung": "ты", "optionen": ["я", "ты", "он", "мы", "вы", "они"], "de": "Sprichst du Russisch?", "en": "Do you speak Russian?", "warum_de": "Die Endung -шь (*говоришь*) gehört immer zu *ты*.", "warum_en": "The ending -шь (*говоришь*) always goes with *ты*."},
-      {"satz": "___ живём в Берлине.", "loesung": "мы", "optionen": ["я", "ты", "он", "мы", "вы", "они"], "de": "Wir wohnen in Berlin.", "en": "We live in Berlin.", "warum_de": "Die Endung -ём/-ем (*живём*) gehört zu *мы*.", "warum_en": "The ending -ём/-ем (*живём*) goes with *мы*."},
-      {"satz": "___ знаете, где метро?", "loesung": "вы", "optionen": ["я", "ты", "он", "мы", "вы", "они"], "de": "Wissen Sie, wo die Metro ist?", "en": "Do you know where the metro is?", "warum_de": "Die Endung -ете (*знаете*) gehört zu *вы* – hier das höfliche „Sie“.", "warum_en": "The ending -ете (*знаете*) goes with *вы* – here the polite “you”."},
-      {"satz": "___ работают в банке.", "loesung": "они", "optionen": ["я", "ты", "он", "мы", "вы", "они"], "de": "Sie arbeiten in einer Bank.", "en": "They work at a bank.", "warum_de": "Die Endung -ют/-ут (*работают*) gehört zu *они*.", "warum_en": "The ending -ют/-ут (*работают*) goes with *они*."},
-      {"satz": "Это Иван. ___ врач.", "loesung": "он", "optionen": ["он", "она", "оно", "они"], "de": "Das ist Iwan. Er ist Arzt.", "en": "This is Ivan. He’s a doctor.", "warum_de": "Iwan ist ein Mann → *он*. „Ist“ fällt im Präsens weg.", "warum_en": "Ivan is a man → *он*. Russian drops “is” in the present tense."},
-      {"satz": "Это Анна. ___ студентка.", "loesung": "она", "optionen": ["он", "она", "оно", "они"], "de": "Das ist Anna. Sie ist Studentin.", "en": "This is Anna. She’s a student.", "warum_de": "Anna ist eine Frau → *она*.", "warum_en": "Anna is a woman → *она*."},
-      {"satz": "Где мама? – ___ дома.", "loesung": "она", "optionen": ["он", "она", "оно", "они"], "de": "Wo ist Mama? – Sie ist zu Hause.", "en": "Where’s Mum? – She’s at home.", "warum_de": "*мама* ist feminin → *она*.", "warum_en": "*мама* is feminine → *она*."},
-      {"satz": "Где папа? – ___ на работе.", "loesung": "он", "optionen": ["он", "она", "оно", "они"], "de": "Wo ist Papa? – Er ist auf der Arbeit.", "en": "Where’s Dad? – He’s at work.", "warum_de": "*папа* endet zwar auf -а, ist aber ein Mann → *он*.", "warum_en": "*папа* ends in -а, but he’s a man → *он*."},
-      {"satz": "Где дети? – ___ в школе.", "loesung": "они", "optionen": ["он", "она", "оно", "они"], "de": "Wo sind die Kinder? – Sie sind in der Schule.", "en": "Where are the kids? – They’re at school.", "warum_de": "*дети* (Kinder) ist Plural → *они*.", "warum_en": "*дети* (children) is plural → *они*."},
-      {"satz": "Где окно? – Вот ___.", "loesung": "оно", "optionen": ["он", "она", "оно", "они"], "de": "Wo ist das Fenster? – Da ist es.", "en": "Where’s the window? – There it is.", "warum_de": "*окно* endet auf -о, ist also neutrum → *оно*.", "warum_en": "*окно* ends in -о, so it’s neuter → *оно*."},
-      {"satz": "___ понимаем по-русски.", "loesung": "мы", "optionen": ["я", "ты", "он", "мы", "вы", "они"], "de": "Wir verstehen Russisch.", "en": "We understand Russian.", "warum_de": "Die Endung -ем (*понимаем*) gehört zu *мы*.", "warum_en": "The ending -ем (*понимаем*) goes with *мы*."}
-    ],
-    "faq_de": [
-      ["Wann sage ich „ты“ und wann „вы“?", "*ты* für Freunde, Familie, Kinder und Gleichaltrige in lockerer Runde. *вы* für Fremde, Ältere, im Beruf – und immer, wenn du mehrere Personen ansprichst."],
-      ["Warum fehlt im russischen Satz das „ist“?", "Im Präsens lässt das Russische das Verb „sein“ weg: *Он врач* – er (ist) Arzt. In der Vergangenheit kommt es zurück: *Он был врачом.*"],
-      ["Kann man das Pronomen weglassen?", "Manchmal, weil die Verbendung schon zeigt, wer gemeint ist. Am Anfang solltest du es aber mitsprechen – das ist nie falsch."]
-    ],
-    "faq_en": [
-      ["When do I use “ты” and when “вы”?", "*ты* for friends, family, children and people your age in casual settings. *вы* for strangers, older people, at work – and whenever you speak to more than one person."],
-      ["Why is there no “is” in Russian sentences?", "Russian drops the verb “to be” in the present tense: *Он врач* – he (is) a doctor. It comes back in the past: *Он был врачом.*"],
-      ["Can I leave out the pronoun?", "Sometimes, because the verb ending already shows who is meant. As a beginner, keep it in – it’s never wrong."]
+    "tabelle": [
+     [
+      "*я*",
+      "ich",
+      "*читаю*"
+     ],
+     [
+      "*ты*",
+      "du",
+      "*читаешь*"
+     ],
+     [
+      "*он / она / оно*",
+      "er / sie / es",
+      "*читает*"
+     ],
+     [
+      "*мы*",
+      "wir",
+      "*читаем*"
+     ],
+     [
+      "*вы*",
+      "ihr / Sie",
+      "*читаете*"
+     ],
+     [
+      "*они*",
+      "sie (Plural)",
+      "*читают*"
+     ]
     ]
-  },
-  {
-    "id": "genus-1", "thema": "genus", "niveau": "A1",
-    "ab_de": "2027-01-01", "ab_en": "2027-01-01",
-    "slug_de": "moj-moja-mojo-uebung", "slug_en": "moy-moya-moyo-exercise",
-    "stichworte_de": ["мой, моя, моё", "Genus im Russischen"], "stichworte_en": ["мой, моя, моё", "Russian noun gender"],
-    "titel_de": "мой, моя oder моё? Genus-Übung mit 12 Sätzen und Lösungen", "titel_en": "мой, моя or моё? Gender exercise with 12 sentences and answers",
-    "kurz_titel_de": "мой, моя, моё", "kurz_titel_en": "мой, моя, моё",
-    "seitentitel_de": "мой, моя, моё – Russisch Genus Übung mit Lösungen", "seitentitel_en": "мой, моя, моё – Russian Gender Exercise with Answers",
-    "beschreibung_de": "Männlich, weiblich oder sächlich? Mit der Endungs-Regel erkennst du das Genus russischer Wörter fast immer – hier mit 12 Übungssätzen zu мой, моя, моё und мои.",
-    "beschreibung_en": "Masculine, feminine or neuter? With the ending rule you can tell the gender of almost any Russian noun – practise it here with 12 sentences on мой, моя, моё and мои.",
-    "kurz_de": "Das Genus erkennst du im Russischen meist an der Endung: **Konsonant** = männlich (*мой брат*), **-а / -я** = weiblich (*моя сестра*), **-о / -е** = sächlich (*моё окно*). Im Plural heißt es immer **мои** (*мои дети*). Ausnahmen wie *папа* (männlich trotz -а) richten sich nach der Person.",
-    "kurz_en": "In Russian you can usually tell the gender from the ending: **consonant** = masculine (*мой брат*), **-а / -я** = feminine (*моя сестра*), **-о / -е** = neuter (*моё окно*). In the plural it’s always **мои** (*мои дети*). Exceptions like *папа* (masculine despite -а) follow the person.",
-    "bild_titel_de": "мой, моя, моё", "bild_titel_en": "мой, моя, моё",
-    "bild_unter_de": "Das Genus an der Endung erkennen", "bild_unter_en": "Spot the gender from the ending",
-    "bild_alt_de": "Infografik: russisches Genus mit мой, моя, моё und мои und Beispielen", "bild_alt_en": "Infographic: Russian noun gender with мой, моя, моё and мои and examples",
-    "tafel_de": [["männlich: Konsonant", "мой брат"], ["männlich: -й", "мой музей"], ["weiblich: -а", "моя сестра"], ["weiblich: -я", "моя тётя"], ["sächlich: -о", "моё окно"], ["sächlich: -е", "моё море"], ["Plural", "мои дети"]],
-    "tafel_en": [["masculine: consonant", "мой брат"], ["masculine: -й", "мой музей"], ["feminine: -а", "моя сестра"], ["feminine: -я", "моя тётя"], ["neuter: -о", "моё окно"], ["neuter: -е", "моё море"], ["plural", "мои дети"]],
-    "intro_de": ["Russisch hat drei Geschlechter wie das Deutsche – aber anders als im Deutschen verrät die Endung fast immer, welches. Das macht *мой, моя, моё* zur idealen ersten Genus-Übung."],
-    "intro_en": ["Russian has three genders – and unlike in many languages, the ending almost always gives it away. That makes *мой, моя, моё* the perfect first gender exercise."],
-    "regel_de": [
-      {"kopf": ["Endung", "Genus", "„mein“"], "tabelle": [["Konsonant, -й", "männlich", "*мой брат, мой музей*"], ["-а, -я", "weiblich", "*моя сестра, моя тётя*"], ["-о, -е", "sächlich", "*моё окно, моё море*"], ["Plural", "–", "*мои дети, мои родители*"]]},
-      "Wörter auf **-ь** können männlich oder weiblich sein (*мой день*, *моя мать*) – die lernst du am besten gleich mit *мой* oder *моя*."
+   },
+   "*вы* ist zugleich das höfliche „Sie“. Unbekannte Erwachsene sprichst du mit *вы* an, Freunde, Familie und Kinder mit *ты*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Pronoun",
+     "English",
+     "читать (to read)"
     ],
-    "regel_en": [
-      {"kopf": ["Ending", "Gender", "“my”"], "tabelle": [["consonant, -й", "masculine", "*мой брат, мой музей*"], ["-а, -я", "feminine", "*моя сестра, моя тётя*"], ["-о, -е", "neuter", "*моё окно, моё море*"], ["plural", "–", "*мои дети, мои родители*"]]},
-      "Nouns ending in **-ь** can be masculine or feminine (*мой день*, *моя мать*) – learn them together with *мой* or *моя*."
-    ],
-    "aufgabe_de": "Wähle *мой, моя, моё* oder *мои*. Dann auf **Prüfen** tippen.",
-    "aufgabe_en": "Choose *мой, моя, моё* or *мои*, then tap **Check**.",
-    "aufgaben": [
-      {"satz": "Это ___ брат.", "loesung": "мой", "optionen": ["мой", "моя", "моё", "мои"], "de": "Das ist mein Bruder.", "en": "This is my brother.", "warum_de": "*брат* endet auf Konsonant → männlich → *мой*.", "warum_en": "*брат* ends in a consonant → masculine → *мой*."},
-      {"satz": "Это ___ сестра.", "loesung": "моя", "optionen": ["мой", "моя", "моё", "мои"], "de": "Das ist meine Schwester.", "en": "This is my sister.", "warum_de": "*сестра* endet auf -а → weiblich → *моя*.", "warum_en": "*сестра* ends in -а → feminine → *моя*."},
-      {"satz": "Где ___ телефон?", "loesung": "мой", "optionen": ["мой", "моя", "моё", "мои"], "de": "Wo ist mein Handy?", "en": "Where’s my phone?", "warum_de": "*телефон* endet auf Konsonant → *мой*.", "warum_en": "*телефон* ends in a consonant → *мой*."},
-      {"satz": "___ мама – учительница.", "loesung": "моя", "optionen": ["мой", "моя", "моё", "мои"], "de": "Meine Mama ist Lehrerin.", "en": "My mum is a teacher.", "warum_de": "*мама* endet auf -а → *моя*.", "warum_en": "*мама* ends in -а → *моя*."},
-      {"satz": "Это ___ окно.", "loesung": "моё", "optionen": ["мой", "моя", "моё", "мои"], "de": "Das ist mein Fenster.", "en": "This is my window.", "warum_de": "*окно* endet auf -о → sächlich → *моё*.", "warum_en": "*окно* ends in -о → neuter → *моё*."},
-      {"satz": "___ дети в школе.", "loesung": "мои", "optionen": ["мой", "моя", "моё", "мои"], "de": "Meine Kinder sind in der Schule.", "en": "My kids are at school.", "warum_de": "*дети* ist Plural → *мои*.", "warum_en": "*дети* is plural → *мои*."},
-      {"satz": "Где ___ сумка?", "loesung": "моя", "optionen": ["мой", "моя", "моё", "мои"], "de": "Wo ist meine Tasche?", "en": "Where’s my bag?", "warum_de": "*сумка* endet auf -а → *моя*.", "warum_en": "*сумка* ends in -а → *моя*."},
-      {"satz": "___ папа – врач.", "loesung": "мой", "optionen": ["мой", "моя", "моё", "мои"], "de": "Mein Papa ist Arzt.", "en": "My dad is a doctor.", "warum_de": "Falle: *папа* endet auf -а, ist aber ein Mann → *мой*.", "warum_en": "Trap: *папа* ends in -а, but he’s a man → *мой*."},
-      {"satz": "Это ___ место.", "loesung": "моё", "optionen": ["мой", "моя", "моё", "мои"], "de": "Das ist mein Platz.", "en": "This is my seat.", "warum_de": "*место* endet auf -о → *моё*.", "warum_en": "*место* ends in -о → *моё*."},
-      {"satz": "___ родители живут в Москве.", "loesung": "мои", "optionen": ["мой", "моя", "моё", "мои"], "de": "Meine Eltern wohnen in Moskau.", "en": "My parents live in Moscow.", "warum_de": "*родители* ist Plural → *мои*.", "warum_en": "*родители* is plural → *мои*."},
-      {"satz": "Это ___ дом.", "loesung": "мой", "optionen": ["мой", "моя", "моё", "мои"], "de": "Das ist mein Haus.", "en": "This is my house.", "warum_de": "*дом* endet auf Konsonant → *мой*.", "warum_en": "*дом* ends in a consonant → *мой*."},
-      {"satz": "___ имя – Анна.", "loesung": "моё", "optionen": ["мой", "моя", "моё", "мои"], "de": "Mein Name ist Anna.", "en": "My name is Anna.", "warum_de": "Falle: Wörter auf -мя wie *имя* sind sächlich → *моё*.", "warum_en": "Trap: nouns ending in -мя like *имя* are neuter → *моё*."}
-    ],
-    "faq_de": [
-      ["Wie erkenne ich das Genus eines russischen Wortes?", "An der Endung: Konsonant oder -й = männlich, -а/-я = weiblich, -о/-е = sächlich. Nur bei -ь musst du das Genus mitlernen."],
-      ["Warum heißt es „мой папа“, obwohl папа auf -а endet?", "Bei Personen zählt das natürliche Geschlecht. *папа, дедушка, дядя* sind Männer und damit männlich."],
-      ["Wie spricht man „моё“ aus?", "Etwa „ma-jó“ – das ё ist immer betont. Im Alltag wird es oft ohne Punkte als *мое* geschrieben."]
-    ],
-    "faq_en": [
-      ["How can I tell the gender of a Russian noun?", "From the ending: consonant or -й = masculine, -а/-я = feminine, -о/-е = neuter. Only nouns ending in -ь need to be memorised."],
-      ["Why is it “мой папа” when папа ends in -а?", "For people, natural gender wins. *папа, дедушка, дядя* are men, so they’re masculine."],
-      ["How do you pronounce “моё”?", "Roughly “ma-YO” – ё is always stressed. In everyday writing it’s often printed without the dots as *мое*."]
+    "tabelle": [
+     [
+      "*я*",
+      "I",
+      "*читаю*"
+     ],
+     [
+      "*ты*",
+      "you (informal)",
+      "*читаешь*"
+     ],
+     [
+      "*он / она / оно*",
+      "he / she / it",
+      "*читает*"
+     ],
+     [
+      "*мы*",
+      "we",
+      "*читаем*"
+     ],
+     [
+      "*вы*",
+      "you (plural / formal)",
+      "*читаете*"
+     ],
+     [
+      "*они*",
+      "they",
+      "*читают*"
+     ]
     ]
-  }
+   },
+   "*вы* is also the polite form of “you”. Use *вы* with adults you don’t know, and *ты* with friends, family and children."
+  ],
+  "aufgabe_de": "Wähle das passende Pronomen. Tipp: Schau auf die Verbendung. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the right pronoun. Tip: look at the verb ending. Then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "___ читаю книгу.",
+    "loesung": "я",
+    "optionen": [
+     "я",
+     "ты",
+     "он",
+     "мы",
+     "вы",
+     "они"
+    ],
+    "de": "Ich lese ein Buch.",
+    "en": "I’m reading a book.",
+    "warum_de": "Die Endung -ю (*читаю*) gehört zu *я*.",
+    "warum_en": "The ending -ю (*читаю*) goes with *я*."
+   },
+   {
+    "satz": "___ говоришь по-русски?",
+    "loesung": "ты",
+    "optionen": [
+     "я",
+     "ты",
+     "он",
+     "мы",
+     "вы",
+     "они"
+    ],
+    "de": "Sprichst du Russisch?",
+    "en": "Do you speak Russian?",
+    "warum_de": "Die Endung -шь (*говоришь*) gehört immer zu *ты*.",
+    "warum_en": "The ending -шь (*говоришь*) always goes with *ты*."
+   },
+   {
+    "satz": "___ живём в Берлине.",
+    "loesung": "мы",
+    "optionen": [
+     "я",
+     "ты",
+     "он",
+     "мы",
+     "вы",
+     "они"
+    ],
+    "de": "Wir wohnen in Berlin.",
+    "en": "We live in Berlin.",
+    "warum_de": "Die Endung -ём/-ем (*живём*) gehört zu *мы*.",
+    "warum_en": "The ending -ём/-ем (*живём*) goes with *мы*."
+   },
+   {
+    "satz": "___ знаете, где метро?",
+    "loesung": "вы",
+    "optionen": [
+     "я",
+     "ты",
+     "он",
+     "мы",
+     "вы",
+     "они"
+    ],
+    "de": "Wissen Sie, wo die Metro ist?",
+    "en": "Do you know where the metro is?",
+    "warum_de": "Die Endung -ете (*знаете*) gehört zu *вы* – hier das höfliche „Sie“.",
+    "warum_en": "The ending -ете (*знаете*) goes with *вы* – here the polite “you”."
+   },
+   {
+    "satz": "___ работают в банке.",
+    "loesung": "они",
+    "optionen": [
+     "я",
+     "ты",
+     "он",
+     "мы",
+     "вы",
+     "они"
+    ],
+    "de": "Sie arbeiten in einer Bank.",
+    "en": "They work at a bank.",
+    "warum_de": "Die Endung -ют/-ут (*работают*) gehört zu *они*.",
+    "warum_en": "The ending -ют/-ут (*работают*) goes with *они*."
+   },
+   {
+    "satz": "Это Иван. ___ врач.",
+    "loesung": "он",
+    "optionen": [
+     "он",
+     "она",
+     "оно",
+     "они"
+    ],
+    "de": "Das ist Iwan. Er ist Arzt.",
+    "en": "This is Ivan. He’s a doctor.",
+    "warum_de": "Iwan ist ein Mann → *он*. „Ist“ fällt im Präsens weg.",
+    "warum_en": "Ivan is a man → *он*. Russian drops “is” in the present tense."
+   },
+   {
+    "satz": "Это Анна. ___ студентка.",
+    "loesung": "она",
+    "optionen": [
+     "он",
+     "она",
+     "оно",
+     "они"
+    ],
+    "de": "Das ist Anna. Sie ist Studentin.",
+    "en": "This is Anna. She’s a student.",
+    "warum_de": "Anna ist eine Frau → *она*.",
+    "warum_en": "Anna is a woman → *она*."
+   },
+   {
+    "satz": "Где мама? – ___ дома.",
+    "loesung": "она",
+    "optionen": [
+     "он",
+     "она",
+     "оно",
+     "они"
+    ],
+    "de": "Wo ist Mama? – Sie ist zu Hause.",
+    "en": "Where’s Mum? – She’s at home.",
+    "warum_de": "*мама* ist feminin → *она*.",
+    "warum_en": "*мама* is feminine → *она*."
+   },
+   {
+    "satz": "Где папа? – ___ на работе.",
+    "loesung": "он",
+    "optionen": [
+     "он",
+     "она",
+     "оно",
+     "они"
+    ],
+    "de": "Wo ist Papa? – Er ist auf der Arbeit.",
+    "en": "Where’s Dad? – He’s at work.",
+    "warum_de": "*папа* endet zwar auf -а, ist aber ein Mann → *он*.",
+    "warum_en": "*папа* ends in -а, but he’s a man → *он*."
+   },
+   {
+    "satz": "Где дети? – ___ в школе.",
+    "loesung": "они",
+    "optionen": [
+     "он",
+     "она",
+     "оно",
+     "они"
+    ],
+    "de": "Wo sind die Kinder? – Sie sind in der Schule.",
+    "en": "Where are the kids? – They’re at school.",
+    "warum_de": "*дети* (Kinder) ist Plural → *они*.",
+    "warum_en": "*дети* (children) is plural → *они*."
+   },
+   {
+    "satz": "Где окно? – Вот ___.",
+    "loesung": "оно",
+    "optionen": [
+     "он",
+     "она",
+     "оно",
+     "они"
+    ],
+    "de": "Wo ist das Fenster? – Da ist es.",
+    "en": "Where’s the window? – There it is.",
+    "warum_de": "*окно* endet auf -о, ist also neutrum → *оно*.",
+    "warum_en": "*окно* ends in -о, so it’s neuter → *оно*."
+   },
+   {
+    "satz": "___ понимаем по-русски.",
+    "loesung": "мы",
+    "optionen": [
+     "я",
+     "ты",
+     "он",
+     "мы",
+     "вы",
+     "они"
+    ],
+    "de": "Wir verstehen Russisch.",
+    "en": "We understand Russian.",
+    "warum_de": "Die Endung -ем (*понимаем*) gehört zu *мы*.",
+    "warum_en": "The ending -ем (*понимаем*) goes with *мы*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann sage ich „ты“ und wann „вы“?",
+    "*ты* für Freunde, Familie, Kinder und Gleichaltrige in lockerer Runde. *вы* für Fremde, Ältere, im Beruf – und immer, wenn du mehrere Personen ansprichst."
+   ],
+   [
+    "Warum fehlt im russischen Satz das „ist“?",
+    "Im Präsens lässt das Russische das Verb „sein“ weg: *Он врач* – er (ist) Arzt. In der Vergangenheit kommt es zurück: *Он был врачом.*"
+   ],
+   [
+    "Kann man das Pronomen weglassen?",
+    "Manchmal, weil die Verbendung schon zeigt, wer gemeint ist. Am Anfang solltest du es aber mitsprechen – das ist nie falsch."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When do I use “ты” and when “вы”?",
+    "*ты* for friends, family, children and people your age in casual settings. *вы* for strangers, older people, at work – and whenever you speak to more than one person."
+   ],
+   [
+    "Why is there no “is” in Russian sentences?",
+    "Russian drops the verb “to be” in the present tense: *Он врач* – he (is) a doctor. It comes back in the past: *Он был врачом.*"
+   ],
+   [
+    "Can I leave out the pronoun?",
+    "Sometimes, because the verb ending already shows who is meant. As a beginner, keep it in – it’s never wrong."
+   ]
+  ]
+ },
+ {
+  "id": "genus-1",
+  "thema": "genus",
+  "niveau": "A1",
+  "ab_de": "2027-01-01",
+  "ab_en": "2027-01-01",
+  "slug_de": "moj-moja-mojo-uebung",
+  "slug_en": "moy-moya-moyo-exercise",
+  "stichworte_de": [
+   "мой, моя, моё",
+   "Genus im Russischen"
+  ],
+  "stichworte_en": [
+   "мой, моя, моё",
+   "Russian noun gender"
+  ],
+  "titel_de": "мой, моя oder моё? Genus-Übung mit 12 Sätzen und Lösungen",
+  "titel_en": "мой, моя or моё? Gender exercise with 12 sentences and answers",
+  "kurz_titel_de": "мой, моя, моё",
+  "kurz_titel_en": "мой, моя, моё",
+  "seitentitel_de": "мой, моя, моё – Russisch Genus Übung mit Lösungen",
+  "seitentitel_en": "мой, моя, моё – Russian Gender Exercise with Answers",
+  "beschreibung_de": "Männlich, weiblich oder sächlich? Mit der Endungs-Regel erkennst du das Genus russischer Wörter fast immer – hier mit 12 Übungssätzen zu мой, моя, моё und мои.",
+  "beschreibung_en": "Masculine, feminine or neuter? With the ending rule you can tell the gender of almost any Russian noun – practise it here with 12 sentences on мой, моя, моё and мои.",
+  "kurz_de": "Das Genus erkennst du im Russischen meist an der Endung: **Konsonant** = männlich (*мой брат*), **-а / -я** = weiblich (*моя сестра*), **-о / -е** = sächlich (*моё окно*). Im Plural heißt es immer **мои** (*мои дети*). Ausnahmen wie *папа* (männlich trotz -а) richten sich nach der Person.",
+  "kurz_en": "In Russian you can usually tell the gender from the ending: **consonant** = masculine (*мой брат*), **-а / -я** = feminine (*моя сестра*), **-о / -е** = neuter (*моё окно*). In the plural it’s always **мои** (*мои дети*). Exceptions like *папа* (masculine despite -а) follow the person.",
+  "bild_titel_de": "мой, моя, моё",
+  "bild_titel_en": "мой, моя, моё",
+  "bild_unter_de": "Das Genus an der Endung erkennen",
+  "bild_unter_en": "Spot the gender from the ending",
+  "bild_alt_de": "Infografik: russisches Genus mit мой, моя, моё und мои und Beispielen",
+  "bild_alt_en": "Infographic: Russian noun gender with мой, моя, моё and мои and examples",
+  "tafel_de": [
+   [
+    "männlich: Konsonant",
+    "мой брат"
+   ],
+   [
+    "männlich: -й",
+    "мой музей"
+   ],
+   [
+    "weiblich: -а",
+    "моя сестра"
+   ],
+   [
+    "weiblich: -я",
+    "моя тётя"
+   ],
+   [
+    "sächlich: -о",
+    "моё окно"
+   ],
+   [
+    "sächlich: -е",
+    "моё море"
+   ],
+   [
+    "Plural",
+    "мои дети"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "masculine: consonant",
+    "мой брат"
+   ],
+   [
+    "masculine: -й",
+    "мой музей"
+   ],
+   [
+    "feminine: -а",
+    "моя сестра"
+   ],
+   [
+    "feminine: -я",
+    "моя тётя"
+   ],
+   [
+    "neuter: -о",
+    "моё окно"
+   ],
+   [
+    "neuter: -е",
+    "моё море"
+   ],
+   [
+    "plural",
+    "мои дети"
+   ]
+  ],
+  "intro_de": [
+   "Russisch hat drei Geschlechter wie das Deutsche – aber anders als im Deutschen verrät die Endung fast immer, welches. Das macht *мой, моя, моё* zur idealen ersten Genus-Übung."
+  ],
+  "intro_en": [
+   "Russian has three genders – and unlike in many languages, the ending almost always gives it away. That makes *мой, моя, моё* the perfect first gender exercise."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Endung",
+     "Genus",
+     "„mein“"
+    ],
+    "tabelle": [
+     [
+      "Konsonant, -й",
+      "männlich",
+      "*мой брат, мой музей*"
+     ],
+     [
+      "-а, -я",
+      "weiblich",
+      "*моя сестра, моя тётя*"
+     ],
+     [
+      "-о, -е",
+      "sächlich",
+      "*моё окно, моё море*"
+     ],
+     [
+      "Plural",
+      "–",
+      "*мои дети, мои родители*"
+     ]
+    ]
+   },
+   "Wörter auf **-ь** können männlich oder weiblich sein (*мой день*, *моя мать*) – die lernst du am besten gleich mit *мой* oder *моя*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Ending",
+     "Gender",
+     "“my”"
+    ],
+    "tabelle": [
+     [
+      "consonant, -й",
+      "masculine",
+      "*мой брат, мой музей*"
+     ],
+     [
+      "-а, -я",
+      "feminine",
+      "*моя сестра, моя тётя*"
+     ],
+     [
+      "-о, -е",
+      "neuter",
+      "*моё окно, моё море*"
+     ],
+     [
+      "plural",
+      "–",
+      "*мои дети, мои родители*"
+     ]
+    ]
+   },
+   "Nouns ending in **-ь** can be masculine or feminine (*мой день*, *моя мать*) – learn them together with *мой* or *моя*."
+  ],
+  "aufgabe_de": "Wähle *мой, моя, моё* oder *мои*. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose *мой, моя, моё* or *мои*, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Это ___ брат.",
+    "loesung": "мой",
+    "optionen": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "de": "Das ist mein Bruder.",
+    "en": "This is my brother.",
+    "warum_de": "*брат* endet auf Konsonant → männlich → *мой*.",
+    "warum_en": "*брат* ends in a consonant → masculine → *мой*."
+   },
+   {
+    "satz": "Это ___ сестра.",
+    "loesung": "моя",
+    "optionen": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "de": "Das ist meine Schwester.",
+    "en": "This is my sister.",
+    "warum_de": "*сестра* endet auf -а → weiblich → *моя*.",
+    "warum_en": "*сестра* ends in -а → feminine → *моя*."
+   },
+   {
+    "satz": "Где ___ телефон?",
+    "loesung": "мой",
+    "optionen": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "de": "Wo ist mein Handy?",
+    "en": "Where’s my phone?",
+    "warum_de": "*телефон* endet auf Konsonant → *мой*.",
+    "warum_en": "*телефон* ends in a consonant → *мой*."
+   },
+   {
+    "satz": "___ мама – учительница.",
+    "loesung": "моя",
+    "optionen": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "de": "Meine Mama ist Lehrerin.",
+    "en": "My mum is a teacher.",
+    "warum_de": "*мама* endet auf -а → *моя*.",
+    "warum_en": "*мама* ends in -а → *моя*."
+   },
+   {
+    "satz": "Это ___ окно.",
+    "loesung": "моё",
+    "optionen": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "de": "Das ist mein Fenster.",
+    "en": "This is my window.",
+    "warum_de": "*окно* endet auf -о → sächlich → *моё*.",
+    "warum_en": "*окно* ends in -о → neuter → *моё*."
+   },
+   {
+    "satz": "___ дети в школе.",
+    "loesung": "мои",
+    "optionen": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "de": "Meine Kinder sind in der Schule.",
+    "en": "My kids are at school.",
+    "warum_de": "*дети* ist Plural → *мои*.",
+    "warum_en": "*дети* is plural → *мои*."
+   },
+   {
+    "satz": "Где ___ сумка?",
+    "loesung": "моя",
+    "optionen": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "de": "Wo ist meine Tasche?",
+    "en": "Where’s my bag?",
+    "warum_de": "*сумка* endet auf -а → *моя*.",
+    "warum_en": "*сумка* ends in -а → *моя*."
+   },
+   {
+    "satz": "___ папа – врач.",
+    "loesung": "мой",
+    "optionen": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "de": "Mein Papa ist Arzt.",
+    "en": "My dad is a doctor.",
+    "warum_de": "Falle: *папа* endet auf -а, ist aber ein Mann → *мой*.",
+    "warum_en": "Trap: *папа* ends in -а, but he’s a man → *мой*."
+   },
+   {
+    "satz": "Это ___ место.",
+    "loesung": "моё",
+    "optionen": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "de": "Das ist mein Platz.",
+    "en": "This is my seat.",
+    "warum_de": "*место* endet auf -о → *моё*.",
+    "warum_en": "*место* ends in -о → *моё*."
+   },
+   {
+    "satz": "___ родители живут в Москве.",
+    "loesung": "мои",
+    "optionen": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "de": "Meine Eltern wohnen in Moskau.",
+    "en": "My parents live in Moscow.",
+    "warum_de": "*родители* ist Plural → *мои*.",
+    "warum_en": "*родители* is plural → *мои*."
+   },
+   {
+    "satz": "Это ___ дом.",
+    "loesung": "мой",
+    "optionen": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "de": "Das ist mein Haus.",
+    "en": "This is my house.",
+    "warum_de": "*дом* endet auf Konsonant → *мой*.",
+    "warum_en": "*дом* ends in a consonant → *мой*."
+   },
+   {
+    "satz": "___ имя – Анна.",
+    "loesung": "моё",
+    "optionen": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "de": "Mein Name ist Anna.",
+    "en": "My name is Anna.",
+    "warum_de": "Falle: Wörter auf -мя wie *имя* sind sächlich → *моё*.",
+    "warum_en": "Trap: nouns ending in -мя like *имя* are neuter → *моё*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wie erkenne ich das Genus eines russischen Wortes?",
+    "An der Endung: Konsonant oder -й = männlich, -а/-я = weiblich, -о/-е = sächlich. Nur bei -ь musst du das Genus mitlernen."
+   ],
+   [
+    "Warum heißt es „мой папа“, obwohl папа auf -а endet?",
+    "Bei Personen zählt das natürliche Geschlecht. *папа, дедушка, дядя* sind Männer und damit männlich."
+   ],
+   [
+    "Wie spricht man „моё“ aus?",
+    "Etwa „ma-jó“ – das ё ist immer betont. Im Alltag wird es oft ohne Punkte als *мое* geschrieben."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How can I tell the gender of a Russian noun?",
+    "From the ending: consonant or -й = masculine, -а/-я = feminine, -о/-е = neuter. Only nouns ending in -ь need to be memorised."
+   ],
+   [
+    "Why is it “мой папа” when папа ends in -а?",
+    "For people, natural gender wins. *папа, дедушка, дядя* are men, so they’re masculine."
+   ],
+   [
+    "How do you pronounce “моё”?",
+    "Roughly “ma-YO” – ё is always stressed. In everyday writing it’s often printed without the dots as *мое*."
+   ]
+  ]
+ },
+ {
+  "id": "kyrillisch-1",
+  "thema": "alphabet",
+  "niveau": "A1",
+  "ab_de": "2027-01-08",
+  "ab_en": "2027-01-08",
+  "slug_de": "kyrillisch-lesen-uebung",
+  "slug_en": "read-cyrillic-exercise",
+  "stichworte_de": [
+   "Kyrillisch lesen",
+   "falsche Freunde"
+  ],
+  "stichworte_en": [
+   "read Cyrillic",
+   "false friends"
+  ],
+  "titel_de": "Kyrillisch lesen: Übung mit 12 Wörtern und falschen Freunden",
+  "titel_en": "Read Cyrillic: exercise with 12 words and false friends",
+  "kurz_titel_de": "Kyrillisch lesen",
+  "kurz_titel_en": "reading Cyrillic",
+  "seitentitel_de": "Kyrillisch lesen üben: Übung mit Lösungen",
+  "seitentitel_en": "Read Cyrillic: Practice Exercise with Answers",
+  "beschreibung_de": "В ist ein W, Р ein R, Н ein N: Mit 12 Sätzen übst du, russische Wörter mit den kyrillischen falschen Freunden sicher zu lesen – mit Lösung zu jedem Wort.",
+  "beschreibung_en": "В is a V, Р an R, Н an N: 12 sentences to practise reading Russian words with the tricky Cyrillic false friends – with an answer for every word.",
+  "kurz_de": "Die größte Falle beim Kyrillisch-Lesen sind Buchstaben, die wie lateinische aussehen, aber anders klingen: **В** = W, **Р** = R, **С** = S, **Н** = N, **У** = U, **Х** = Ch. Wer *ресторан* als „pectopah“ liest, hat sie noch nicht verinnerlicht. Lies jedes Wort laut – dann erkennst du *ресторан* als „restoran“.",
+  "kurz_en": "The biggest trap when reading Cyrillic is letters that look Latin but sound different: **В** = V, **Р** = R, **С** = S, **Н** = N, **У** = U, **Х** = Kh. If you read *ресторан* as “pectopah”, they haven’t sunk in yet. Read every word out loud – then *ресторан* becomes “restoran”.",
+  "bild_titel_de": "Falsche Freunde",
+  "bild_titel_en": "False friends",
+  "bild_unter_de": "Kyrillische Buchstaben, die täuschen",
+  "bild_unter_en": "Cyrillic letters that fool you",
+  "bild_alt_de": "Infografik: kyrillische Buchstaben, die wie lateinische aussehen, mit ihrer echten Aussprache",
+  "bild_alt_en": "Infographic: Cyrillic letters that look like Latin ones, with their real sounds",
+  "tafel_de": [
+   [
+    "sieht aus wie B, klingt wie W",
+    "В"
+   ],
+   [
+    "sieht aus wie P, klingt wie R",
+    "Р"
+   ],
+   [
+    "sieht aus wie C, klingt wie S",
+    "С"
+   ],
+   [
+    "sieht aus wie H, klingt wie N",
+    "Н"
+   ],
+   [
+    "sieht aus wie y, klingt wie U",
+    "У"
+   ],
+   [
+    "sieht aus wie X, klingt wie Ch",
+    "Х"
+   ],
+   [
+    "Beispiel: restoran",
+    "ресторан"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "looks like B, sounds like V",
+    "В"
+   ],
+   [
+    "looks like P, sounds like R",
+    "Р"
+   ],
+   [
+    "looks like C, sounds like S",
+    "С"
+   ],
+   [
+    "looks like H, sounds like N",
+    "Н"
+   ],
+   [
+    "looks like y, sounds like U",
+    "У"
+   ],
+   [
+    "looks like X, sounds like Kh",
+    "Х"
+   ],
+   [
+    "example: restoran",
+    "ресторан"
+   ]
+  ],
+  "intro_de": [
+   "Viele russische Wörter kennst du längst – du erkennst sie nur noch nicht. *ресторан, такси, банк, музей*: Sobald du sie laut liest, sind sie da. In dieser Übung liest du die Übersetzung und suchst das passende Wort."
+  ],
+  "intro_en": [
+   "You already know lots of Russian words – you just don’t recognise them yet. *ресторан, такси, банк, музей*: read them out loud and they click. In this exercise you read the translation and find the matching word."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Buchstabe",
+     "Klang",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "*В в*",
+      "W",
+      "*вино* – Wein"
+     ],
+     [
+      "*Р р*",
+      "gerolltes R",
+      "*ресторан* – Restaurant"
+     ],
+     [
+      "*С с*",
+      "scharfes S",
+      "*суп* – Suppe"
+     ],
+     [
+      "*Н н*",
+      "N",
+      "*нет* – nein"
+     ],
+     [
+      "*У у*",
+      "U",
+      "*университет* – Universität"
+     ],
+     [
+      "*Х х*",
+      "Ch wie in „Bach“",
+      "*хлеб* – Brot"
+     ],
+     [
+      "*Е е*",
+      "Je",
+      "*метро* – Metro (gesprochen „mjetro“)"
+     ]
+    ]
+   },
+   "Die ehrlichen Buchstaben **А, К, М, О, Т** klingen dagegen fast wie im Deutschen."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Letter",
+     "Sound",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "*В в*",
+      "V",
+      "*вино* – wine"
+     ],
+     [
+      "*Р р*",
+      "rolled R",
+      "*ресторан* – restaurant"
+     ],
+     [
+      "*С с*",
+      "S",
+      "*суп* – soup"
+     ],
+     [
+      "*Н н*",
+      "N",
+      "*нет* – no"
+     ],
+     [
+      "*У у*",
+      "OO",
+      "*университет* – university"
+     ],
+     [
+      "*Х х*",
+      "KH, as in Scottish “loch”",
+      "*хлеб* – bread"
+     ],
+     [
+      "*Е е*",
+      "YE",
+      "*метро* – metro (said “myetro”)"
+     ]
+    ]
+   },
+   "The honest letters **А, К, М, О, Т**, on the other hand, sound almost like in English."
+  ],
+  "aufgabe_de": "Lies die deutsche Übersetzung und wähle das passende russische Wort. Lies alle Möglichkeiten laut! Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Read the English translation and choose the matching Russian word. Read every option out loud! Then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Мы идём в ___.",
+    "loesung": "ресторан",
+    "optionen": [
+     "ресторан",
+     "театр",
+     "банк"
+    ],
+    "de": "Wir gehen ins Restaurant.",
+    "en": "We’re going to the restaurant.",
+    "warum_de": "*ресторан* = r-e-s-t-o-r-a-n. Р ist R, С ist S, Н ist N.",
+    "warum_en": "*ресторан* = r-e-s-t-o-r-a-n. Р is R, С is S, Н is N."
+   },
+   {
+    "satz": "Где ___?",
+    "loesung": "метро",
+    "optionen": [
+     "метро",
+     "музей",
+     "парк"
+    ],
+    "de": "Wo ist die Metro?",
+    "en": "Where is the metro?",
+    "warum_de": "*метро* = m-je-t-r-o.",
+    "warum_en": "*метро* = m-ye-t-r-o."
+   },
+   {
+    "satz": "Я пью ___.",
+    "loesung": "вино",
+    "optionen": [
+     "вино",
+     "кино",
+     "пиво"
+    ],
+    "de": "Ich trinke Wein.",
+    "en": "I’m drinking wine.",
+    "warum_de": "В ist W: *вино* = wino. *кино* ist das Kino, *пиво* das Bier.",
+    "warum_en": "В is V: *вино* = vino. *кино* is cinema, *пиво* is beer."
+   },
+   {
+    "satz": "Это мой ___.",
+    "loesung": "паспорт",
+    "optionen": [
+     "паспорт",
+     "спорт",
+     "порт"
+    ],
+    "de": "Das ist mein Reisepass.",
+    "en": "This is my passport.",
+    "warum_de": "П ist P, Р ist R: *паспорт* = pasport.",
+    "warum_en": "П is P, Р is R: *паспорт* = pasport."
+   },
+   {
+    "satz": "Можно ___?",
+    "loesung": "суп",
+    "optionen": [
+     "суп",
+     "сок",
+     "сыр"
+    ],
+    "de": "Kann ich eine Suppe haben?",
+    "en": "Could I have soup?",
+    "warum_de": "С ist S, У ist U: *суп* = sup. *сок* ist Saft, *сыр* Käse.",
+    "warum_en": "С is S, У is U: *суп* = sup. *сок* is juice, *сыр* is cheese."
+   },
+   {
+    "satz": "Где здесь ___?",
+    "loesung": "банк",
+    "optionen": [
+     "банк",
+     "бар",
+     "парк"
+    ],
+    "de": "Wo ist hier eine Bank?",
+    "en": "Where is there a bank here?",
+    "warum_de": "Н ist N: *банк* = bank.",
+    "warum_en": "Н is N: *банк* = bank."
+   },
+   {
+    "satz": "Я студент. Я учусь в ___.",
+    "loesung": "университете",
+    "optionen": [
+     "университете",
+     "ресторане",
+     "театре"
+    ],
+    "de": "Ich bin Student. Ich studiere an der Universität.",
+    "en": "I’m a student. I study at university.",
+    "warum_de": "У ist U, Н ist N, В ist W: *университет* = uniwersitjet.",
+    "warum_en": "У is U, Н is N, В is V: *университет* = universityet."
+   },
+   {
+    "satz": "Вот ___.",
+    "loesung": "такси",
+    "optionen": [
+     "такси",
+     "тест",
+     "текст"
+    ],
+    "de": "Da ist ein Taxi.",
+    "en": "There’s a taxi.",
+    "warum_de": "Т, А, К sind ehrlich, С ist S: *такси* = taksi.",
+    "warum_en": "Т, А, К are honest, С is S: *такси* = taksi."
+   },
+   {
+    "satz": "Хочешь ___?",
+    "loesung": "хлеб",
+    "optionen": [
+     "хлеб",
+     "хор",
+     "холм"
+    ],
+    "de": "Willst du Brot?",
+    "en": "Do you want some bread?",
+    "warum_de": "Х ist Ch wie in „Bach“: *хлеб* = chljeb.",
+    "warum_en": "Х is KH: *хлеб* = khlyeb."
+   },
+   {
+    "satz": "Где ___?",
+    "loesung": "музей",
+    "optionen": [
+     "музей",
+     "музыка",
+     "метро"
+    ],
+    "de": "Wo ist das Museum?",
+    "en": "Where is the museum?",
+    "warum_de": "У ist U, З ist ein stimmhaftes S: *музей* = musej.",
+    "warum_en": "У is OO, З is Z: *музей* = muzey."
+   },
+   {
+    "satz": "Мне нравится ___.",
+    "loesung": "футбол",
+    "optionen": [
+     "футбол",
+     "фото",
+     "фильм"
+    ],
+    "de": "Ich mag Fußball.",
+    "en": "I like football.",
+    "warum_de": "Ф ist F, У ist U: *футбол* = futbol.",
+    "warum_en": "Ф is F, У is OO: *футбол* = futbol."
+   },
+   {
+    "satz": "Это не кофе, это ___.",
+    "loesung": "чай",
+    "optionen": [
+     "чай",
+     "сок",
+     "суп"
+    ],
+    "de": "Das ist kein Kaffee, das ist Tee.",
+    "en": "This isn’t coffee, it’s tea.",
+    "warum_de": "Ч ist Tsch, Й ein kurzes i: *чай* = tschai.",
+    "warum_en": "Ч is CH, Й is a short Y: *чай* = chai."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wie lange dauert es, Kyrillisch zu lesen?",
+    "Die 33 Buchstaben kennen die meisten nach ein bis zwei Wochen. Flüssig lesen, ohne Buchstabe für Buchstabe zu entziffern, dauert vier bis sechs Wochen tägliches Üben."
+   ],
+   [
+    "Welche kyrillischen Buchstaben sind am schwierigsten?",
+    "Die falschen Freunde В, Р, С, Н, У, Х – weil das Auge sie automatisch lateinisch liest. Ganz neue Buchstaben wie Ж oder Щ fallen dagegen auf und sind schneller gelernt."
+   ],
+   [
+    "Sollte ich mit Umschrift lernen?",
+    "Nur ganz am Anfang. Wer lange mit *spasibo* statt *спасибо* lernt, gewöhnt sich die Umschrift an und liest später langsamer."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How long does it take to read Cyrillic?",
+    "Most people know all 33 letters after one or two weeks. Reading fluently, without decoding letter by letter, takes four to six weeks of daily practice."
+   ],
+   [
+    "Which Cyrillic letters are the hardest?",
+    "The false friends В, Р, С, Н, У, Х – your eyes read them as Latin letters automatically. Completely new letters like Ж or Щ stand out and are learned faster."
+   ],
+   [
+    "Should I learn with transliteration?",
+    "Only at the very start. If you rely on *spasibo* instead of *спасибо* for too long, you’ll read more slowly later."
+   ]
+  ]
+ },
+ {
+  "id": "u-menja-est-1",
+  "thema": "haben",
+  "niveau": "A1",
+  "ab_de": "2027-01-15",
+  "ab_en": "2027-01-15",
+  "slug_de": "u-menja-jest-uebung",
+  "slug_en": "u-menya-yest-exercise",
+  "stichworte_de": [
+   "у меня есть",
+   "haben auf Russisch"
+  ],
+  "stichworte_en": [
+   "у меня есть",
+   "to have in Russian"
+  ],
+  "titel_de": "у меня есть: „haben“ auf Russisch – Übung mit Lösungen",
+  "titel_en": "у меня есть: “to have” in Russian – exercise with answers",
+  "kurz_titel_de": "у меня есть",
+  "kurz_titel_en": "у меня есть",
+  "seitentitel_de": "у меня есть Übung: haben auf Russisch (A1)",
+  "seitentitel_en": "у меня есть Exercise: To Have in Russian (A1)",
+  "beschreibung_de": "Ich habe, du hast, er hat: wie „haben“ auf Russisch mit у меня есть funktioniert, alle Formen in einer Tabelle und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "I have, you have, he has: how “to have” works in Russian with у меня есть, all forms in one table and 12 practice sentences with answers.",
+  "kurz_de": "„Haben“ heißt auf Russisch **у + Person + есть**, wörtlich „bei mir ist“: **у меня есть** (ich habe), **у тебя есть** (du hast), **у него / у неё есть** (er / sie hat), **у нас есть** (wir haben), **у вас есть** (ihr habt / Sie haben), **у них есть** (sie haben). *У меня есть брат.* – Ich habe einen Bruder.",
+  "kurz_en": "“To have” in Russian is **у + person + есть**, literally “by me there is”: **у меня есть** (I have), **у тебя есть** (you have), **у него / у неё есть** (he / she has), **у нас есть** (we have), **у вас есть** (you have, plural/formal), **у них есть** (they have). *У меня есть брат.* – I have a brother.",
+  "bild_titel_de": "у меня есть",
+  "bild_titel_en": "у меня есть",
+  "bild_unter_de": "So sagt man „haben“ auf Russisch",
+  "bild_unter_en": "How to say “to have” in Russian",
+  "bild_alt_de": "Infografik: у меня есть, у тебя есть und alle Formen mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: у меня есть, у тебя есть and all forms with English translation",
+  "tafel_de": [
+   [
+    "ich habe",
+    "у меня есть"
+   ],
+   [
+    "du hast",
+    "у тебя есть"
+   ],
+   [
+    "er hat",
+    "у него есть"
+   ],
+   [
+    "sie hat",
+    "у неё есть"
+   ],
+   [
+    "wir haben",
+    "у нас есть"
+   ],
+   [
+    "ihr habt / Sie haben",
+    "у вас есть"
+   ],
+   [
+    "sie haben",
+    "у них есть"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I have",
+    "у меня есть"
+   ],
+   [
+    "you have",
+    "у тебя есть"
+   ],
+   [
+    "he has",
+    "у него есть"
+   ],
+   [
+    "she has",
+    "у неё есть"
+   ],
+   [
+    "we have",
+    "у нас есть"
+   ],
+   [
+    "you have (pl./formal)",
+    "у вас есть"
+   ],
+   [
+    "they have",
+    "у них есть"
+   ]
+  ],
+  "intro_de": [
+   "Es gibt ein russisches Verb für „haben“ (*иметь*), aber im Alltag benutzt es kaum jemand. Stattdessen sagt man: „Bei mir ist ein Hund.“ Das klingt am Anfang seltsam – und sitzt nach dieser Übung."
+  ],
+  "intro_en": [
+   "Russian has a verb for “to have” (*иметь*), but hardly anyone uses it in daily life. Instead, people say “by me there is a dog”. It sounds odd at first – and it’ll stick after this exercise."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Person",
+     "„haben“",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "ich",
+      "*у меня есть*",
+      "*У меня есть кошка.*"
+     ],
+     [
+      "du",
+      "*у тебя есть*",
+      "*У тебя есть время?*"
+     ],
+     [
+      "er",
+      "*у него есть*",
+      "*У него есть машина.*"
+     ],
+     [
+      "sie",
+      "*у неё есть*",
+      "*У неё есть сын.*"
+     ],
+     [
+      "wir",
+      "*у нас есть*",
+      "*У нас есть дача.*"
+     ],
+     [
+      "ihr / Sie",
+      "*у вас есть*",
+      "*У вас есть меню?*"
+     ],
+     [
+      "sie (Pl.)",
+      "*у них есть*",
+      "*У них есть дети.*"
+     ]
+    ]
+   },
+   "Mit einem Namen: *у* + Genitiv – *у Анны есть собака* (Anna hat einen Hund), *у Ивана есть брат*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Person",
+     "“to have”",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "I",
+      "*у меня есть*",
+      "*У меня есть кошка.*"
+     ],
+     [
+      "you",
+      "*у тебя есть*",
+      "*У тебя есть время?*"
+     ],
+     [
+      "he",
+      "*у него есть*",
+      "*У него есть машина.*"
+     ],
+     [
+      "she",
+      "*у неё есть*",
+      "*У неё есть сын.*"
+     ],
+     [
+      "we",
+      "*у нас есть*",
+      "*У нас есть дача.*"
+     ],
+     [
+      "you (pl./formal)",
+      "*у вас есть*",
+      "*У вас есть меню?*"
+     ],
+     [
+      "they",
+      "*у них есть*",
+      "*У них есть дети.*"
+     ]
+    ]
+   },
+   "With a name: *у* + genitive – *у Анны есть собака* (Anna has a dog), *у Ивана есть брат*."
+  ],
+  "aufgabe_de": "Wähle die passende Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the right form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "У ___ есть брат. (ich)",
+    "loesung": "меня",
+    "optionen": [
+     "меня",
+     "тебя",
+     "него",
+     "нас"
+    ],
+    "de": "Ich habe einen Bruder.",
+    "en": "I have a brother.",
+    "warum_de": "ich → *у меня*.",
+    "warum_en": "I → *у меня*."
+   },
+   {
+    "satz": "У ___ есть время? (du)",
+    "loesung": "тебя",
+    "optionen": [
+     "меня",
+     "тебя",
+     "вас",
+     "неё"
+    ],
+    "de": "Hast du Zeit?",
+    "en": "Do you have time?",
+    "warum_de": "du → *у тебя*.",
+    "warum_en": "you (informal) → *у тебя*."
+   },
+   {
+    "satz": "Это Олег. У ___ есть собака.",
+    "loesung": "него",
+    "optionen": [
+     "него",
+     "неё",
+     "них"
+    ],
+    "de": "Das ist Oleg. Er hat einen Hund.",
+    "en": "This is Oleg. He has a dog.",
+    "warum_de": "er → *у него* (nach *у* mit н-).",
+    "warum_en": "he → *у него* (with н- after *у*)."
+   },
+   {
+    "satz": "Это Маша. У ___ есть кошка.",
+    "loesung": "неё",
+    "optionen": [
+     "него",
+     "неё",
+     "них"
+    ],
+    "de": "Das ist Mascha. Sie hat eine Katze.",
+    "en": "This is Masha. She has a cat.",
+    "warum_de": "sie (eine Frau) → *у неё*.",
+    "warum_en": "she → *у неё*."
+   },
+   {
+    "satz": "У ___ есть дача. (wir)",
+    "loesung": "нас",
+    "optionen": [
+     "нас",
+     "вас",
+     "них"
+    ],
+    "de": "Wir haben eine Datscha.",
+    "en": "We have a dacha.",
+    "warum_de": "wir → *у нас*.",
+    "warum_en": "we → *у нас*."
+   },
+   {
+    "satz": "Извините, у ___ есть меню на английском?",
+    "loesung": "вас",
+    "optionen": [
+     "тебя",
+     "вас",
+     "нас"
+    ],
+    "de": "Entschuldigung, haben Sie eine Speisekarte auf Englisch?",
+    "en": "Excuse me, do you have a menu in English?",
+    "warum_de": "Höflich „Sie“ → *у вас*.",
+    "warum_en": "Formal “you” → *у вас*."
+   },
+   {
+    "satz": "У ___ есть дети? (sie, Plural)",
+    "loesung": "них",
+    "optionen": [
+     "него",
+     "неё",
+     "них"
+    ],
+    "de": "Haben sie Kinder?",
+    "en": "Do they have children?",
+    "warum_de": "sie (Plural) → *у них*.",
+    "warum_en": "they → *у них*."
+   },
+   {
+    "satz": "У ___ есть машина. (ich)",
+    "loesung": "меня",
+    "optionen": [
+     "меня",
+     "мне",
+     "я"
+    ],
+    "de": "Ich habe ein Auto.",
+    "en": "I have a car.",
+    "warum_de": "Nach *у* steht immer *меня*, nie *я* oder *мне*.",
+    "warum_en": "After *у* it’s always *меня*, never *я* or *мне*."
+   },
+   {
+    "satz": "У ___ есть вопрос. (ich)",
+    "loesung": "меня",
+    "optionen": [
+     "меня",
+     "тебя",
+     "вас"
+    ],
+    "de": "Ich habe eine Frage.",
+    "en": "I have a question.",
+    "warum_de": "ich → *у меня*. Ein Satz, den du im Unterricht oft brauchst!",
+    "warum_en": "I → *у меня*. A sentence you’ll need a lot in class!"
+   },
+   {
+    "satz": "У ___ сегодня день рождения! (du)",
+    "loesung": "тебя",
+    "optionen": [
+     "меня",
+     "тебя",
+     "него"
+    ],
+    "de": "Du hast heute Geburtstag!",
+    "en": "It’s your birthday today!",
+    "warum_de": "du → *у тебя*. Ohne *есть*, weil es um das Ereignis geht, nicht darum, ob es existiert.",
+    "warum_en": "you → *у тебя*. No *есть* here – the focus is the event, not whether it exists."
+   },
+   {
+    "satz": "У ___ есть билеты? (ihr)",
+    "loesung": "вас",
+    "optionen": [
+     "нас",
+     "вас",
+     "них"
+    ],
+    "de": "Habt ihr Tickets?",
+    "en": "Do you (all) have tickets?",
+    "warum_de": "ihr → *у вас*.",
+    "warum_en": "you (plural) → *у вас*."
+   },
+   {
+    "satz": "У ___ всё хорошо. (wir)",
+    "loesung": "нас",
+    "optionen": [
+     "нас",
+     "них",
+     "вас"
+    ],
+    "de": "Bei uns ist alles gut.",
+    "en": "Everything’s fine with us.",
+    "warum_de": "*у нас* heißt auch „bei uns“ – hier ohne *есть*.",
+    "warum_en": "*у нас* also means “with us / at our place” – here without *есть*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Warum sagt man auf Russisch nicht einfach „ich habe“?",
+    "Das Verb *иметь* gibt es, es klingt im Alltag aber steif. Russisch drückt Besitz lieber als „bei mir ist“ aus: *у меня есть*."
+   ],
+   [
+    "Wann lässt man „есть“ weg?",
+    "Wenn klar ist, dass etwas existiert, und es um eine Eigenschaft geht: *У меня болит голова* (Ich habe Kopfschmerzen), *У него голубые глаза* (Er hat blaue Augen)."
+   ],
+   [
+    "Wie sage ich „Ich habe keinen …“?",
+    "Mit *нет* + Genitiv: *У меня нет машины.* – Ich habe kein Auto. Das ist eine eigene Übung wert."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Why doesn’t Russian just say “I have”?",
+    "The verb *иметь* exists, but it sounds stiff in everyday speech. Russian prefers “by me there is”: *у меня есть*."
+   ],
+   [
+    "When do you leave out “есть”?",
+    "When it’s clear something exists and you’re describing it: *У меня болит голова* (I have a headache), *У него голубые глаза* (He has blue eyes)."
+   ],
+   [
+    "How do I say “I don’t have a …”?",
+    "With *нет* + genitive: *У меня нет машины.* – I don’t have a car."
+   ]
+  ]
+ },
+ {
+  "id": "verben-at-1",
+  "thema": "verben",
+  "niveau": "A1",
+  "ab_de": "2027-01-22",
+  "ab_en": "2027-01-22",
+  "slug_de": "russische-verben-konjugation-uebung",
+  "slug_en": "russian-verb-conjugation-exercise",
+  "stichworte_de": [
+   "Verben konjugieren",
+   "Konjugation"
+  ],
+  "stichworte_en": [
+   "verb conjugation",
+   "conjugate Russian verbs"
+  ],
+  "titel_de": "Russische Verben konjugieren: читать, знать, работать – Übung",
+  "titel_en": "Conjugating Russian verbs: читать, знать, работать – exercise",
+  "kurz_titel_de": "Verben auf -ать",
+  "kurz_titel_en": "-ать verbs",
+  "seitentitel_de": "Russische Verben konjugieren: Übung mit Lösungen",
+  "seitentitel_en": "Russian Verb Conjugation Exercise with Answers",
+  "beschreibung_de": "я читаю, ты читаешь, они читают: die erste Konjugation der russischen Verben auf -ать in einer Tabelle und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "я читаю, ты читаешь, они читают: the first conjugation of Russian -ать verbs in one table and 12 practice sentences with answers.",
+  "kurz_de": "Die meisten russischen Verben auf **-ать** gehören zur ersten Konjugation: Man streicht **-ть** und hängt an: **-ю, -ешь, -ет, -ем, -ете, -ют**. *читать* → *я читаю, ты читаешь, он читает, мы читаем, вы читаете, они читают*. Genauso: *знать, делать, работать, понимать, слушать*.",
+  "kurz_en": "Most Russian verbs ending in **-ать** follow the first conjugation: drop **-ть** and add **-ю, -ешь, -ет, -ем, -ете, -ют**. *читать* → *я читаю, ты читаешь, он читает, мы читаем, вы читаете, они читают*. The same goes for *знать, делать, работать, понимать, слушать*.",
+  "bild_titel_de": "читать – lesen",
+  "bild_titel_en": "читать – to read",
+  "bild_unter_de": "Die erste Konjugation",
+  "bild_unter_en": "The first conjugation",
+  "bild_alt_de": "Infografik: Konjugation des russischen Verbs читать im Präsens",
+  "bild_alt_en": "Infographic: present-tense conjugation of the Russian verb читать",
+  "tafel_de": [
+   [
+    "ich lese",
+    "я читаю"
+   ],
+   [
+    "du liest",
+    "ты читаешь"
+   ],
+   [
+    "er / sie liest",
+    "он / она читает"
+   ],
+   [
+    "wir lesen",
+    "мы читаем"
+   ],
+   [
+    "ihr lest / Sie lesen",
+    "вы читаете"
+   ],
+   [
+    "sie lesen",
+    "они читают"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I read",
+    "я читаю"
+   ],
+   [
+    "you read",
+    "ты читаешь"
+   ],
+   [
+    "he / she reads",
+    "он / она читает"
+   ],
+   [
+    "we read",
+    "мы читаем"
+   ],
+   [
+    "you read (pl./formal)",
+    "вы читаете"
+   ],
+   [
+    "they read",
+    "они читают"
+   ]
+  ],
+  "intro_de": [
+   "Mit einem einzigen Muster kannst du Dutzende russische Verben konjugieren. Lern es an *читать* – und übertrage es auf *знать, делать, работать* und viele mehr."
+  ],
+  "intro_en": [
+   "One pattern lets you conjugate dozens of Russian verbs. Learn it with *читать* – then apply it to *знать, делать, работать* and many more."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Person",
+     "Endung",
+     "читать",
+     "работать"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "-ю",
+      "*читаю*",
+      "*работаю*"
+     ],
+     [
+      "ты",
+      "-ешь",
+      "*читаешь*",
+      "*работаешь*"
+     ],
+     [
+      "он / она",
+      "-ет",
+      "*читает*",
+      "*работает*"
+     ],
+     [
+      "мы",
+      "-ем",
+      "*читаем*",
+      "*работаем*"
+     ],
+     [
+      "вы",
+      "-ете",
+      "*читаете*",
+      "*работаете*"
+     ],
+     [
+      "они",
+      "-ют",
+      "*читают*",
+      "*работают*"
+     ]
+    ]
+   },
+   "Achtung: Nicht jedes Verb auf -ать folgt diesem Muster – *писать* wird zu *пишу, пишешь*. Die regelmäßigen sind aber die große Mehrheit."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Person",
+     "Ending",
+     "читать",
+     "работать"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "-ю",
+      "*читаю*",
+      "*работаю*"
+     ],
+     [
+      "ты",
+      "-ешь",
+      "*читаешь*",
+      "*работаешь*"
+     ],
+     [
+      "он / она",
+      "-ет",
+      "*читает*",
+      "*работает*"
+     ],
+     [
+      "мы",
+      "-ем",
+      "*читаем*",
+      "*работаем*"
+     ],
+     [
+      "вы",
+      "-ете",
+      "*читаете*",
+      "*работаете*"
+     ],
+     [
+      "они",
+      "-ют",
+      "*читают*",
+      "*работают*"
+     ]
+    ]
+   },
+   "Careful: not every -ать verb follows this pattern – *писать* becomes *пишу, пишешь*. But the regular ones are the vast majority."
+  ],
+  "aufgabe_de": "Wähle die richtige Verbform. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct verb form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Я ___ книгу.",
+    "loesung": "читаю",
+    "optionen": [
+     "читаю",
+     "читаешь",
+     "читает",
+     "читают"
+    ],
+    "de": "Ich lese ein Buch.",
+    "en": "I’m reading a book.",
+    "warum_de": "*я* → Endung *-ю*.",
+    "warum_en": "*я* → ending *-ю*."
+   },
+   {
+    "satz": "Ты ___ по-русски?",
+    "loesung": "понимаешь",
+    "optionen": [
+     "понимаю",
+     "понимаешь",
+     "понимает",
+     "понимаем"
+    ],
+    "de": "Verstehst du Russisch?",
+    "en": "Do you understand Russian?",
+    "warum_de": "*ты* → Endung *-ешь*.",
+    "warum_en": "*ты* → ending *-ешь*."
+   },
+   {
+    "satz": "Мама ___ в банке.",
+    "loesung": "работает",
+    "optionen": [
+     "работаю",
+     "работаешь",
+     "работает",
+     "работают"
+    ],
+    "de": "Mama arbeitet in einer Bank.",
+    "en": "Mum works at a bank.",
+    "warum_de": "Eine Person (sie) → *-ет*.",
+    "warum_en": "One person (she) → *-ет*."
+   },
+   {
+    "satz": "Мы ___ музыку.",
+    "loesung": "слушаем",
+    "optionen": [
+     "слушаю",
+     "слушаем",
+     "слушаете",
+     "слушают"
+    ],
+    "de": "Wir hören Musik.",
+    "en": "We’re listening to music.",
+    "warum_de": "*мы* → *-ем*.",
+    "warum_en": "*мы* → *-ем*."
+   },
+   {
+    "satz": "Что вы ___?",
+    "loesung": "делаете",
+    "optionen": [
+     "делаем",
+     "делаете",
+     "делают",
+     "делает"
+    ],
+    "de": "Was macht ihr? / Was machen Sie?",
+    "en": "What are you doing?",
+    "warum_de": "*вы* → *-ете*.",
+    "warum_en": "*вы* → *-ете*."
+   },
+   {
+    "satz": "Они ___, где метро.",
+    "loesung": "знают",
+    "optionen": [
+     "знает",
+     "знаем",
+     "знаете",
+     "знают"
+    ],
+    "de": "Sie wissen, wo die Metro ist.",
+    "en": "They know where the metro is.",
+    "warum_de": "*они* → *-ют*.",
+    "warum_en": "*они* → *-ют*."
+   },
+   {
+    "satz": "Я не ___.",
+    "loesung": "знаю",
+    "optionen": [
+     "знаю",
+     "знает",
+     "знаешь"
+    ],
+    "de": "Ich weiß nicht.",
+    "en": "I don’t know.",
+    "warum_de": "*я* → *-ю*. Das *не* steht vor dem Verb.",
+    "warum_en": "*я* → *-ю*. *не* goes before the verb."
+   },
+   {
+    "satz": "Антон ___ газету.",
+    "loesung": "читает",
+    "optionen": [
+     "читаю",
+     "читает",
+     "читают"
+    ],
+    "de": "Anton liest die Zeitung.",
+    "en": "Anton is reading the newspaper.",
+    "warum_de": "Eine Person (er) → *-ет*.",
+    "warum_en": "One person (he) → *-ет*."
+   },
+   {
+    "satz": "Где вы ___?",
+    "loesung": "работаете",
+    "optionen": [
+     "работаем",
+     "работаете",
+     "работают"
+    ],
+    "de": "Wo arbeiten Sie?",
+    "en": "Where do you work?",
+    "warum_de": "*вы* (Sie) → *-ете*.",
+    "warum_en": "*вы* (formal you) → *-ете*."
+   },
+   {
+    "satz": "Дети ___ в парке.",
+    "loesung": "гуляют",
+    "optionen": [
+     "гуляет",
+     "гуляем",
+     "гуляют"
+    ],
+    "de": "Die Kinder gehen im Park spazieren.",
+    "en": "The children are walking in the park.",
+    "warum_de": "*дети* = sie (Plural) → *-ют*.",
+    "warum_en": "*дети* = they → *-ют*."
+   },
+   {
+    "satz": "Ты часто ___ маме?",
+    "loesung": "звонишь",
+    "optionen": [
+     "звонишь",
+     "звонит",
+     "звонят"
+    ],
+    "de": "Rufst du Mama oft an?",
+    "en": "Do you often call your mum?",
+    "warum_de": "Ein Verb auf -ить (2. Konjugation), aber *ты* endet auch hier auf *-шь*.",
+    "warum_en": "An -ить verb (second conjugation), but *ты* still ends in *-шь*."
+   },
+   {
+    "satz": "Мы ___ русский язык.",
+    "loesung": "изучаем",
+    "optionen": [
+     "изучаю",
+     "изучаем",
+     "изучают"
+    ],
+    "de": "Wir lernen Russisch.",
+    "en": "We’re studying Russian.",
+    "warum_de": "*мы* → *-ем*.",
+    "warum_en": "*мы* → *-ем*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wie viele Konjugationen hat Russisch?",
+    "Zwei: die e-Konjugation (*читаю, читаешь*) und die i-Konjugation (*говорю, говоришь*). Dazu kommen einige unregelmäßige Verben wie *хотеть* oder *есть* (essen)."
+   ],
+   [
+    "Woran erkenne ich die erste Konjugation?",
+    "Die meisten Verben auf *-ать* und *-ять* gehören dazu. In der *ты*-Form steht ein *е*: *читаешь*."
+   ],
+   [
+    "Muss ich das Pronomen immer sagen?",
+    "Meist ja – anders als im Spanischen lässt Russisch das Pronomen im Präsens selten weg."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How many conjugations does Russian have?",
+    "Two: the e-conjugation (*читаю, читаешь*) and the i-conjugation (*говорю, говоришь*), plus a few irregular verbs like *хотеть* or *есть* (to eat)."
+   ],
+   [
+    "How do I recognise the first conjugation?",
+    "Most verbs in *-ать* and *-ять* belong to it. The *ты*-form contains an *е*: *читаешь*."
+   ],
+   [
+    "Do I always need the pronoun?",
+    "Usually yes – unlike Spanish, Russian rarely drops the pronoun in the present tense."
+   ]
+  ]
+ },
+ {
+  "id": "praepositiv-1",
+  "thema": "faelle",
+  "niveau": "A1",
+  "ab_de": "2027-01-29",
+  "ab_en": "2027-01-29",
+  "slug_de": "praepositiv-v-na-uebung",
+  "slug_en": "prepositional-case-v-na-exercise",
+  "stichworte_de": [
+   "Präpositiv",
+   "в oder на"
+  ],
+  "stichworte_en": [
+   "prepositional case",
+   "в or на"
+  ],
+  "titel_de": "в oder на? Präpositiv-Übung mit 12 Sätzen und Lösungen",
+  "titel_en": "в or на? Prepositional case exercise with 12 sentences and answers",
+  "kurz_titel_de": "в oder на",
+  "kurz_titel_en": "в or на",
+  "seitentitel_de": "Präpositiv Übung: в oder на (Russisch A1)",
+  "seitentitel_en": "Russian Prepositional Case Exercise: в or на (A1)",
+  "beschreibung_de": "в Москве, на работе: wann man auf Russisch в und wann на sagt, die Präpositiv-Endung -е und 12 Übungssätze zum Auswählen mit Lösungen.",
+  "beschreibung_en": "в Москве, на работе: when Russian uses в and when на, the prepositional ending -е, and 12 practice sentences with answers.",
+  "kurz_de": "Auf die Frage **Где?** (Wo?) antwortet Russisch mit **в** oder **на** + Präpositiv. Die Endung ist meist **-е**: *Москва → в Москве*, *парк → в парке*. **в** heißt „in“ (in einem Raum, einer Stadt), **на** „auf“ – aber auch bei Veranstaltungen, offenen Orten und festen Ausnahmen: *на работе, на почте, на концерте*.",
+  "kurz_en": "To answer **Где?** (Where?), Russian uses **в** or **на** + the prepositional case. The ending is usually **-е**: *Москва → в Москве*, *парк → в парке*. **в** means “in” (a room, a city), **на** means “on” – but also for events, open spaces and set exceptions: *на работе, на почте, на концерте*.",
+  "bild_titel_de": "в oder на?",
+  "bild_titel_en": "в or на?",
+  "bild_unter_de": "Wo? – Где?",
+  "bild_unter_en": "Where? – Где?",
+  "bild_alt_de": "Infografik: russische Präpositionen в und на mit Präpositiv und Beispielen",
+  "bild_alt_en": "Infographic: Russian prepositions в and на with the prepositional case and examples",
+  "tafel_de": [
+   [
+    "in der Stadt",
+    "в Москве"
+   ],
+   [
+    "im Park",
+    "в парке"
+   ],
+   [
+    "in der Schule",
+    "в школе"
+   ],
+   [
+    "auf dem Tisch",
+    "на столе"
+   ],
+   [
+    "bei der Arbeit",
+    "на работе"
+   ],
+   [
+    "im Konzert",
+    "на концерте"
+   ],
+   [
+    "auf der Post",
+    "на почте"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "in the city",
+    "в Москве"
+   ],
+   [
+    "in the park",
+    "в парке"
+   ],
+   [
+    "at school",
+    "в школе"
+   ],
+   [
+    "on the table",
+    "на столе"
+   ],
+   [
+    "at work",
+    "на работе"
+   ],
+   [
+    "at a concert",
+    "на концерте"
+   ],
+   [
+    "at the post office",
+    "на почте"
+   ]
+  ],
+  "intro_de": [
+   "Der Präpositiv ist der freundlichste der sechs russischen Fälle: Er kommt fast nur nach *в*, *на* und *о* vor und endet meist auf *-е*. Die eigentliche Frage ist: *в* oder *на*?"
+  ],
+  "intro_en": [
+   "The prepositional is the friendliest of the six Russian cases: it almost only appears after *в*, *на* and *о*, and usually ends in *-е*. The real question is: *в* or *на*?"
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "в (in)",
+     "на (auf / bei)"
+    ],
+    "tabelle": [
+     [
+      "geschlossene Räume: *в комнате, в магазине*",
+      "Oberflächen: *на столе, на стене*"
+     ],
+     [
+      "Städte, Länder: *в Берлине, в России*",
+      "Veranstaltungen: *на концерте, на уроке*"
+     ],
+     [
+      "Institutionen mit Gebäude: *в школе, в банке*",
+      "offene Orte: *на улице, на море, на площади*"
+     ],
+     [
+      "Parks, Wälder: *в парке, в лесу*",
+      "feste Fälle: *на работе, на почте, на вокзале*"
+     ]
+    ]
+   },
+   "Endungen im Präpositiv: meist **-е** (*стол → на столе, Москва → в Москве*), Wörter auf **-ия** und **-ь** (weiblich) bekommen **-и** (*Россия → в России, тетрадь → в тетради*)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "в (in)",
+     "на (on / at)"
+    ],
+    "tabelle": [
+     [
+      "enclosed spaces: *в комнате, в магазине*",
+      "surfaces: *на столе, на стене*"
+     ],
+     [
+      "cities, countries: *в Берлине, в России*",
+      "events: *на концерте, на уроке*"
+     ],
+     [
+      "institutions with a building: *в школе, в банке*",
+      "open spaces: *на улице, на море, на площади*"
+     ],
+     [
+      "parks, forests: *в парке, в лесу*",
+      "set cases: *на работе, на почте, на вокзале*"
+     ]
+    ]
+   },
+   "Endings: usually **-е** (*стол → на столе, Москва → в Москве*); nouns in **-ия** and feminine **-ь** take **-и** (*Россия → в России, тетрадь → в тетради*)."
+  ],
+  "aufgabe_de": "Wähle *в* oder *на* – oder die richtige Endung. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose *в* or *на* – or the right ending. Then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Я живу ___ Берлине.",
+    "loesung": "в",
+    "optionen": [
+     "в",
+     "на"
+    ],
+    "de": "Ich wohne in Berlin.",
+    "en": "I live in Berlin.",
+    "warum_de": "Städte → *в*.",
+    "warum_en": "Cities → *в*."
+   },
+   {
+    "satz": "Папа ___ работе.",
+    "loesung": "на",
+    "optionen": [
+     "в",
+     "на"
+    ],
+    "de": "Papa ist bei der Arbeit.",
+    "en": "Dad is at work.",
+    "warum_de": "Fester Ausdruck: *на работе*.",
+    "warum_en": "Set phrase: *на работе*."
+   },
+   {
+    "satz": "Книга ___ столе.",
+    "loesung": "на",
+    "optionen": [
+     "в",
+     "на"
+    ],
+    "de": "Das Buch liegt auf dem Tisch.",
+    "en": "The book is on the table.",
+    "warum_de": "Oberfläche → *на*.",
+    "warum_en": "Surface → *на*."
+   },
+   {
+    "satz": "Дети ___ школе.",
+    "loesung": "в",
+    "optionen": [
+     "в",
+     "на"
+    ],
+    "de": "Die Kinder sind in der Schule.",
+    "en": "The children are at school.",
+    "warum_de": "Institution mit Gebäude → *в*.",
+    "warum_en": "Institution with a building → *в*."
+   },
+   {
+    "satz": "Мы были ___ концерте.",
+    "loesung": "на",
+    "optionen": [
+     "в",
+     "на"
+    ],
+    "de": "Wir waren im Konzert.",
+    "en": "We were at a concert.",
+    "warum_de": "Veranstaltung → *на*.",
+    "warum_en": "Event → *на*."
+   },
+   {
+    "satz": "Сегодня холодно ___ улице.",
+    "loesung": "на",
+    "optionen": [
+     "в",
+     "на"
+    ],
+    "de": "Heute ist es draußen kalt.",
+    "en": "It’s cold outside today.",
+    "warum_de": "*на улице* = auf der Straße, draußen – offener Ort.",
+    "warum_en": "*на улице* = on the street, outside – open space."
+   },
+   {
+    "satz": "Мы гуляем в ___.",
+    "loesung": "парке",
+    "optionen": [
+     "парк",
+     "парке",
+     "парка"
+    ],
+    "de": "Wir gehen im Park spazieren.",
+    "en": "We’re walking in the park.",
+    "warum_de": "Präpositiv: *парк* + *-е* = *парке*.",
+    "warum_en": "Prepositional: *парк* + *-е* = *парке*."
+   },
+   {
+    "satz": "Анна живёт в ___.",
+    "loesung": "Москве",
+    "optionen": [
+     "Москва",
+     "Москве",
+     "Москву"
+    ],
+    "de": "Anna wohnt in Moskau.",
+    "en": "Anna lives in Moscow.",
+    "warum_de": "*-а* wird im Präpositiv zu *-е*: *Москве*.",
+    "warum_en": "*-а* becomes *-е* in the prepositional: *Москве*."
+   },
+   {
+    "satz": "Я был в ___.",
+    "loesung": "России",
+    "optionen": [
+     "Россие",
+     "России",
+     "Россию"
+    ],
+    "de": "Ich war in Russland.",
+    "en": "I’ve been to Russia.",
+    "warum_de": "Wörter auf *-ия* bekommen *-ии*: *в России*.",
+    "warum_en": "Nouns in *-ия* take *-ии*: *в России*."
+   },
+   {
+    "satz": "Письмо ___ почте.",
+    "loesung": "на",
+    "optionen": [
+     "в",
+     "на"
+    ],
+    "de": "Der Brief ist auf der Post.",
+    "en": "The letter is at the post office.",
+    "warum_de": "Fester Ausdruck: *на почте*.",
+    "warum_en": "Set phrase: *на почте*."
+   },
+   {
+    "satz": "Летом мы отдыхаем ___ море.",
+    "loesung": "на",
+    "optionen": [
+     "в",
+     "на"
+    ],
+    "de": "Im Sommer machen wir Urlaub am Meer.",
+    "en": "We holiday at the seaside in summer.",
+    "warum_de": "*на море* = am Meer (Urlaubsort). *в море* hieße „im Wasser“.",
+    "warum_en": "*на море* = at the seaside. *в море* would mean “in the water”."
+   },
+   {
+    "satz": "Кошка спит в ___.",
+    "loesung": "комнате",
+    "optionen": [
+     "комната",
+     "комнате",
+     "комнату"
+    ],
+    "de": "Die Katze schläft im Zimmer.",
+    "en": "The cat is sleeping in the room.",
+    "warum_de": "*-а* → *-е*: *в комнате*.",
+    "warum_en": "*-а* → *-е*: *в комнате*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann benutzt man im Russischen „в“ und wann „на“?",
+    "*в* für geschlossene Räume, Städte und Länder, *на* für Oberflächen, Veranstaltungen und offene Orte. Dazu kommen feste Fälle wie *на работе* und *на почте*, die man einfach lernt."
+   ],
+   [
+    "Welche Endung hat der Präpositiv?",
+    "Meist *-е*. Wörter auf *-ия*, *-ие* und weibliche Wörter auf *-ь* bekommen *-и*."
+   ],
+   [
+    "Was ist der Unterschied zwischen „в Москве“ und „в Москву“?",
+    "*в Москве* (Präpositiv) = wo? in Moskau. *в Москву* (Akkusativ) = wohin? nach Moskau."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When do you use “в” and when “на” in Russian?",
+    "*в* for enclosed spaces, cities and countries; *на* for surfaces, events and open spaces. Plus set cases like *на работе* and *на почте* that you simply learn."
+   ],
+   [
+    "What’s the prepositional ending?",
+    "Usually *-е*. Nouns in *-ия*, *-ие* and feminine nouns in *-ь* take *-и*."
+   ],
+   [
+    "What’s the difference between “в Москве” and “в Москву”?",
+    "*в Москве* (prepositional) = where? in Moscow. *в Москву* (accusative) = where to? to Moscow."
+   ]
+  ]
+ }
 ]
