@@ -3693,5 +3693,1517 @@
     "*в Москву* (accusative) = where to? to Moscow. *в Москве* (prepositional) = where? in Moscow."
    ]
   ]
+ },
+ {
+  "id": "net-genitiv-1",
+  "thema": "faelle",
+  "niveau": "A1",
+  "ab_de": "2027-03-05",
+  "ab_en": "2027-03-05",
+  "slug_de": "net-genitiv-uebung",
+  "slug_en": "russian-net-genitive-exercise",
+  "stichworte_de": [
+   "нет + Genitiv",
+   "Genitiv"
+  ],
+  "stichworte_en": [
+   "нет + genitive",
+   "genitive case"
+  ],
+  "titel_de": "„Es gibt kein …“ auf Russisch: нет + Genitiv – Übung",
+  "titel_en": "“There is no …” in Russian: нет + genitive – exercise",
+  "kurz_titel_de": "нет + Genitiv",
+  "kurz_titel_en": "нет + genitive",
+  "seitentitel_de": "нет + Genitiv Übung mit Lösungen (A1)",
+  "seitentitel_en": "Russian нет + Genitive Exercise with Answers (A1)",
+  "beschreibung_de": "У меня нет времени, здесь нет кафе: wie du auf Russisch „es gibt kein“ und „ich habe kein“ sagst, die Genitivendungen und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "У меня нет времени, здесь нет кафе: how to say “there is no” and “I don’t have” in Russian, the genitive endings, and 12 practice sentences with answers.",
+  "kurz_de": "„Es gibt kein …“ und „Ich habe kein …“ heißen auf Russisch **нет** + **Genitiv**: *Здесь нет банка.* – Hier gibt es keine Bank. *У меня нет машины.* – Ich habe kein Auto. Die Endungen: männlich und sächlich **-а/-я** (*банк → банка, море → моря*), weiblich **-ы/-и** (*машина → машины, неделя → недели*).",
+  "kurz_en": "“There is no …” and “I don’t have …” are **нет** + **genitive** in Russian: *Здесь нет банка.* – There’s no bank here. *У меня нет машины.* – I don’t have a car. Endings: masculine and neuter **-а/-я** (*банк → банка, море → моря*), feminine **-ы/-и** (*машина → машины, неделя → недели*).",
+  "bild_titel_de": "нет + Genitiv",
+  "bild_titel_en": "нет + genitive",
+  "bild_unter_de": "Es gibt kein … / Ich habe kein …",
+  "bild_unter_en": "There is no … / I don’t have …",
+  "bild_alt_de": "Infografik: russische Verneinung mit нет und Genitiv",
+  "bild_alt_en": "Infographic: Russian negation with нет and the genitive",
+  "tafel_de": [
+   [
+    "es gibt …",
+    "есть банк"
+   ],
+   [
+    "es gibt keine Bank",
+    "нет банка"
+   ],
+   [
+    "ich habe ein Auto",
+    "у меня есть машина"
+   ],
+   [
+    "ich habe kein Auto",
+    "у меня нет машины"
+   ],
+   [
+    "keine Zeit",
+    "нет времени"
+   ],
+   [
+    "kein Geld",
+    "нет денег"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "there is …",
+    "есть банк"
+   ],
+   [
+    "there’s no bank",
+    "нет банка"
+   ],
+   [
+    "I have a car",
+    "у меня есть машина"
+   ],
+   [
+    "I don’t have a car",
+    "у меня нет машины"
+   ],
+   [
+    "no time",
+    "нет времени"
+   ],
+   [
+    "no money",
+    "нет денег"
+   ]
+  ],
+  "intro_de": [
+   "*У меня есть* (ich habe) kennst du schon. Das Gegenteil ist einer der häufigsten Sätze im Alltag – und deine erste Begegnung mit dem Genitiv: *У меня нет времени.* – Ich habe keine Zeit."
+  ],
+  "intro_en": [
+   "You already know *у меня есть* (I have). The opposite is one of the most common everyday sentences – and your first encounter with the genitive: *У меня нет времени.* – I don’t have time."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Nominativ",
+     "нет + Genitiv",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "männlich, Konsonant",
+      "*-а*",
+      "*банк → нет банка*"
+     ],
+     [
+      "männlich *-й / -ь*",
+      "*-я*",
+      "*музей → нет музея*"
+     ],
+     [
+      "sächlich *-о*",
+      "*-а*",
+      "*молоко → нет молока*"
+     ],
+     [
+      "sächlich *-е*",
+      "*-я*",
+      "*море → нет моря*"
+     ],
+     [
+      "weiblich *-а*",
+      "*-ы* (nach г, к, х, ж, ш: *-и*)",
+      "*машина → нет машины, книга → нет книги*"
+     ],
+     [
+      "weiblich *-я / -ь*",
+      "*-и*",
+      "*неделя → нет недели, соль → нет соли*"
+     ]
+    ]
+   },
+   "*есть* fällt bei *нет* weg: nicht *нет есть*. Pronomen: *меня нет* (ich bin nicht da), *его нет* (er ist nicht da), *её нет* (sie ist nicht da)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Nominative",
+     "нет + genitive",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "masculine, consonant",
+      "*-а*",
+      "*банк → нет банка*"
+     ],
+     [
+      "masculine *-й / -ь*",
+      "*-я*",
+      "*музей → нет музея*"
+     ],
+     [
+      "neuter *-о*",
+      "*-а*",
+      "*молоко → нет молока*"
+     ],
+     [
+      "neuter *-е*",
+      "*-я*",
+      "*море → нет моря*"
+     ],
+     [
+      "feminine *-а*",
+      "*-ы* (after г, к, х, ж, ш: *-и*)",
+      "*машина → нет машины, книга → нет книги*"
+     ],
+     [
+      "feminine *-я / -ь*",
+      "*-и*",
+      "*неделя → нет недели, соль → нет соли*"
+     ]
+    ]
+   },
+   "*есть* disappears with *нет*. Pronouns: *меня нет* (I’m not here), *его нет* (he isn’t here), *её нет* (she isn’t here)."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Здесь нет ___. (банк)",
+    "loesung": "банка",
+    "optionen": [
+     "банк",
+     "банка",
+     "банку"
+    ],
+    "de": "Hier gibt es keine Bank.",
+    "en": "There’s no bank here.",
+    "warum_de": "Männlich, Konsonant → *-а*.",
+    "warum_en": "Masculine, consonant → *-а*."
+   },
+   {
+    "satz": "У меня нет ___. (машина)",
+    "loesung": "машины",
+    "optionen": [
+     "машина",
+     "машины",
+     "машину"
+    ],
+    "de": "Ich habe kein Auto.",
+    "en": "I don’t have a car.",
+    "warum_de": "Weiblich *-а* → *-ы*.",
+    "warum_en": "Feminine *-а* → *-ы*."
+   },
+   {
+    "satz": "В холодильнике нет ___. (молоко)",
+    "loesung": "молока",
+    "optionen": [
+     "молоко",
+     "молока",
+     "молоку"
+    ],
+    "de": "Im Kühlschrank ist keine Milch.",
+    "en": "There’s no milk in the fridge.",
+    "warum_de": "Sächlich *-о* → *-а*.",
+    "warum_en": "Neuter *-о* → *-а*."
+   },
+   {
+    "satz": "У нас нет ___. (книга)",
+    "loesung": "книги",
+    "optionen": [
+     "книгы",
+     "книги",
+     "книга"
+    ],
+    "de": "Wir haben kein Buch.",
+    "en": "We don’t have a book.",
+    "warum_de": "Nach *г* nie *ы* → *книги*.",
+    "warum_en": "Never *ы* after *г* → *книги*."
+   },
+   {
+    "satz": "В этом городе нет ___. (музей)",
+    "loesung": "музея",
+    "optionen": [
+     "музея",
+     "музеи",
+     "музей"
+    ],
+    "de": "In dieser Stadt gibt es kein Museum.",
+    "en": "There’s no museum in this town.",
+    "warum_de": "Männlich *-й* → *-я*.",
+    "warum_en": "Masculine *-й* → *-я*."
+   },
+   {
+    "satz": "Извини, у меня нет ___. (время)",
+    "loesung": "времени",
+    "optionen": [
+     "время",
+     "времени",
+     "времья"
+    ],
+    "de": "Entschuldige, ich habe keine Zeit.",
+    "en": "Sorry, I don’t have time.",
+    "warum_de": "*время* ist unregelmäßig: Genitiv *времени*.",
+    "warum_en": "*время* is irregular: genitive *времени*."
+   },
+   {
+    "satz": "Папы сейчас ___ дома.",
+    "loesung": "нет",
+    "optionen": [
+     "не",
+     "нет",
+     "не есть"
+    ],
+    "de": "Papa ist gerade nicht zu Hause.",
+    "en": "Dad isn’t home right now.",
+    "warum_de": "Abwesenheit: *кого нет* + Genitiv (*папы*).",
+    "warum_en": "Absence: *нет* + genitive (*папы*)."
+   },
+   {
+    "satz": "Здесь нет ___. (море)",
+    "loesung": "моря",
+    "optionen": [
+     "море",
+     "моря",
+     "морей"
+    ],
+    "de": "Hier gibt es kein Meer.",
+    "en": "There’s no sea here.",
+    "warum_de": "Sächlich *-е* → *-я*.",
+    "warum_en": "Neuter *-е* → *-я*."
+   },
+   {
+    "satz": "У неё нет ___. (сестра)",
+    "loesung": "сестры",
+    "optionen": [
+     "сестра",
+     "сестры",
+     "сестру"
+    ],
+    "de": "Sie hat keine Schwester.",
+    "en": "She doesn’t have a sister.",
+    "warum_de": "Weiblich *-а* → *-ы*.",
+    "warum_en": "Feminine *-а* → *-ы*."
+   },
+   {
+    "satz": "В супе нет ___. (соль)",
+    "loesung": "соли",
+    "optionen": [
+     "соль",
+     "соли",
+     "солы"
+    ],
+    "de": "In der Suppe ist kein Salz.",
+    "en": "There’s no salt in the soup.",
+    "warum_de": "Weiblich *-ь* → *-и*.",
+    "warum_en": "Feminine *-ь* → *-и*."
+   },
+   {
+    "satz": "Где Анна? – Её ___.",
+    "loesung": "нет",
+    "optionen": [
+     "нет",
+     "не",
+     "не есть"
+    ],
+    "de": "Wo ist Anna? – Sie ist nicht da.",
+    "en": "Where’s Anna? – She isn’t here.",
+    "warum_de": "*её нет* = sie ist nicht da.",
+    "warum_en": "*её нет* = she isn’t here."
+   },
+   {
+    "satz": "У меня нет ___. (брат)",
+    "loesung": "брата",
+    "optionen": [
+     "брат",
+     "брата",
+     "брату"
+    ],
+    "de": "Ich habe keinen Bruder.",
+    "en": "I don’t have a brother.",
+    "warum_de": "Männlich, Konsonant → *-а*.",
+    "warum_en": "Masculine, consonant → *-а*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Warum steht nach „нет“ der Genitiv?",
+    "Der Genitiv drückt auf Russisch oft „Fehlen“ oder „Teil von“ aus. *нет* + Genitiv bedeutet „es gibt kein …“ – das ist eine feste Regel ohne Ausnahmen."
+   ],
+   [
+    "Was ist der Unterschied zwischen „не“ und „нет“?",
+    "*не* verneint ein Verb oder Wort (*Я не знаю*). *нет* heißt „nein“ oder „es gibt nicht“ und steht dann mit Genitiv."
+   ],
+   [
+    "Wie sage ich „Ich habe kein Geld“?",
+    "*У меня нет денег.* *деньги* gibt es nur im Plural, der Genitiv Plural ist *денег*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Why does “нет” take the genitive?",
+    "In Russian the genitive often expresses absence or “part of”. *нет* + genitive means “there is no …” – a fixed rule with no exceptions."
+   ],
+   [
+    "What’s the difference between “не” and “нет”?",
+    "*не* negates a verb or word (*Я не знаю*). *нет* means “no” or “there isn’t”, and then takes the genitive."
+   ],
+   [
+    "How do I say “I don’t have any money”?",
+    "*У меня нет денег.* *деньги* only exists in the plural; its genitive plural is *денег*."
+   ]
+  ]
+ },
+ {
+  "id": "vergangenheit-1",
+  "thema": "vergangenheit",
+  "niveau": "A1",
+  "ab_de": "2027-03-12",
+  "ab_en": "2027-03-12",
+  "slug_de": "russische-vergangenheit-uebung",
+  "slug_en": "russian-past-tense-exercise",
+  "stichworte_de": [
+   "Vergangenheit",
+   "был, была"
+  ],
+  "stichworte_en": [
+   "past tense",
+   "был, была"
+  ],
+  "titel_de": "Russische Vergangenheit: был, была, было, были – Übung",
+  "titel_en": "Russian past tense: был, была, было, были – exercise",
+  "kurz_titel_de": "Vergangenheit",
+  "kurz_titel_en": "past tense",
+  "seitentitel_de": "Russische Vergangenheit Übung mit Lösungen (A1)",
+  "seitentitel_en": "Russian Past Tense Exercise with Answers (A1)",
+  "beschreibung_de": "Я был, она была, мы были: die russische Vergangenheit hat nur vier Endungen. Wie sie gebildet wird, warum sie nach Geschlecht geht und 12 Übungssätze.",
+  "beschreibung_en": "Я был, она была, мы были: the Russian past tense has just four endings. How to form it, why it depends on gender, and 12 practice sentences.",
+  "kurz_de": "Die russische Vergangenheit ist einfach: Infinitiv ohne **-ть**, dann **-л** (männlich), **-ла** (weiblich), **-ло** (sächlich) oder **-ли** (Plural). *читать → читал, читала, читало, читали*. Die Form richtet sich **nach dem Geschlecht**, nicht nach der Person: Ein Mann sagt *я был*, eine Frau *я была*. Für *вы* steht immer **-ли**.",
+  "kurz_en": "The Russian past tense is simple: take the infinitive, drop **-ть**, then add **-л** (masculine), **-ла** (feminine), **-ло** (neuter) or **-ли** (plural). *читать → читал, читала, читало, читали*. The form follows **gender**, not person: a man says *я был*, a woman *я была*. *вы* always takes **-ли**.",
+  "bild_titel_de": "Vergangenheit",
+  "bild_titel_en": "Past tense",
+  "bild_unter_de": "был, была, было, были",
+  "bild_unter_en": "был, была, было, были",
+  "bild_alt_de": "Infografik: Bildung der russischen Vergangenheit mit -л, -ла, -ло, -ли",
+  "bild_alt_en": "Infographic: forming the Russian past tense with -л, -ла, -ло, -ли",
+  "tafel_de": [
+   [
+    "er war / ich war (Mann)",
+    "был"
+   ],
+   [
+    "sie war / ich war (Frau)",
+    "была"
+   ],
+   [
+    "es war",
+    "было"
+   ],
+   [
+    "wir / ihr / sie waren",
+    "были"
+   ],
+   [
+    "er hat gelesen",
+    "читал"
+   ],
+   [
+    "sie hat gelesen",
+    "читала"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "he was / I was (man)",
+    "был"
+   ],
+   [
+    "she was / I was (woman)",
+    "была"
+   ],
+   [
+    "it was",
+    "было"
+   ],
+   [
+    "we / you / they were",
+    "были"
+   ],
+   [
+    "he read",
+    "читал"
+   ],
+   [
+    "she read",
+    "читала"
+   ]
+  ],
+  "intro_de": [
+   "Gute Nachricht: Die russische Vergangenheit ist leichter als die Gegenwart. Statt sechs Personalendungen gibt es nur vier – und die richten sich nach dem Geschlecht wie bei Adjektiven."
+  ],
+  "intro_en": [
+   "Good news: the Russian past tense is easier than the present. Instead of six personal endings there are just four – and they follow gender, like adjectives."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Subjekt",
+     "Endung",
+     "быть",
+     "читать",
+     "говорить"
+    ],
+    "tabelle": [
+     [
+      "я / ты / он (männlich)",
+      "*-л*",
+      "*был*",
+      "*читал*",
+      "*говорил*"
+     ],
+     [
+      "я / ты / она (weiblich)",
+      "*-ла*",
+      "*была*",
+      "*читала*",
+      "*говорила*"
+     ],
+     [
+      "оно (sächlich)",
+      "*-ло*",
+      "*было*",
+      "*читало*",
+      "*говорило*"
+     ],
+     [
+      "мы / вы / они",
+      "*-ли*",
+      "*были*",
+      "*читали*",
+      "*говорили*"
+     ]
+    ]
+   },
+   "Ausnahmen gibt es wenige, aber sie sind häufig: *идти → шёл, шла, шли*; *мочь → мог, могла*; *есть → ел, ела*. Die Betonung wandert manchmal: *была́*, aber *бы́л, бы́ли*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Subject",
+     "Ending",
+     "быть",
+     "читать",
+     "говорить"
+    ],
+    "tabelle": [
+     [
+      "я / ты / он (masculine)",
+      "*-л*",
+      "*был*",
+      "*читал*",
+      "*говорил*"
+     ],
+     [
+      "я / ты / она (feminine)",
+      "*-ла*",
+      "*была*",
+      "*читала*",
+      "*говорила*"
+     ],
+     [
+      "оно (neuter)",
+      "*-ло*",
+      "*было*",
+      "*читало*",
+      "*говорило*"
+     ],
+     [
+      "мы / вы / они",
+      "*-ли*",
+      "*были*",
+      "*читали*",
+      "*говорили*"
+     ]
+    ]
+   },
+   "There are few exceptions, but they’re common: *идти → шёл, шла, шли*; *мочь → мог, могла*; *есть → ел, ела*. Stress sometimes shifts: *была́*, but *бы́л, бы́ли*."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Вчера Иван ___ дома.",
+    "loesung": "был",
+    "optionen": [
+     "был",
+     "была",
+     "были"
+    ],
+    "de": "Gestern war Iwan zu Hause.",
+    "en": "Yesterday Ivan was at home.",
+    "warum_de": "Iwan ist männlich → *был*.",
+    "warum_en": "Ivan is masculine → *был*."
+   },
+   {
+    "satz": "Анна ___ в Москве.",
+    "loesung": "была",
+    "optionen": [
+     "был",
+     "была",
+     "было"
+    ],
+    "de": "Anna war in Moskau.",
+    "en": "Anna was in Moscow.",
+    "warum_de": "Anna ist weiblich → *была*.",
+    "warum_en": "Anna is feminine → *была*."
+   },
+   {
+    "satz": "Мы ___ в театре.",
+    "loesung": "были",
+    "optionen": [
+     "был",
+     "были",
+     "было"
+    ],
+    "de": "Wir waren im Theater.",
+    "en": "We were at the theatre.",
+    "warum_de": "*мы* → immer *-ли*.",
+    "warum_en": "*мы* → always *-ли*."
+   },
+   {
+    "satz": "Вчера ___ холодно.",
+    "loesung": "было",
+    "optionen": [
+     "был",
+     "была",
+     "было"
+    ],
+    "de": "Gestern war es kalt.",
+    "en": "It was cold yesterday.",
+    "warum_de": "Unpersönlich („es war“) → sächlich *было*.",
+    "warum_en": "Impersonal (“it was”) → neuter *было*."
+   },
+   {
+    "satz": "Мама ___ книгу. (читать)",
+    "loesung": "читала",
+    "optionen": [
+     "читал",
+     "читала",
+     "читали"
+    ],
+    "de": "Mama hat ein Buch gelesen.",
+    "en": "Mum was reading a book.",
+    "warum_de": "weiblich → *-ла*.",
+    "warum_en": "feminine → *-ла*."
+   },
+   {
+    "satz": "Вы ___ по-немецки? (говорить)",
+    "loesung": "говорили",
+    "optionen": [
+     "говорил",
+     "говорила",
+     "говорили"
+    ],
+    "de": "Haben Sie Deutsch gesprochen?",
+    "en": "Were you speaking German?",
+    "warum_de": "*вы* → immer *-ли*, auch bei einer Person.",
+    "warum_en": "*вы* → always *-ли*, even for one person."
+   },
+   {
+    "satz": "Я (Frau) ___ весь день. (работать)",
+    "loesung": "работала",
+    "optionen": [
+     "работал",
+     "работала",
+     "работало"
+    ],
+    "de": "Ich habe den ganzen Tag gearbeitet.",
+    "en": "I worked all day.",
+    "warum_de": "Eine Frau spricht → *-ла*.",
+    "warum_en": "A woman speaking → *-ла*."
+   },
+   {
+    "satz": "Дети ___ в парке. (играть)",
+    "loesung": "играли",
+    "optionen": [
+     "играл",
+     "играли",
+     "играла"
+    ],
+    "de": "Die Kinder haben im Park gespielt.",
+    "en": "The children played in the park.",
+    "warum_de": "Plural → *-ли*.",
+    "warum_en": "Plural → *-ли*."
+   },
+   {
+    "satz": "Ты (Mann) ___ фильм? (смотреть)",
+    "loesung": "смотрел",
+    "optionen": [
+     "смотрел",
+     "смотрела",
+     "смотрели"
+    ],
+    "de": "Hast du den Film gesehen?",
+    "en": "Did you watch the film?",
+    "warum_de": "Ein Mann → *-л*.",
+    "warum_en": "Addressing a man → *-л*."
+   },
+   {
+    "satz": "Письмо ___ на столе.",
+    "loesung": "было",
+    "optionen": [
+     "был",
+     "было",
+     "были"
+    ],
+    "de": "Der Brief war auf dem Tisch.",
+    "en": "The letter was on the table.",
+    "warum_de": "*письмо* ist sächlich → *было*.",
+    "warum_en": "*письмо* is neuter → *было*."
+   },
+   {
+    "satz": "Он ___ домой пешком. (идти)",
+    "loesung": "шёл",
+    "optionen": [
+     "идил",
+     "шёл",
+     "шла"
+    ],
+    "de": "Er ging zu Fuß nach Hause.",
+    "en": "He was walking home.",
+    "warum_de": "Unregelmäßig: *идти → шёл, шла, шли*.",
+    "warum_en": "Irregular: *идти → шёл, шла, шли*."
+   },
+   {
+    "satz": "Вчера у меня ___ день рождения.",
+    "loesung": "был",
+    "optionen": [
+     "был",
+     "была",
+     "было"
+    ],
+    "de": "Gestern hatte ich Geburtstag.",
+    "en": "Yesterday was my birthday.",
+    "warum_de": "Subjekt ist *день* (männlich) → *был*.",
+    "warum_en": "The subject is *день* (masculine) → *был*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Warum sagt eine Frau „я была“ und ein Mann „я был“?",
+    "Die russische Vergangenheit war ursprünglich eine Art Partizip, das sich wie ein Adjektiv nach dem Geschlecht richtet. Darum hängt die Form am Sprecher, nicht an der Person."
+   ],
+   [
+    "Gibt es im Russischen mehrere Vergangenheitsformen?",
+    "Nur eine Bildung, aber zwei Aspekte: *читал* (habe gelesen, war am Lesen) und *прочитал* (habe zu Ende gelesen). Die Endungen sind gleich."
+   ],
+   [
+    "Wie sage ich „Ich hatte …“?",
+    "*У меня был / была / было / были* + Nominativ – das Verb richtet sich nach dem Besitz: *У меня была собака.* – Ich hatte einen Hund."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Why does a woman say “я была” and a man “я был”?",
+    "The Russian past tense was originally a participle that agrees in gender like an adjective. So the form depends on the speaker’s gender, not on the person."
+   ],
+   [
+    "Does Russian have several past tenses?",
+    "Just one form, but two aspects: *читал* (read, was reading) and *прочитал* (finished reading). The endings are the same."
+   ],
+   [
+    "How do I say “I had …”?",
+    "*У меня был / была / было / были* + nominative – the verb agrees with the thing owned: *У меня была собака.* – I had a dog."
+   ]
+  ]
+ },
+ {
+  "id": "fragewoerter-1",
+  "thema": "fragen",
+  "niveau": "A1",
+  "ab_de": "2027-03-19",
+  "ab_en": "2027-03-19",
+  "slug_de": "russische-fragewoerter-uebung",
+  "slug_en": "russian-question-words-exercise",
+  "stichworte_de": [
+   "Fragewörter",
+   "russischen Fragewörter"
+  ],
+  "stichworte_en": [
+   "question words",
+   "Russian question words"
+  ],
+  "titel_de": "Russische Fragewörter: кто, что, где, куда – Übung mit Lösungen",
+  "titel_en": "Russian question words: кто, что, где, куда – exercise with answers",
+  "kurz_titel_de": "Fragewörter",
+  "kurz_titel_en": "question words",
+  "seitentitel_de": "Russische Fragewörter Übung mit Lösungen (A1)",
+  "seitentitel_en": "Russian Question Words Exercise with Answers (A1)",
+  "beschreibung_de": "Кто, что, где, куда, когда, почему: die wichtigsten russischen Fragewörter in einer Tabelle, der Unterschied zwischen где und куда und 12 Übungssätze.",
+  "beschreibung_en": "Кто, что, где, куда, когда, почему: the key Russian question words in one table, the difference between где and куда, and 12 practice sentences.",
+  "kurz_de": "Die wichtigsten Fragewörter: **кто** (wer), **что** (was), **где** (wo), **куда** (wohin), **откуда** (woher), **когда** (wann), **почему** (warum), **как** (wie), **сколько** (wie viel). Die Wortstellung bleibt wie im Aussagesatz – die Frage erkennt man am Fragewort und an der Satzmelodie.",
+  "kurz_en": "Key question words: **кто** (who), **что** (what), **где** (where), **куда** (where to), **откуда** (where from), **когда** (when), **почему** (why), **как** (how), **сколько** (how much / many). Word order stays as in a statement – you recognise a question by the question word and intonation.",
+  "bild_titel_de": "Fragewörter auf Russisch",
+  "bild_titel_en": "Russian question words",
+  "bild_unter_de": "кто, что, где …",
+  "bild_unter_en": "кто, что, где …",
+  "bild_alt_de": "Infografik: russische Fragewörter mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian question words with English translation",
+  "tafel_de": [
+   [
+    "wer?",
+    "кто?"
+   ],
+   [
+    "was?",
+    "что?"
+   ],
+   [
+    "wo? / wohin?",
+    "где? / куда?"
+   ],
+   [
+    "woher?",
+    "откуда?"
+   ],
+   [
+    "wann?",
+    "когда?"
+   ],
+   [
+    "warum?",
+    "почему?"
+   ],
+   [
+    "wie viel?",
+    "сколько?"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "who?",
+    "кто?"
+   ],
+   [
+    "what?",
+    "что?"
+   ],
+   [
+    "where? / where to?",
+    "где? / куда?"
+   ],
+   [
+    "where from?",
+    "откуда?"
+   ],
+   [
+    "when?",
+    "когда?"
+   ],
+   [
+    "why?",
+    "почему?"
+   ],
+   [
+    "how much?",
+    "сколько?"
+   ]
+  ],
+  "intro_de": [
+   "Wer Fragen stellen kann, kann Gespräche führen – selbst mit kleinem Wortschatz. Russische Fragen sind dabei angenehm einfach: Keine Umstellung, kein Hilfsverb, nur das Fragewort an den Anfang."
+  ],
+  "intro_en": [
+   "If you can ask questions, you can hold a conversation – even with a small vocabulary. Russian questions are pleasantly simple: no inversion, no “do”, just the question word at the front."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Fragewort",
+     "Deutsch",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "*кто*",
+      "wer",
+      "*Кто это?* – Wer ist das?"
+     ],
+     [
+      "*что*",
+      "was",
+      "*Что ты делаешь?*"
+     ],
+     [
+      "*где*",
+      "wo (Ort)",
+      "*Где ты живёшь?*"
+     ],
+     [
+      "*куда*",
+      "wohin (Richtung)",
+      "*Куда ты идёшь?*"
+     ],
+     [
+      "*откуда*",
+      "woher",
+      "*Откуда вы?*"
+     ],
+     [
+      "*когда*",
+      "wann",
+      "*Когда начинается фильм?*"
+     ],
+     [
+      "*почему*",
+      "warum",
+      "*Почему ты не пришёл?*"
+     ],
+     [
+      "*как*",
+      "wie",
+      "*Как тебя зовут?*"
+     ],
+     [
+      "*сколько*",
+      "wie viel, wie viele",
+      "*Сколько это стоит?*"
+     ]
+    ]
+   },
+   "*где* fragt nach dem Ort (Antwort im Präpositiv: *в Москве*), *куда* nach der Richtung (Antwort im Akkusativ: *в Москву*). *что* wird „schto“ ausgesprochen."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Question word",
+     "English",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "*кто*",
+      "who",
+      "*Кто это?* – Who’s that?"
+     ],
+     [
+      "*что*",
+      "what",
+      "*Что ты делаешь?*"
+     ],
+     [
+      "*где*",
+      "where (location)",
+      "*Где ты живёшь?*"
+     ],
+     [
+      "*куда*",
+      "where to (direction)",
+      "*Куда ты идёшь?*"
+     ],
+     [
+      "*откуда*",
+      "where from",
+      "*Откуда вы?*"
+     ],
+     [
+      "*когда*",
+      "when",
+      "*Когда начинается фильм?*"
+     ],
+     [
+      "*почему*",
+      "why",
+      "*Почему ты не пришёл?*"
+     ],
+     [
+      "*как*",
+      "how",
+      "*Как тебя зовут?*"
+     ],
+     [
+      "*сколько*",
+      "how much, how many",
+      "*Сколько это стоит?*"
+     ]
+    ]
+   },
+   "*где* asks about location (answer in the prepositional: *в Москве*), *куда* about direction (answer in the accusative: *в Москву*). *что* is pronounced “shto”."
+  ],
+  "aufgabe_de": "Wähle das passende Fragewort. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the right question word, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "___ это? – Это мой брат.",
+    "loesung": "Кто",
+    "optionen": [
+     "Кто",
+     "Что",
+     "Как"
+    ],
+    "de": "Wer ist das? – Das ist mein Bruder.",
+    "en": "Who’s that? – That’s my brother.",
+    "warum_de": "Person → *кто*.",
+    "warum_en": "A person → *кто*."
+   },
+   {
+    "satz": "___ это? – Это словарь.",
+    "loesung": "Что",
+    "optionen": [
+     "Кто",
+     "Что",
+     "Где"
+    ],
+    "de": "Was ist das? – Das ist ein Wörterbuch.",
+    "en": "What’s that? – It’s a dictionary.",
+    "warum_de": "Sache → *что*.",
+    "warum_en": "A thing → *что*."
+   },
+   {
+    "satz": "___ ты живёшь? – В Берлине.",
+    "loesung": "Где",
+    "optionen": [
+     "Где",
+     "Куда",
+     "Откуда"
+    ],
+    "de": "Wo wohnst du? – In Berlin.",
+    "en": "Where do you live? – In Berlin.",
+    "warum_de": "Ort (Präpositiv *в Берлине*) → *где*.",
+    "warum_en": "Location (prepositional *в Берлине*) → *где*."
+   },
+   {
+    "satz": "___ ты идёшь? – В магазин.",
+    "loesung": "Куда",
+    "optionen": [
+     "Где",
+     "Куда",
+     "Когда"
+    ],
+    "de": "Wohin gehst du? – In den Laden.",
+    "en": "Where are you going? – To the shop.",
+    "warum_de": "Richtung (Akkusativ *в магазин*) → *куда*.",
+    "warum_en": "Direction (accusative *в магазин*) → *куда*."
+   },
+   {
+    "satz": "___ вы? – Я из Австрии.",
+    "loesung": "Откуда",
+    "optionen": [
+     "Где",
+     "Откуда",
+     "Куда"
+    ],
+    "de": "Woher kommen Sie? – Ich bin aus Österreich.",
+    "en": "Where are you from? – I’m from Austria.",
+    "warum_de": "Herkunft (*из* …) → *откуда*.",
+    "warum_en": "Origin (*из* …) → *откуда*."
+   },
+   {
+    "satz": "___ стоит этот билет?",
+    "loesung": "Сколько",
+    "optionen": [
+     "Как",
+     "Сколько",
+     "Что"
+    ],
+    "de": "Wie viel kostet diese Fahrkarte?",
+    "en": "How much is this ticket?",
+    "warum_de": "Preis → *сколько*.",
+    "warum_en": "Price → *сколько*."
+   },
+   {
+    "satz": "___ начинается урок? – В девять.",
+    "loesung": "Когда",
+    "optionen": [
+     "Когда",
+     "Где",
+     "Почему"
+    ],
+    "de": "Wann beginnt der Unterricht? – Um neun.",
+    "en": "When does the lesson start? – At nine.",
+    "warum_de": "Zeit → *когда*.",
+    "warum_en": "Time → *когда*."
+   },
+   {
+    "satz": "___ тебя зовут?",
+    "loesung": "Как",
+    "optionen": [
+     "Как",
+     "Кто",
+     "Что"
+    ],
+    "de": "Wie heißt du?",
+    "en": "What’s your name?",
+    "warum_de": "Feste Wendung: *Как тебя зовут?* – wörtlich „Wie ruft man dich?“",
+    "warum_en": "Set phrase: *Как тебя зовут?* – literally “How do they call you?”"
+   },
+   {
+    "satz": "___ ты не звонил? – Я был занят.",
+    "loesung": "Почему",
+    "optionen": [
+     "Почему",
+     "Когда",
+     "Как"
+    ],
+    "de": "Warum hast du nicht angerufen? – Ich war beschäftigt.",
+    "en": "Why didn’t you call? – I was busy.",
+    "warum_de": "Grund → *почему*.",
+    "warum_en": "Reason → *почему*."
+   },
+   {
+    "satz": "___ дела? – Хорошо, спасибо.",
+    "loesung": "Как",
+    "optionen": [
+     "Как",
+     "Что",
+     "Где"
+    ],
+    "de": "Wie geht’s? – Gut, danke.",
+    "en": "How are you? – Fine, thanks.",
+    "warum_de": "Feste Wendung: *Как дела?*",
+    "warum_en": "Set phrase: *Как дела?*"
+   },
+   {
+    "satz": "___ ты делаешь вечером?",
+    "loesung": "Что",
+    "optionen": [
+     "Что",
+     "Кто",
+     "Куда"
+    ],
+    "de": "Was machst du heute Abend?",
+    "en": "What are you doing tonight?",
+    "warum_de": "Tätigkeit → *что*.",
+    "warum_en": "Activity → *что*."
+   },
+   {
+    "satz": "___ поедем летом? – На море!",
+    "loesung": "Куда",
+    "optionen": [
+     "Где",
+     "Куда",
+     "Откуда"
+    ],
+    "de": "Wohin fahren wir im Sommer? – Ans Meer!",
+    "en": "Where shall we go in summer? – To the seaside!",
+    "warum_de": "Richtung (*на море*, Akkusativ) → *куда*.",
+    "warum_en": "Direction (*на море*, accusative) → *куда*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen „где“ und „куда“?",
+    "*где* = wo (Ort, ohne Bewegung), *куда* = wohin (Richtung). Wie im Deutschen: „Wo bist du?“ vs. „Wohin gehst du?“"
+   ],
+   [
+    "Wie stelle ich eine Ja-Nein-Frage auf Russisch?",
+    "Ohne Fragewort, nur mit steigender Satzmelodie: *Ты говоришь по-русски?* Die Wortstellung bleibt gleich."
+   ],
+   [
+    "Wie spricht man „что“ aus?",
+    "„schto“ – das *ч* wird hier ausnahmsweise wie *ш* gesprochen."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between “где” and “куда”?",
+    "*где* = where (location, no movement), *куда* = where to (direction). Old-fashioned English had the same distinction: “where” vs. “whither”."
+   ],
+   [
+    "How do I ask a yes/no question in Russian?",
+    "With no question word, just rising intonation: *Ты говоришь по-русски?* Word order stays the same."
+   ],
+   [
+    "How do you pronounce “что”?",
+    "“shto” – here *ч* is exceptionally pronounced like *ш*."
+   ]
+  ]
+ },
+ {
+  "id": "zahlen-nomen-1",
+  "thema": "zahlen",
+  "niveau": "A2",
+  "ab_de": "2027-03-26",
+  "ab_en": "2027-03-26",
+  "slug_de": "zahlen-mit-nomen-russisch-uebung",
+  "slug_en": "russian-numbers-with-nouns-exercise",
+  "stichworte_de": [
+   "Zahlen mit Nomen",
+   "рубль, рубля, рублей"
+  ],
+  "stichworte_en": [
+   "numbers with nouns",
+   "рубль, рубля, рублей"
+  ],
+  "titel_de": "Zahlen mit Nomen: 1 рубль, 2 рубля, 5 рублей – Übung",
+  "titel_en": "Russian numbers with nouns: 1 рубль, 2 рубля, 5 рублей – exercise",
+  "kurz_titel_de": "Zahlen mit Nomen",
+  "kurz_titel_en": "numbers with nouns",
+  "seitentitel_de": "Russische Zahlen mit Nomen Übung (1, 2–4, 5+)",
+  "seitentitel_en": "Russian Numbers with Nouns Exercise (1, 2–4, 5+)",
+  "beschreibung_de": "Один год, два года, пять лет: die Regel, nach der sich russische Nomen nach Zahlen ändern, die wichtigsten Wörter in allen drei Formen und 12 Übungssätze.",
+  "beschreibung_en": "Один год, два года, пять лет: the rule for how Russian nouns change after numbers, the key words in all three forms, and 12 practice sentences.",
+  "kurz_de": "Nach Zahlen ändert sich das russische Nomen in drei Stufen: nach **1** Nominativ Singular (*один рубль*), nach **2, 3, 4** Genitiv Singular (*два рубля*), ab **5** bis **20** Genitiv Plural (*пять рублей*). Entscheidend ist immer die **letzte Ziffer**: *21 рубль, 22 рубля, 25 рублей* – aber 11–14 immer wie 5: *одиннадцать рублей*.",
+  "kurz_en": "After numbers, Russian nouns change in three steps: after **1** nominative singular (*один рубль*), after **2, 3, 4** genitive singular (*два рубля*), from **5** to **20** genitive plural (*пять рублей*). The **last digit** decides: *21 рубль, 22 рубля, 25 рублей* – but 11–14 always behave like 5: *одиннадцать рублей*.",
+  "bild_titel_de": "Zahlen mit Nomen",
+  "bild_titel_en": "Numbers with nouns",
+  "bild_unter_de": "1 · 2–4 · 5+",
+  "bild_unter_en": "1 · 2–4 · 5+",
+  "bild_alt_de": "Infografik: russische Nomen nach Zahlen mit den Formen für 1, 2–4 und 5+",
+  "bild_alt_en": "Infographic: Russian nouns after numbers in the forms for 1, 2–4 and 5+",
+  "tafel_de": [
+   [
+    "1 Rubel",
+    "один рубль"
+   ],
+   [
+    "2 Rubel",
+    "два рубля"
+   ],
+   [
+    "5 Rubel",
+    "пять рублей"
+   ],
+   [
+    "1 Jahr",
+    "один год"
+   ],
+   [
+    "3 Jahre",
+    "три года"
+   ],
+   [
+    "10 Jahre",
+    "десять лет"
+   ],
+   [
+    "21 Minuten",
+    "двадцать одна минута"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "1 rouble",
+    "один рубль"
+   ],
+   [
+    "2 roubles",
+    "два рубля"
+   ],
+   [
+    "5 roubles",
+    "пять рублей"
+   ],
+   [
+    "1 year",
+    "один год"
+   ],
+   [
+    "3 years",
+    "три года"
+   ],
+   [
+    "10 years",
+    "десять лет"
+   ],
+   [
+    "21 minutes",
+    "двадцать одна минута"
+   ]
+  ],
+  "intro_de": [
+   "Preise, Alter, Uhrzeit, Minuten: Zahlen mit Nomen brauchst du ständig. Die Regel klingt kompliziert, folgt aber einem festen Muster – und das Ohr gewöhnt sich schnell daran."
+  ],
+  "intro_en": [
+   "Prices, age, time, minutes: you need numbers with nouns constantly. The rule sounds complicated but follows a fixed pattern – and your ear adapts quickly."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Wort",
+     "1 (21, 31 …)",
+     "2–4 (22–24 …)",
+     "5–20, 25–30 …"
+    ],
+    "tabelle": [
+     [
+      "рубль",
+      "*рубль*",
+      "*рубля*",
+      "*рублей*"
+     ],
+     [
+      "год",
+      "*год*",
+      "*года*",
+      "*лет*"
+     ],
+     [
+      "час",
+      "*час*",
+      "*часа*",
+      "*часов*"
+     ],
+     [
+      "минута",
+      "*минута*",
+      "*минуты*",
+      "*минут*"
+     ],
+     [
+      "человек",
+      "*человек*",
+      "*человека*",
+      "*человек*"
+     ],
+     [
+      "евро",
+      "*евро*",
+      "*евро*",
+      "*евро*"
+     ]
+    ]
+   },
+   "Die Zahl 1 passt sich ans Geschlecht an: *один рубль, одна минута, одно окно*. 2 auch: *два рубля*, aber *две минуты*. Fremdwörter wie *евро, кафе, метро* ändern sich nie."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Word",
+     "1 (21, 31 …)",
+     "2–4 (22–24 …)",
+     "5–20, 25–30 …"
+    ],
+    "tabelle": [
+     [
+      "рубль",
+      "*рубль*",
+      "*рубля*",
+      "*рублей*"
+     ],
+     [
+      "год",
+      "*год*",
+      "*года*",
+      "*лет*"
+     ],
+     [
+      "час",
+      "*час*",
+      "*часа*",
+      "*часов*"
+     ],
+     [
+      "минута",
+      "*минута*",
+      "*минуты*",
+      "*минут*"
+     ],
+     [
+      "человек",
+      "*человек*",
+      "*человека*",
+      "*человек*"
+     ],
+     [
+      "евро",
+      "*евро*",
+      "*евро*",
+      "*евро*"
+     ]
+    ]
+   },
+   "The number 1 agrees in gender: *один рубль, одна минута, одно окно*. So does 2: *два рубля*, but *две минуты*. Loanwords like *евро, кафе, метро* never change."
+  ],
+  "aufgabe_de": "Wähle die richtige Form des Nomens. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form of the noun, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Это стоит пять ___. (рубль)",
+    "loesung": "рублей",
+    "optionen": [
+     "рубль",
+     "рубля",
+     "рублей"
+    ],
+    "de": "Das kostet fünf Rubel.",
+    "en": "That costs five roubles.",
+    "warum_de": "Ab 5 → Genitiv Plural *рублей*.",
+    "warum_en": "From 5 → genitive plural *рублей*."
+   },
+   {
+    "satz": "Мне тридцать два ___. (год)",
+    "loesung": "года",
+    "optionen": [
+     "год",
+     "года",
+     "лет"
+    ],
+    "de": "Ich bin zweiunddreißig Jahre alt.",
+    "en": "I’m thirty-two years old.",
+    "warum_de": "Letzte Ziffer 2 → *года*.",
+    "warum_en": "Last digit 2 → *года*."
+   },
+   {
+    "satz": "Подожди одну ___. (минута)",
+    "loesung": "минуту",
+    "optionen": [
+     "минута",
+     "минуту",
+     "минуты"
+    ],
+    "de": "Warte eine Minute.",
+    "en": "Wait a minute.",
+    "warum_de": "Nach 1 Singular – hier im Akkusativ, weil Objekt: *одну минуту*.",
+    "warum_en": "After 1 singular – here accusative as the object: *одну минуту*."
+   },
+   {
+    "satz": "Моему сыну десять ___. (год)",
+    "loesung": "лет",
+    "optionen": [
+     "годов",
+     "года",
+     "лет"
+    ],
+    "de": "Mein Sohn ist zehn Jahre alt.",
+    "en": "My son is ten years old.",
+    "warum_de": "Ab 5 heißt „Jahre“ *лет* (Sonderform).",
+    "warum_en": "From 5, “years” is *лет* (special form)."
+   },
+   {
+    "satz": "Сейчас три ___. (час)",
+    "loesung": "часа",
+    "optionen": [
+     "час",
+     "часа",
+     "часов"
+    ],
+    "de": "Es ist drei Uhr.",
+    "en": "It’s three o’clock.",
+    "warum_de": "2–4 → *часа*.",
+    "warum_en": "2–4 → *часа*."
+   },
+   {
+    "satz": "Нас было двенадцать ___. (человек)",
+    "loesung": "человек",
+    "optionen": [
+     "человека",
+     "человек",
+     "людей"
+    ],
+    "de": "Wir waren zwölf Personen.",
+    "en": "There were twelve of us.",
+    "warum_de": "Nach Zahlen ab 5 bleibt *человек*.",
+    "warum_en": "After numbers from 5, *человек* stays."
+   },
+   {
+    "satz": "Билет стоит двадцать один ___. (рубль)",
+    "loesung": "рубль",
+    "optionen": [
+     "рубль",
+     "рубля",
+     "рублей"
+    ],
+    "de": "Die Fahrkarte kostet einundzwanzig Rubel.",
+    "en": "The ticket costs twenty-one roubles.",
+    "warum_de": "Letzte Ziffer 1 → Nominativ Singular *рубль*.",
+    "warum_en": "Last digit 1 → nominative singular *рубль*."
+   },
+   {
+    "satz": "Фильм идёт два ___. (час)",
+    "loesung": "часа",
+    "optionen": [
+     "часа",
+     "часов",
+     "час"
+    ],
+    "de": "Der Film dauert zwei Stunden.",
+    "en": "The film lasts two hours.",
+    "warum_de": "2–4 → *часа*.",
+    "warum_en": "2–4 → *часа*."
+   },
+   {
+    "satz": "Я жду уже пятнадцать ___. (минута)",
+    "loesung": "минут",
+    "optionen": [
+     "минуты",
+     "минут",
+     "минута"
+    ],
+    "de": "Ich warte schon fünfzehn Minuten.",
+    "en": "I’ve been waiting fifteen minutes.",
+    "warum_de": "11–19 → Genitiv Plural *минут*.",
+    "warum_en": "11–19 → genitive plural *минут*."
+   },
+   {
+    "satz": "Кофе стоит три ___. (евро)",
+    "loesung": "евро",
+    "optionen": [
+     "евро",
+     "евра",
+     "евров"
+    ],
+    "de": "Der Kaffee kostet drei Euro.",
+    "en": "The coffee costs three euros.",
+    "warum_de": "*евро* ist unveränderlich.",
+    "warum_en": "*евро* never changes."
+   },
+   {
+    "satz": "У меня две ___. (сестра)",
+    "loesung": "сестры",
+    "optionen": [
+     "сестра",
+     "сестры",
+     "сестёр"
+    ],
+    "de": "Ich habe zwei Schwestern.",
+    "en": "I have two sisters.",
+    "warum_de": "2–4 → Genitiv Singular *сестры*; weiblich → *две*.",
+    "warum_en": "2–4 → genitive singular *сестры*; feminine → *две*."
+   },
+   {
+    "satz": "Мы были в России одиннадцать ___. (день)",
+    "loesung": "дней",
+    "optionen": [
+     "день",
+     "дня",
+     "дней"
+    ],
+    "de": "Wir waren elf Tage in Russland.",
+    "en": "We spent eleven days in Russia.",
+    "warum_de": "11 → immer Genitiv Plural *дней*.",
+    "warum_en": "11 → always genitive plural *дней*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Warum heißt es „два рубля“, aber „пять рублей“?",
+    "Historisch: Nach 2–4 stand früher eine Dualform, die heute wie der Genitiv Singular aussieht. Ab 5 wurden Zahlen wie Nomen behandelt („eine Fünf von Rubeln“) – daher der Genitiv Plural."
+   ],
+   [
+    "Warum gilt 11–14 wie 5?",
+    "Weil die Zahl auf *-надцать* endet, also eigentlich auf „zehn“. Entscheidend ist das letzte gesprochene Zahlwort."
+   ],
+   [
+    "Was heißt „Jahre“ nach Zahlen?",
+    "*год* (1), *года* (2–4), *лет* (5+). *лет* kommt von *лето* (Sommer) – früher zählte man Jahre in Sommern."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Why “два рубля” but “пять рублей”?",
+    "Historically, 2–4 took a dual form that now looks like the genitive singular. From 5 up, numbers behaved like nouns (“a five of roubles”) – hence the genitive plural."
+   ],
+   [
+    "Why do 11–14 behave like 5?",
+    "Because they end in *-надцать*, which is really “ten”. What counts is the last number word spoken."
+   ],
+   [
+    "What’s “years” after numbers?",
+    "*год* (1), *года* (2–4), *лет* (5+). *лет* comes from *лето* (summer) – years used to be counted in summers."
+   ]
+  ]
  }
 ]

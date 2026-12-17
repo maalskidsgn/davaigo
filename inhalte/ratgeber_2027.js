@@ -929,4 +929,488 @@ export const RATGEBER_2027 = [
     ],
     weiter: ['russisch-lernen-mit-videos', 'russische-aussprache-betonung'],
   },
+  // ============================================================ März
+  {
+    slug: 'russische-bewegungsverben',
+    ab: '2027-03-01',
+    datum: '2027-03-01',
+    cluster: 'grammatik',
+    stichworte: ['Bewegungsverben', 'идти oder ходить', 'идти und ехать'],
+    emoji: '🚶',
+    lesezeit: 9,
+    seitentitel: 'Russische Verben der Bewegung einfach erklärt',
+    titel: 'Russische Bewegungsverben: идти, ходить, ехать, ездить einfach erklärt',
+    beschreibung:
+      'Warum „gehen“ auf Russisch vier Verben hat: идти und ходить, ехать und ездить verständlich erklärt – mit Faustregeln, Beispielen und den typischen Fehlern.',
+    anreisser:
+      'Im Deutschen geht man einfach. Im Russischen muss man sich bei jedem Weg zweimal entscheiden: zu Fuß oder mit einem Fahrzeug – und einmal in eine Richtung oder hin und her. Das klingt kompliziert, folgt aber zwei klaren Fragen.',
+    abschnitte: [
+      {
+        h2: 'Frage 1: zu Fuß oder mit Verkehrsmittel?',
+        inhalt: [
+          'Russisch unterscheidet streng: **идти / ходить** heißt „gehen“ – zu Fuß. **ехать / ездить** heißt „fahren“ – mit Bus, Auto, Zug, Metro. Wer *Я иду в Москву* sagt, will nach Moskau laufen.',
+          {
+            kasten: [
+              'Wenn ein Fahrzeug im Spiel ist, immer *ехать / ездить*: *Я еду на работу на метро.* – Ich fahre mit der Metro zur Arbeit. Auch wenn man im Deutschen sagt „Ich gehe zur Arbeit“.',
+            ],
+            titel: 'Die häufigste Falle',
+          },
+        ],
+      },
+      {
+        h2: 'Frage 2: eine Richtung oder hin und her?',
+        inhalt: [
+          '**идти / ехать** beschreiben eine Bewegung in **eine Richtung, jetzt gerade**: *Я иду домой.* – Ich bin auf dem Heimweg. **ходить / ездить** beschreiben Bewegung **hin und zurück, regelmäßig oder allgemein**: *Я хожу в спортзал.* – Ich gehe (regelmäßig) ins Fitnessstudio.',
+          {
+            kopf: ['', 'eine Richtung, jetzt', 'hin und her, regelmäßig'],
+            tabelle: [
+              ['zu Fuß', '*идти*: *Куда ты идёшь?* – Wohin gehst du (gerade)?', '*ходить*: *Я часто хожу в кино.* – Ich gehe oft ins Kino.'],
+              ['mit Fahrzeug', '*ехать*: *Мы едем в Сочи.* – Wir fahren (gerade) nach Sotschi.', '*ездить*: *Летом мы ездим на дачу.* – Im Sommer fahren wir (immer) zur Datscha.'],
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Die Formen im Präsens',
+        inhalt: [
+          {
+            kopf: ['', 'идти', 'ходить', 'ехать', 'ездить'],
+            tabelle: [
+              ['я', '*иду*', '*хожу*', '*еду*', '*езжу*'],
+              ['ты', '*идёшь*', '*ходишь*', '*едешь*', '*ездишь*'],
+              ['он / она', '*идёт*', '*ходит*', '*едет*', '*ездит*'],
+              ['мы', '*идём*', '*ходим*', '*едем*', '*ездим*'],
+              ['вы', '*идёте*', '*ходите*', '*едете*', '*ездите*'],
+              ['они', '*идут*', '*ходят*', '*едут*', '*ездят*'],
+            ],
+          },
+          'In der Vergangenheit: *шёл, шла, шли* (идти) und *ходил, ходила* (ходить). *Вчера я ходил в театр* heißt: Ich war gestern im Theater – und bin wieder zurück.',
+        ],
+      },
+      {
+        h2: 'Wohin? Mit dem Akkusativ',
+        inhalt: [
+          'Nach Bewegungsverben steht bei *в / на* der Akkusativ (wohin?), nicht der Präpositiv (wo?): *Я иду в школу* – aber *Я в школе*. Den Unterschied übst du in der [Akkusativ-Übung](/uebungen/russischer-akkusativ-uebung/) und der [Übung zu в und на](/uebungen/praepositiv-v-na-uebung/).',
+          'Zu Personen geht man mit *к* + Dativ: *Я иду к врачу.* – Ich gehe zum Arzt.',
+        ],
+      },
+      {
+        h2: 'Die typischen Fehler',
+        inhalt: [
+          {
+            liste: [
+              '*Я иду в Берлин на поезде* → richtig: *Я еду в Берлин на поезде* (Fahrzeug).',
+              '*Каждый день я иду на работу* → richtig: *Каждый день я хожу на работу* (regelmäßig).',
+              '*Я хожу домой сейчас* → richtig: *Я иду домой* (eine Richtung, jetzt).',
+            ],
+          },
+          'Auch hier gilt: Ein falsches Bewegungsverb macht dich fast nie unverständlich. Mit der Zeit sitzt das Gefühl – vor allem, wenn du viel hörst.',
+        ],
+      },
+      {
+        h2: 'Bewegungsverben in Davaigo',
+        inhalt: [
+          'In Davaigo lernst du *идти* und *ехать* zuerst in Alltagssätzen – auf dem Weg zur Arbeit, in der Metro, auf Reisen –, bevor *ходить* und *ездить* dazukommen. Jeder Satz ist vertont, und mit Katja übst du, über deine Wege und Gewohnheiten zu sprechen.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        frage: 'Was ist der Unterschied zwischen идти und ходить?',
+        antwort:
+          '*идти* = in eine Richtung gehen, jetzt gerade. *ходить* = hin und her, regelmäßig oder allgemein gehen. Beide heißen „gehen“ – zu Fuß.',
+      },
+      {
+        frage: 'Wann benutze ich ехать?',
+        antwort:
+          'Immer, wenn ein Verkehrsmittel im Spiel ist: Auto, Bus, Zug, Metro, Fahrrad. *Я еду домой на автобусе.* – Ich fahre mit dem Bus nach Hause.',
+      },
+      {
+        frage: 'Gibt es noch mehr Bewegungsverben?',
+        antwort:
+          'Ja, etwa *лететь / летать* (fliegen), *плыть / плавать* (schwimmen) und *бежать / бегать* (rennen). Sie folgen demselben Prinzip.',
+      },
+    ],
+    weiter: ['russischer-verbaspekt', 'russische-faelle-einfach-erklaert'],
+  },
+
+  // ============================================================
+  {
+    slug: 'ist-russisch-schwer',
+    ab: '2027-03-08',
+    datum: '2027-03-08',
+    cluster: 'start',
+    stichworte: ['schwer', 'Schwierigkeit', 'wie schwer'],
+    emoji: '🧗',
+    lesezeit: 7,
+    seitentitel: 'Ist Russisch schwer? Eine ehrliche Antwort',
+    titel: 'Ist Russisch schwer zu lernen? Eine ehrliche Antwort',
+    beschreibung:
+      'Wie schwer ist Russisch für Deutschsprachige wirklich? Was leicht ist, was schwer ist, wie lange es dauert – und warum das Alphabet die kleinste Hürde ist.',
+    anreisser:
+      'Russisch hat den Ruf, eine der schwersten Sprachen zu sein. Das stimmt nur halb. Manches ist für Deutschsprachige erstaunlich leicht, manches wirklich anspruchsvoll – und wer weiß, was was ist, kann seine Kraft richtig einteilen.',
+    abschnitte: [
+      {
+        h2: 'Was leichter ist, als du denkst',
+        inhalt: [
+          {
+            liste: [
+              '**Das Alphabet.** 33 Buchstaben, viele davon bekannt. In ein bis zwei Wochen kannst du langsam lesen.',
+              '**Die Aussprache.** Fast alle Laute gibt es im Deutschen, und die Schreibung ist regelmäßiger als die englische.',
+              '**Die Zeiten.** Nur drei: Gegenwart, Vergangenheit, Zukunft. Die Vergangenheit hat ganze vier Endungen.',
+              '**Kein Artikel.** Kein *der, die, das*, kein *ein, eine*. *Дом* heißt „Haus“, „das Haus“ und „ein Haus“.',
+              '**Kein „sein“ im Präsens.** *Я студент.* – Ich (bin) Student.',
+              '**Fälle sind nichts Neues.** Wer Deutsch spricht, kennt das Prinzip schon.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Was wirklich anspruchsvoll ist',
+        inhalt: [
+          {
+            liste: [
+              '**Sechs Fälle** mit vielen Endungen – mehr dazu in [Russische Fälle einfach erklärt](/ratgeber/russische-faelle-einfach-erklaert/).',
+              '**Die Betonung**, die man nicht sieht und die sich in Wortformen verschiebt.',
+              '**Der Verbaspekt** – fast jedes Verb gibt es doppelt, siehe [Der russische Verbaspekt](/ratgeber/russischer-verbaspekt/).',
+              '**Der Wortschatz**: Anfangs erkennst du weniger Wörter als in romanischen Sprachen.',
+              '**Bewegungsverben**: vier Verben für „gehen“ und „fahren“.',
+            ],
+          },
+          {
+            kasten: [
+              'Die Schwierigkeit verteilt sich: Russisch ist am Anfang ungewohnt (Schrift) und in der Mitte anspruchsvoll (Fälle, Aspekt). Wer die Mitte durchhält, wird mit einer sehr logischen Sprache belohnt.',
+            ],
+            titel: 'Gut zu wissen',
+          },
+        ],
+      },
+      {
+        h2: 'Wie lange dauert es?',
+        inhalt: [
+          'Das Foreign Service Institute der USA ordnet Russisch für englische Muttersprachler in Kategorie III ein – mit rund 1.100 Unterrichtsstunden bis zur sicheren Berufssprache. Für Deutschsprachige ist es etwas leichter, weil Fälle bekannt sind.',
+          {
+            kopf: ['Ziel', 'bei 20–30 Min. täglich'],
+            tabelle: [
+              ['lesen, sich vorstellen, einkaufen (A1)', '2–4 Monate'],
+              ['einfache Alltagsgespräche (A2)', '6–12 Monate'],
+              ['Gespräche über vieles, Serien mit Untertiteln (B1)', '1,5–2,5 Jahre'],
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'So wird Russisch leichter',
+        inhalt: [
+          {
+            nummern: [
+              '**Erst lesen lernen**, dann alles andere – der Rest ist ohne sicheres Kyrillisch doppelt so schwer.',
+              '**Jedes Wort mit Ton**, damit du die Betonung von Anfang an mitlernst.',
+              '**Fälle nacheinander**, nicht alle auf einmal.',
+              '**Täglich kurz** statt wöchentlich lang.',
+              '**Früh sprechen**, auch mit Fehlern.',
+            ],
+          },
+          'Den Einstieg erleichtern [Kyrillisch lernen](/ratgeber/kyrillisch-lernen/) und der [Fahrplan für Anfänger](/ratgeber/russisch-lernen-fuer-anfaenger/).',
+        ],
+      },
+      {
+        h2: 'Russisch mit Davaigo',
+        inhalt: [
+          'Davaigo nimmt die Schwierigkeiten in der richtigen Reihenfolge: zuerst der Lesekurs, dann 180 Lektionen in zehn Modulen, in denen Fälle und Aspekt Schritt für Schritt kommen. Über 4.000 Audios von Muttersprachlern sorgen dafür, dass du die Betonung von Anfang an hörst. Der Lesekurs und die ersten beiden Module sind kostenlos.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        frage: 'Ist Russisch schwerer als Englisch?',
+        antwort:
+          'Ja, vor allem wegen der Fälle, der Betonung und des neuen Wortschatzes. Dafür ist die Aussprache regelmäßiger und die Zeitformen sind einfacher.',
+      },
+      {
+        frage: 'Ist das kyrillische Alphabet schwer?',
+        antwort:
+          'Nein – es ist die kleinste Hürde. Mit täglichem Üben kannst du nach ein bis zwei Wochen alle Buchstaben lesen.',
+      },
+      {
+        frage: 'Kann man Russisch allein lernen?',
+        antwort:
+          'Ja, mit einem strukturierten Kurs, viel Hören und regelmäßigem Sprechen – mit Menschen oder einer KI. Wichtiger als der Weg ist die tägliche Routine.',
+      },
+    ],
+    weiter: ['russisch-lernen-fuer-anfaenger', 'russisch-lernen-in-3-monaten'],
+  },
+
+  // ============================================================
+  {
+    slug: 'russisch-lernen-mit-serien',
+    ab: '2027-03-15',
+    datum: '2027-03-15',
+    cluster: 'hoeren',
+    stichworte: ['Serien', 'russische Serien', 'Filme'],
+    emoji: '📺',
+    lesezeit: 7,
+    seitentitel: 'Russisch lernen mit Serien und Filmen',
+    titel: 'Russisch lernen mit Serien und Filmen – welche sich lohnen und wie',
+    beschreibung:
+      'Mit Serien Russisch lernen: welche Serien, Filme und Zeichentrickserien für welches Niveau passen, wie du Untertitel richtig einsetzt und wie aus Schauen echtes Lernen wird.',
+    anreisser:
+      'Serien sind Lernmaterial, das man freiwillig anschaut. Aber eine Folge nebenbei mit deutschen Untertiteln bringt fast nichts. Mit ein paar Regeln wird der Serienabend zum besten Hörtraining der Woche.',
+    abschnitte: [
+      {
+        h2: 'Warum Serien so gut funktionieren',
+        inhalt: [
+          'Serien liefern echtes Tempo, echte Umgangssprache und Situation dazu. Du hörst, wie *Как дела?* wirklich klingt, wie Russen sich streiten, trösten, verabschieden. Und du willst wissen, wie es weitergeht.',
+          {
+            kasten: [
+              'Eine Folge dreimal schauen bringt mehr als drei verschiedene Folgen. Beim dritten Mal verstehst du Sätze, die beim ersten Mal nur Rauschen waren.',
+            ],
+            titel: 'Die wichtigste Regel',
+          },
+        ],
+      },
+      {
+        h2: 'Was für welches Niveau passt',
+        inhalt: [
+          {
+            kopf: ['Niveau', 'geeignet', 'warum'],
+            tabelle: [
+              ['Anfänger (A1–A2)', 'Zeichentrick: *Маша и Медведь*, *Смешарики*', 'kurz, langsam, einfacher Wortschatz, viel Wiederholung'],
+              ['Grundstufe (A2–B1)', 'Sitcoms wie *Кухня*, alte Familienfilme', 'Alltagssituationen, viel Dialog'],
+              ['Mittelstufe (B1–B2)', 'Klassiker: *Ирония судьбы*, *Москва слезам не верит*', 'deutliche Aussprache, Kulturwissen dazu'],
+              ['Fortgeschritten (B2+)', 'aktuelle Dramaserien und Krimis', 'schnell, viel Slang, viele Stimmen'],
+            ],
+          },
+          'Was gerade auf welcher Plattform läuft, wechselt. Viele russische Klassiker gibt es legal und kostenlos auf den offiziellen YouTube-Kanälen der Filmstudios, etwa Mosfilm.',
+        ],
+      },
+      {
+        h2: 'So schaust du richtig',
+        inhalt: [
+          {
+            nummern: [
+              '**Russischer Ton, russische Untertitel.** Deutsche Untertitel höchstens beim ersten Durchgang.',
+              '**Kurze Abschnitte.** Fünf Minuten konzentriert statt 45 Minuten nebenbei.',
+              '**Pausieren und nachsprechen.** Ein Satz gefällt dir? Stoppen, laut nachsagen, weiter.',
+              '**Fünf Ausdrücke pro Folge** notieren – mit Betonung, so wie du sie gehört hast.',
+              '**Bei einer Serie bleiben.** Du gewöhnst dich an die Stimmen und verstehst jede Folge besser.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Vorbereitung fürs Ohr',
+        inhalt: [
+          'Serien sind leichter, wenn die häufigsten Wörter in ihrer gesprochenen Form sitzen. Warum Russisch anders klingt als es geschrieben wird und wie du das trainierst, steht in [Russisch Hörverstehen verbessern](/ratgeber/russisch-hoerverstehen-verbessern/). Die ersten Sätze jedes Gesprächs findest du in [Begrüßung auf Russisch](/vokabeln/begruessung-auf-russisch/).',
+        ],
+      },
+      {
+        h2: 'Hörtraining mit Davaigo',
+        inhalt: [
+          'Davaigo ist die Brücke zur ersten Serie: über 4.000 Audios von Muttersprachlern, Dialoge in natürlichem Tempo und Übungen, in denen du erst hörst und dann schreibst. Mit Katja trainierst du das Verstehen im Gespräch – sie wiederholt, so oft du willst.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        frage: 'Kann man mit Serien Russisch lernen?',
+        antwort:
+          'Als Hörtraining sehr gut. Grundwortschatz und Grammatik solltest du aber zusätzlich strukturiert lernen – sonst verstehst du die Handlung, aber nicht die Sätze.',
+      },
+      {
+        frage: 'Welche russische Serie ist gut für Anfänger?',
+        antwort:
+          'Zeichentrick wie *Маша и Медведь* oder *Смешарики*: kurze Folgen, klare Sprache, einfacher Wortschatz. Danach Sitcoms wie *Кухня*.',
+      },
+      {
+        frage: 'Mit oder ohne Untertitel?',
+        antwort:
+          'Mit russischen Untertiteln, nicht mit deutschen. Später ganz ohne.',
+      },
+    ],
+    weiter: ['russisch-hoerverstehen-verbessern', 'russisch-lernen-mit-videos'],
+  },
+
+  // ============================================================
+  {
+    slug: 'russisch-lernen-ab-50',
+    ab: '2027-03-22',
+    datum: '2027-03-22',
+    cluster: 'motivation',
+    stichworte: ['ab 50', 'im Alter', 'zu alt'],
+    emoji: '🌳',
+    lesezeit: 7,
+    seitentitel: 'Russisch lernen ab 50: Es ist nie zu spät',
+    titel: 'Russisch lernen ab 50 – warum es nie zu spät ist',
+    beschreibung:
+      'Ist man mit 50, 60 oder 70 zu alt für Russisch? Nein. Was Erwachsene beim Sprachenlernen besser können als Kinder – und ein Plan, der zu deinem Alltag passt.',
+    anreisser:
+      'Viele wollen Russisch lernen, seit sie es in der Schule hatten, seit der ersten Reise nach Sankt Petersburg oder seit die Enkel zweisprachig aufwachsen. Und viele glauben, dafür sei es jetzt zu spät. Ist es nicht.',
+    abschnitte: [
+      {
+        h2: 'Was Erwachsene besser können',
+        inhalt: [
+          'Kinder lernen Aussprache nebenbei. Erwachsene lernen dafür vieles schneller: Sie verstehen Regeln, erkennen Muster und wissen, wie sie lernen. Gerade bei Russisch mit seinen Fällen ist das ein Vorteil – das Prinzip kennst du aus dem Deutschen.',
+          {
+            kasten: [
+              'Wer in der DDR Russisch in der Schule hatte, ist oft überrascht, wie viel zurückkommt: das Alphabet, Lieder, ganze Sätze. Auffrischen geht viel schneller als neu lernen.',
+            ],
+            titel: 'Schulrussisch zählt',
+          },
+        ],
+      },
+      {
+        h2: 'Was anders ist – und wie du damit umgehst',
+        inhalt: [
+          {
+            liste: [
+              '**Das Gedächtnis braucht mehr Wiederholung.** Kurze, tägliche Einheiten und Wiederholung in Abständen gleichen das aus.',
+              '**Die Aussprache wird selten perfekt.** Muss sie nicht – entscheidend ist die richtige Betonung.',
+              '**Die Angst vor Fehlern ist größer.** Russen freuen sich über jeden Versuch und helfen gern.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Der Plan, der funktioniert',
+        inhalt: [
+          {
+            nummern: [
+              '**Täglich 15 bis 20 Minuten**, zur festen Zeit.',
+              '**Zuerst sicher lesen** – das ist die Grundlage für alles.',
+              '**Mit Ton lernen**, damit Betonung und Klang von Anfang an stimmen.',
+              '**Ein persönliches Ziel**: ein Brief an die Familie, ein Gespräch mit der Schwiegertochter, eine Reise.',
+              '**Früh sprechen** – mit Menschen oder einer KI, die geduldig ist.',
+            ],
+          },
+          'Wer Russisch für die Familie lernt, findet Tipps in [Russisch lernen für den Partner und die Familie](/ratgeber/russisch-lernen-fuer-partner/). Die Wörter, um über Gefühle zu sprechen, stehen in [Gefühle auf Russisch](/vokabeln/gefuehle-auf-russisch/).',
+        ],
+      },
+      {
+        h2: 'Gut fürs Gehirn',
+        inhalt: [
+          'Sprachenlernen gilt als eines der besten Trainings für das Gehirn: Gedächtnis, Aufmerksamkeit und Konzentration werden gleichzeitig gefordert. Und eine neue Schrift lesen zu können, macht einfach Freude.',
+        ],
+      },
+      {
+        h2: 'Davaigo – auch für Späteinsteiger',
+        inhalt: [
+          'Davaigo ist für kurze tägliche Einheiten gebaut: übersichtliche Lektionen, ein eigener Lesekurs für das Alphabet, jedes Wort vertont. Die optionale Lautschrift hilft in den ersten Wochen, und mit Katja übst du Sprechen in Ruhe. Der Lesekurs und die ersten beiden Module sind kostenlos.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        frage: 'Bin ich mit 60 zu alt, um Russisch zu lernen?',
+        antwort:
+          'Nein. Erwachsene lernen anders als Kinder, aber nicht schlechter – oft am Anfang sogar schneller, weil sie Regeln und Muster verstehen.',
+      },
+      {
+        frage: 'Ich hatte Russisch in der Schule. Lohnt sich das Auffrischen?',
+        antwort:
+          'Unbedingt. Alphabet und Grundwortschatz kommen meist schnell zurück. Nach wenigen Wochen bist du oft weiter, als du denkst.',
+      },
+      {
+        frage: 'Wie viel Zeit brauche ich täglich?',
+        antwort:
+          '15 bis 20 Minuten reichen für stetigen Fortschritt. Wichtiger als die Dauer ist die Regelmäßigkeit.',
+      },
+    ],
+    weiter: ['russisch-lernen-fuer-anfaenger', 'ist-russisch-schwer'],
+  },
+
+  // ============================================================
+  {
+    slug: 'russisch-15-minuten-am-tag',
+    ab: '2027-03-29',
+    datum: '2027-03-29',
+    cluster: 'motivation',
+    stichworte: ['15 Minuten', 'wenig Zeit', 'jeden Tag'],
+    emoji: '⏱️',
+    lesezeit: 6,
+    seitentitel: 'Russisch mit 15 Minuten am Tag: Was realistisch ist',
+    titel: 'Russisch mit 15 Minuten am Tag – was realistisch ist',
+    beschreibung:
+      'Reichen 15 Minuten täglich, um Russisch zu lernen? Was du damit in drei, sechs und zwölf Monaten schaffen kannst – und wie eine optimale Viertelstunde aussieht.',
+    anreisser:
+      'Die meisten Menschen haben keine Stunde am Tag für Russisch. Aber fast jeder hat 15 Minuten. Die gute Nachricht: Eine gut genutzte Viertelstunde täglich bringt mehr als zwei Stunden am Wochenende.',
+    abschnitte: [
+      {
+        h2: 'Warum kurz und täglich besser ist',
+        inhalt: [
+          'Das Gedächtnis lernt durch Wiederholung über die Zeit, nicht durch Masse auf einmal. Wer jeden Tag kurz übt, holt Wörter immer wieder hervor – genau das verankert sie. Wer einmal pro Woche lange lernt, vergisst zwischendurch das meiste.',
+          {
+            kasten: [
+              '15 Minuten an 25 Tagen im Monat sind gut sechs Stunden – verteilt auf 25 Wiederholungsgelegenheiten. Das schlägt einen sechsstündigen Kurs-Samstag deutlich.',
+            ],
+            titel: 'Die Rechnung',
+          },
+        ],
+      },
+      {
+        h2: 'Was in 15 Minuten realistisch ist',
+        inhalt: [
+          {
+            kopf: ['Nach', 'du kannst …'],
+            tabelle: [
+              ['1 Monat', 'Kyrillisch lesen, dich vorstellen, bis 100 zählen'],
+              ['3 Monate', 'einfache Sätze über dich, Familie, Arbeit; im Café bestellen'],
+              ['6 Monate', 'kurze Alltagsgespräche, einfache Texte lesen, über Vergangenes sprechen'],
+              ['12 Monate', 'Gespräche über viele Themen, Lernvideos verstehen'],
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Die perfekte Viertelstunde',
+        inhalt: [
+          {
+            nummern: [
+              '**3 Minuten Wiederholung** – fällige Vokabeln aus dem Trainer.',
+              '**7 Minuten Neues** – eine kurze Lektion mit Ton.',
+              '**3 Minuten laut sprechen** – die neuen Sätze nachsagen oder kurz mit einer KI üben.',
+              '**2 Minuten Hören** – ein kurzer Dialog, ein Lied, ein Clip.',
+            ],
+          },
+          'Was du in den ersten Wochen lernen solltest, steht in [Russischer Grundwortschatz](/ratgeber/russischer-grundwortschatz/). Für Abwechslung sorgen die Übungen, etwa zur [Vergangenheit mit был und была](/uebungen/russische-vergangenheit-uebung/).',
+        ],
+      },
+      {
+        h2: 'So findest du die 15 Minuten',
+        inhalt: [
+          {
+            liste: [
+              '**An eine Gewohnheit koppeln**: nach dem ersten Kaffee, in der Bahn, vor dem Abendessen.',
+              '**Handy statt Buch**: In der Bahn oder Warteschlange ist die App schneller zur Hand.',
+              '**Die Zwei-Tage-Regel**: Ein Tag Pause ist okay, zwei hintereinander nicht.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: '15 Minuten mit Davaigo',
+        inhalt: [
+          'Davaigo ist genau dafür gebaut: Lektionen von 10 bis 15 Minuten, eine Lernserie, die jeden Tag zählt, und ein Vokabeltrainer, der dir nur die Wörter zeigt, die gerade fällig sind. Mit Katja übst du in den letzten Minuten das Sprechen.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        frage: 'Reichen 15 Minuten am Tag, um Russisch zu lernen?',
+        antwort:
+          'Für stetigen Fortschritt ja. Nach drei Monaten sind einfache Gespräche möglich, nach einem Jahr Gespräche über viele Alltagsthemen.',
+      },
+      {
+        frage: 'Was ist besser: täglich 15 Minuten oder einmal pro Woche zwei Stunden?',
+        antwort:
+          'Täglich 15 Minuten. Das Gedächtnis braucht regelmäßige Wiederholung über die Zeit.',
+      },
+      {
+        frage: 'Was mache ich an Tagen ohne Zeit?',
+        antwort:
+          'Zwei Minuten Vokabelwiederholung reichen, um die Serie zu halten. Hauptsache, die Kette reißt nicht.',
+      },
+    ],
+    weiter: ['russisch-lernen-in-3-monaten', 'russischer-grundwortschatz'],
+  },
 ]
