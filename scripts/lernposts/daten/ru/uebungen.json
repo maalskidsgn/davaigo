@@ -1,0 +1,110 @@
+[
+  {
+    "id": "pronomen-1", "thema": "pronomen", "niveau": "A1",
+    "ab_de": "2026-12-25", "ab_en": "2026-12-25",
+    "slug_de": "russische-personalpronomen-uebung", "slug_en": "russian-personal-pronouns-exercise",
+    "stichworte_de": ["Personalpronomen", "russischen Personalpronomen"], "stichworte_en": ["personal pronouns", "Russian pronouns"],
+    "titel_de": "Russische Personalpronomen: Übung mit 12 Sätzen und Lösungen", "titel_en": "Russian personal pronouns: exercise with 12 sentences and answers",
+    "kurz_titel_de": "Personalpronomen", "kurz_titel_en": "personal pronouns",
+    "seitentitel_de": "Russische Personalpronomen – Übung mit Lösungen (A1)", "seitentitel_en": "Russian Personal Pronouns Exercise with Answers (A1)",
+    "beschreibung_de": "я, ты, он, она, мы, вы, они: die russischen Personalpronomen auf einen Blick und 12 Übungssätze, in denen dir die Verbendung verrät, welches Pronomen fehlt.",
+    "beschreibung_en": "я, ты, он, она, мы, вы, они: the Russian personal pronouns at a glance and 12 practice sentences where the verb ending tells you which pronoun is missing.",
+    "kurz_de": "Die russischen Personalpronomen sind **я** (ich), **ты** (du), **он / она / оно** (er / sie / es), **мы** (wir), **вы** (ihr / Sie) und **они** (sie, Plural). Die Verbendung passt immer zum Pronomen: *я читаю*, *ты читаешь*, *мы читаем*. Wer die Endung erkennt, findet das Pronomen.",
+    "kurz_en": "The Russian personal pronouns are **я** (I), **ты** (you, informal), **он / она / оно** (he / she / it), **мы** (we), **вы** (you, plural or formal) and **они** (they). The verb ending always matches the pronoun: *я читаю*, *ты читаешь*, *мы читаем*. Spot the ending and you’ve found the pronoun.",
+    "bild_titel_de": "Personalpronomen", "bild_titel_en": "Personal pronouns",
+    "bild_unter_de": "Russisch – mit der passenden Verbform", "bild_unter_en": "Russian – with the matching verb form",
+    "bild_alt_de": "Infografik: russische Personalpronomen mit deutscher Übersetzung und Verbform von читать", "bild_alt_en": "Infographic: Russian personal pronouns with English translation and the verb читать",
+    "tafel_de": [["ich", "я читаю"], ["du", "ты читаешь"], ["er", "он читает"], ["sie (Singular)", "она читает"], ["wir", "мы читаем"], ["ihr / Sie", "вы читаете"], ["sie (Plural)", "они читают"]],
+    "tafel_en": [["I", "я читаю"], ["you (informal)", "ты читаешь"], ["he", "он читает"], ["she", "она читает"], ["we", "мы читаем"], ["you (plural / formal)", "вы читаете"], ["they", "они читают"]],
+    "intro_de": ["Personalpronomen sind das Gerüst jedes russischen Satzes – und die beste Gelegenheit, gleich die Verbendungen mitzulernen. In dieser Übung verrät dir meist die Endung des Verbs, welches Pronomen in die Lücke gehört."],
+    "intro_en": ["Personal pronouns are the backbone of every Russian sentence – and the perfect chance to learn the verb endings along with them. In this exercise, the verb ending usually tells you which pronoun goes in the gap."],
+    "regel_de": [
+      {"kopf": ["Pronomen", "Deutsch", "читать (lesen)"], "tabelle": [["*я*", "ich", "*читаю*"], ["*ты*", "du", "*читаешь*"], ["*он / она / оно*", "er / sie / es", "*читает*"], ["*мы*", "wir", "*читаем*"], ["*вы*", "ihr / Sie", "*читаете*"], ["*они*", "sie (Plural)", "*читают*"]]},
+      "*вы* ist zugleich das höfliche „Sie“. Unbekannte Erwachsene sprichst du mit *вы* an, Freunde, Familie und Kinder mit *ты*."
+    ],
+    "regel_en": [
+      {"kopf": ["Pronoun", "English", "читать (to read)"], "tabelle": [["*я*", "I", "*читаю*"], ["*ты*", "you (informal)", "*читаешь*"], ["*он / она / оно*", "he / she / it", "*читает*"], ["*мы*", "we", "*читаем*"], ["*вы*", "you (plural / formal)", "*читаете*"], ["*они*", "they", "*читают*"]]},
+      "*вы* is also the polite form of “you”. Use *вы* with adults you don’t know, and *ты* with friends, family and children."
+    ],
+    "aufgabe_de": "Wähle das passende Pronomen. Tipp: Schau auf die Verbendung. Dann auf **Prüfen** tippen.",
+    "aufgabe_en": "Choose the right pronoun. Tip: look at the verb ending. Then tap **Check**.",
+    "aufgaben": [
+      {"satz": "___ читаю книгу.", "loesung": "я", "optionen": ["я", "ты", "он", "мы", "вы", "они"], "de": "Ich lese ein Buch.", "en": "I’m reading a book.", "warum_de": "Die Endung -ю (*читаю*) gehört zu *я*.", "warum_en": "The ending -ю (*читаю*) goes with *я*."},
+      {"satz": "___ говоришь по-русски?", "loesung": "ты", "optionen": ["я", "ты", "он", "мы", "вы", "они"], "de": "Sprichst du Russisch?", "en": "Do you speak Russian?", "warum_de": "Die Endung -шь (*говоришь*) gehört immer zu *ты*.", "warum_en": "The ending -шь (*говоришь*) always goes with *ты*."},
+      {"satz": "___ живём в Берлине.", "loesung": "мы", "optionen": ["я", "ты", "он", "мы", "вы", "они"], "de": "Wir wohnen in Berlin.", "en": "We live in Berlin.", "warum_de": "Die Endung -ём/-ем (*живём*) gehört zu *мы*.", "warum_en": "The ending -ём/-ем (*живём*) goes with *мы*."},
+      {"satz": "___ знаете, где метро?", "loesung": "вы", "optionen": ["я", "ты", "он", "мы", "вы", "они"], "de": "Wissen Sie, wo die Metro ist?", "en": "Do you know where the metro is?", "warum_de": "Die Endung -ете (*знаете*) gehört zu *вы* – hier das höfliche „Sie“.", "warum_en": "The ending -ете (*знаете*) goes with *вы* – here the polite “you”."},
+      {"satz": "___ работают в банке.", "loesung": "они", "optionen": ["я", "ты", "он", "мы", "вы", "они"], "de": "Sie arbeiten in einer Bank.", "en": "They work at a bank.", "warum_de": "Die Endung -ют/-ут (*работают*) gehört zu *они*.", "warum_en": "The ending -ют/-ут (*работают*) goes with *они*."},
+      {"satz": "Это Иван. ___ врач.", "loesung": "он", "optionen": ["он", "она", "оно", "они"], "de": "Das ist Iwan. Er ist Arzt.", "en": "This is Ivan. He’s a doctor.", "warum_de": "Iwan ist ein Mann → *он*. „Ist“ fällt im Präsens weg.", "warum_en": "Ivan is a man → *он*. Russian drops “is” in the present tense."},
+      {"satz": "Это Анна. ___ студентка.", "loesung": "она", "optionen": ["он", "она", "оно", "они"], "de": "Das ist Anna. Sie ist Studentin.", "en": "This is Anna. She’s a student.", "warum_de": "Anna ist eine Frau → *она*.", "warum_en": "Anna is a woman → *она*."},
+      {"satz": "Где мама? – ___ дома.", "loesung": "она", "optionen": ["он", "она", "оно", "они"], "de": "Wo ist Mama? – Sie ist zu Hause.", "en": "Where’s Mum? – She’s at home.", "warum_de": "*мама* ist feminin → *она*.", "warum_en": "*мама* is feminine → *она*."},
+      {"satz": "Где папа? – ___ на работе.", "loesung": "он", "optionen": ["он", "она", "оно", "они"], "de": "Wo ist Papa? – Er ist auf der Arbeit.", "en": "Where’s Dad? – He’s at work.", "warum_de": "*папа* endet zwar auf -а, ist aber ein Mann → *он*.", "warum_en": "*папа* ends in -а, but he’s a man → *он*."},
+      {"satz": "Где дети? – ___ в школе.", "loesung": "они", "optionen": ["он", "она", "оно", "они"], "de": "Wo sind die Kinder? – Sie sind in der Schule.", "en": "Where are the kids? – They’re at school.", "warum_de": "*дети* (Kinder) ist Plural → *они*.", "warum_en": "*дети* (children) is plural → *они*."},
+      {"satz": "Где окно? – Вот ___.", "loesung": "оно", "optionen": ["он", "она", "оно", "они"], "de": "Wo ist das Fenster? – Da ist es.", "en": "Where’s the window? – There it is.", "warum_de": "*окно* endet auf -о, ist also neutrum → *оно*.", "warum_en": "*окно* ends in -о, so it’s neuter → *оно*."},
+      {"satz": "___ понимаем по-русски.", "loesung": "мы", "optionen": ["я", "ты", "он", "мы", "вы", "они"], "de": "Wir verstehen Russisch.", "en": "We understand Russian.", "warum_de": "Die Endung -ем (*понимаем*) gehört zu *мы*.", "warum_en": "The ending -ем (*понимаем*) goes with *мы*."}
+    ],
+    "faq_de": [
+      ["Wann sage ich „ты“ und wann „вы“?", "*ты* für Freunde, Familie, Kinder und Gleichaltrige in lockerer Runde. *вы* für Fremde, Ältere, im Beruf – und immer, wenn du mehrere Personen ansprichst."],
+      ["Warum fehlt im russischen Satz das „ist“?", "Im Präsens lässt das Russische das Verb „sein“ weg: *Он врач* – er (ist) Arzt. In der Vergangenheit kommt es zurück: *Он был врачом.*"],
+      ["Kann man das Pronomen weglassen?", "Manchmal, weil die Verbendung schon zeigt, wer gemeint ist. Am Anfang solltest du es aber mitsprechen – das ist nie falsch."]
+    ],
+    "faq_en": [
+      ["When do I use “ты” and when “вы”?", "*ты* for friends, family, children and people your age in casual settings. *вы* for strangers, older people, at work – and whenever you speak to more than one person."],
+      ["Why is there no “is” in Russian sentences?", "Russian drops the verb “to be” in the present tense: *Он врач* – he (is) a doctor. It comes back in the past: *Он был врачом.*"],
+      ["Can I leave out the pronoun?", "Sometimes, because the verb ending already shows who is meant. As a beginner, keep it in – it’s never wrong."]
+    ]
+  },
+  {
+    "id": "genus-1", "thema": "genus", "niveau": "A1",
+    "ab_de": "2027-01-01", "ab_en": "2027-01-01",
+    "slug_de": "moj-moja-mojo-uebung", "slug_en": "moy-moya-moyo-exercise",
+    "stichworte_de": ["мой, моя, моё", "Genus im Russischen"], "stichworte_en": ["мой, моя, моё", "Russian noun gender"],
+    "titel_de": "мой, моя oder моё? Genus-Übung mit 12 Sätzen und Lösungen", "titel_en": "мой, моя or моё? Gender exercise with 12 sentences and answers",
+    "kurz_titel_de": "мой, моя, моё", "kurz_titel_en": "мой, моя, моё",
+    "seitentitel_de": "мой, моя, моё – Russisch Genus Übung mit Lösungen", "seitentitel_en": "мой, моя, моё – Russian Gender Exercise with Answers",
+    "beschreibung_de": "Männlich, weiblich oder sächlich? Mit der Endungs-Regel erkennst du das Genus russischer Wörter fast immer – hier mit 12 Übungssätzen zu мой, моя, моё und мои.",
+    "beschreibung_en": "Masculine, feminine or neuter? With the ending rule you can tell the gender of almost any Russian noun – practise it here with 12 sentences on мой, моя, моё and мои.",
+    "kurz_de": "Das Genus erkennst du im Russischen meist an der Endung: **Konsonant** = männlich (*мой брат*), **-а / -я** = weiblich (*моя сестра*), **-о / -е** = sächlich (*моё окно*). Im Plural heißt es immer **мои** (*мои дети*). Ausnahmen wie *папа* (männlich trotz -а) richten sich nach der Person.",
+    "kurz_en": "In Russian you can usually tell the gender from the ending: **consonant** = masculine (*мой брат*), **-а / -я** = feminine (*моя сестра*), **-о / -е** = neuter (*моё окно*). In the plural it’s always **мои** (*мои дети*). Exceptions like *папа* (masculine despite -а) follow the person.",
+    "bild_titel_de": "мой, моя, моё", "bild_titel_en": "мой, моя, моё",
+    "bild_unter_de": "Das Genus an der Endung erkennen", "bild_unter_en": "Spot the gender from the ending",
+    "bild_alt_de": "Infografik: russisches Genus mit мой, моя, моё und мои und Beispielen", "bild_alt_en": "Infographic: Russian noun gender with мой, моя, моё and мои and examples",
+    "tafel_de": [["männlich: Konsonant", "мой брат"], ["männlich: -й", "мой музей"], ["weiblich: -а", "моя сестра"], ["weiblich: -я", "моя тётя"], ["sächlich: -о", "моё окно"], ["sächlich: -е", "моё море"], ["Plural", "мои дети"]],
+    "tafel_en": [["masculine: consonant", "мой брат"], ["masculine: -й", "мой музей"], ["feminine: -а", "моя сестра"], ["feminine: -я", "моя тётя"], ["neuter: -о", "моё окно"], ["neuter: -е", "моё море"], ["plural", "мои дети"]],
+    "intro_de": ["Russisch hat drei Geschlechter wie das Deutsche – aber anders als im Deutschen verrät die Endung fast immer, welches. Das macht *мой, моя, моё* zur idealen ersten Genus-Übung."],
+    "intro_en": ["Russian has three genders – and unlike in many languages, the ending almost always gives it away. That makes *мой, моя, моё* the perfect first gender exercise."],
+    "regel_de": [
+      {"kopf": ["Endung", "Genus", "„mein“"], "tabelle": [["Konsonant, -й", "männlich", "*мой брат, мой музей*"], ["-а, -я", "weiblich", "*моя сестра, моя тётя*"], ["-о, -е", "sächlich", "*моё окно, моё море*"], ["Plural", "–", "*мои дети, мои родители*"]]},
+      "Wörter auf **-ь** können männlich oder weiblich sein (*мой день*, *моя мать*) – die lernst du am besten gleich mit *мой* oder *моя*."
+    ],
+    "regel_en": [
+      {"kopf": ["Ending", "Gender", "“my”"], "tabelle": [["consonant, -й", "masculine", "*мой брат, мой музей*"], ["-а, -я", "feminine", "*моя сестра, моя тётя*"], ["-о, -е", "neuter", "*моё окно, моё море*"], ["plural", "–", "*мои дети, мои родители*"]]},
+      "Nouns ending in **-ь** can be masculine or feminine (*мой день*, *моя мать*) – learn them together with *мой* or *моя*."
+    ],
+    "aufgabe_de": "Wähle *мой, моя, моё* oder *мои*. Dann auf **Prüfen** tippen.",
+    "aufgabe_en": "Choose *мой, моя, моё* or *мои*, then tap **Check**.",
+    "aufgaben": [
+      {"satz": "Это ___ брат.", "loesung": "мой", "optionen": ["мой", "моя", "моё", "мои"], "de": "Das ist mein Bruder.", "en": "This is my brother.", "warum_de": "*брат* endet auf Konsonant → männlich → *мой*.", "warum_en": "*брат* ends in a consonant → masculine → *мой*."},
+      {"satz": "Это ___ сестра.", "loesung": "моя", "optionen": ["мой", "моя", "моё", "мои"], "de": "Das ist meine Schwester.", "en": "This is my sister.", "warum_de": "*сестра* endet auf -а → weiblich → *моя*.", "warum_en": "*сестра* ends in -а → feminine → *моя*."},
+      {"satz": "Где ___ телефон?", "loesung": "мой", "optionen": ["мой", "моя", "моё", "мои"], "de": "Wo ist mein Handy?", "en": "Where’s my phone?", "warum_de": "*телефон* endet auf Konsonant → *мой*.", "warum_en": "*телефон* ends in a consonant → *мой*."},
+      {"satz": "___ мама – учительница.", "loesung": "моя", "optionen": ["мой", "моя", "моё", "мои"], "de": "Meine Mama ist Lehrerin.", "en": "My mum is a teacher.", "warum_de": "*мама* endet auf -а → *моя*.", "warum_en": "*мама* ends in -а → *моя*."},
+      {"satz": "Это ___ окно.", "loesung": "моё", "optionen": ["мой", "моя", "моё", "мои"], "de": "Das ist mein Fenster.", "en": "This is my window.", "warum_de": "*окно* endet auf -о → sächlich → *моё*.", "warum_en": "*окно* ends in -о → neuter → *моё*."},
+      {"satz": "___ дети в школе.", "loesung": "мои", "optionen": ["мой", "моя", "моё", "мои"], "de": "Meine Kinder sind in der Schule.", "en": "My kids are at school.", "warum_de": "*дети* ist Plural → *мои*.", "warum_en": "*дети* is plural → *мои*."},
+      {"satz": "Где ___ сумка?", "loesung": "моя", "optionen": ["мой", "моя", "моё", "мои"], "de": "Wo ist meine Tasche?", "en": "Where’s my bag?", "warum_de": "*сумка* endet auf -а → *моя*.", "warum_en": "*сумка* ends in -а → *моя*."},
+      {"satz": "___ папа – врач.", "loesung": "мой", "optionen": ["мой", "моя", "моё", "мои"], "de": "Mein Papa ist Arzt.", "en": "My dad is a doctor.", "warum_de": "Falle: *папа* endet auf -а, ist aber ein Mann → *мой*.", "warum_en": "Trap: *папа* ends in -а, but he’s a man → *мой*."},
+      {"satz": "Это ___ место.", "loesung": "моё", "optionen": ["мой", "моя", "моё", "мои"], "de": "Das ist mein Platz.", "en": "This is my seat.", "warum_de": "*место* endet auf -о → *моё*.", "warum_en": "*место* ends in -о → *моё*."},
+      {"satz": "___ родители живут в Москве.", "loesung": "мои", "optionen": ["мой", "моя", "моё", "мои"], "de": "Meine Eltern wohnen in Moskau.", "en": "My parents live in Moscow.", "warum_de": "*родители* ist Plural → *мои*.", "warum_en": "*родители* is plural → *мои*."},
+      {"satz": "Это ___ дом.", "loesung": "мой", "optionen": ["мой", "моя", "моё", "мои"], "de": "Das ist mein Haus.", "en": "This is my house.", "warum_de": "*дом* endet auf Konsonant → *мой*.", "warum_en": "*дом* ends in a consonant → *мой*."},
+      {"satz": "___ имя – Анна.", "loesung": "моё", "optionen": ["мой", "моя", "моё", "мои"], "de": "Mein Name ist Anna.", "en": "My name is Anna.", "warum_de": "Falle: Wörter auf -мя wie *имя* sind sächlich → *моё*.", "warum_en": "Trap: nouns ending in -мя like *имя* are neuter → *моё*."}
+    ],
+    "faq_de": [
+      ["Wie erkenne ich das Genus eines russischen Wortes?", "An der Endung: Konsonant oder -й = männlich, -а/-я = weiblich, -о/-е = sächlich. Nur bei -ь musst du das Genus mitlernen."],
+      ["Warum heißt es „мой папа“, obwohl папа auf -а endet?", "Bei Personen zählt das natürliche Geschlecht. *папа, дедушка, дядя* sind Männer und damit männlich."],
+      ["Wie spricht man „моё“ aus?", "Etwa „ma-jó“ – das ё ist immer betont. Im Alltag wird es oft ohne Punkte als *мое* geschrieben."]
+    ],
+    "faq_en": [
+      ["How can I tell the gender of a Russian noun?", "From the ending: consonant or -й = masculine, -а/-я = feminine, -о/-е = neuter. Only nouns ending in -ь need to be memorised."],
+      ["Why is it “мой папа” when папа ends in -а?", "For people, natural gender wins. *папа, дедушка, дядя* are men, so they’re masculine."],
+      ["How do you pronounce “моё”?", "Roughly “ma-YO” – ё is always stressed. In everyday writing it’s often printed without the dots as *мое*."]
+    ]
+  }
+]
