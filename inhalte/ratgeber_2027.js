@@ -2654,4 +2654,505 @@ export const RATGEBER_2027 = [
       "russisch-konversation-ueben"
     ]
   },
+  // ============================================================ Juni
+  {
+    "slug": "russisch-im-restaurant",
+    "ab": "2027-06-07",
+    "datum": "2027-06-07",
+    "cluster": "reise",
+    "stichworte": [
+      "Restaurant",
+      "bestellen",
+      "Speisekarte"
+    ],
+    "emoji": "🍽️",
+    "lesezeit": 7,
+    "seitentitel": "Russisch im Restaurant: Bestellen, Bezahlen, Trinkgeld",
+    "titel": "Russisch im Restaurant – bestellen, bezahlen und was auf den Tisch kommt",
+    "beschreibung": "Bestellen, Speisekarte, Rechnung und Trinkgeld auf Russisch: So läuft ein Restaurantbesuch ab – mit allen Sätzen, typischen Gerichten und kleinen Kulturtipps.",
+    "anreisser": "Борщ, пельмени, блины – russische Speisekarten machen Appetit, wenn man sie lesen kann. Mit ein paar Sätzen bestellst du entspannt, fragst nach Empfehlungen und weißt, was beim Bezahlen üblich ist.",
+    "abschnitte": [
+      {
+        "h2": "Ankommen und Platz finden",
+        "inhalt": [
+          {
+            "kopf": [
+              "Russisch",
+              "Deutsch"
+            ],
+            "tabelle": [
+              [
+                "*Столик на двоих, пожалуйста.*",
+                "Einen Tisch für zwei, bitte."
+              ],
+              [
+                "*У вас есть свободный столик?*",
+                "Haben Sie einen freien Tisch?"
+              ],
+              [
+                "*Можно сесть у окна?*",
+                "Können wir am Fenster sitzen?"
+              ],
+              [
+                "*Меню, пожалуйста.*",
+                "Die Speisekarte, bitte."
+              ]
+            ]
+          },
+          {
+            "kasten": [
+              "In vielen Restaurants gibt es mittags ein günstiges Mittagsmenü – *бизнес-ланч* oder *комплексный обед*: Suppe, Hauptgang, Getränk zum Festpreis."
+            ],
+            "titel": "Mittags sparen"
+          }
+        ]
+      },
+      {
+        "h2": "Bestellen",
+        "inhalt": [
+          {
+            "liste": [
+              "**Я буду …** – Ich nehme …: *Я буду борщ.*",
+              "**Мне, пожалуйста, …** – Für mich bitte …: *Мне, пожалуйста, чай.*",
+              "**Что вы посоветуете?** – Was empfehlen Sie?",
+              "**Без мяса / без лука** – ohne Fleisch / ohne Zwiebeln.",
+              "**Ещё одно пиво, пожалуйста** – Noch ein Bier, bitte."
+            ]
+          },
+          "Alle Wörter rund ums Essen findest du in [Im Restaurant auf Russisch](/vokabeln/im-restaurant-auf-russisch/), Obst und Gemüse in [Obst und Gemüse auf Russisch](/vokabeln/obst-und-gemuese-auf-russisch/)."
+        ]
+      },
+      {
+        "h2": "Was auf der Speisekarte steht",
+        "inhalt": [
+          {
+            "kopf": [
+              "Gericht",
+              "Was es ist"
+            ],
+            "tabelle": [
+              [
+                "*борщ*",
+                "Rote-Bete-Suppe, meist mit Schmand (*сметана*)"
+              ],
+              [
+                "*пельмени*",
+                "gefüllte Teigtaschen mit Fleisch"
+              ],
+              [
+                "*вареники*",
+                "Teigtaschen mit Kartoffel, Quark oder Kirschen"
+              ],
+              [
+                "*блины*",
+                "dünne Pfannkuchen, süß oder herzhaft"
+              ],
+              [
+                "*салат оливье*",
+                "Kartoffelsalat mit Erbsen, Ei und Gurke"
+              ],
+              [
+                "*солянка*",
+                "kräftige, säuerliche Suppe"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Bezahlen und Trinkgeld",
+        "inhalt": [
+          "Die Rechnung bestellst du mit **Счёт, пожалуйста.** Mit Karte zahlen ist fast überall möglich: *Можно картой?* Getrennt zahlen heißt *раздельно*.",
+          {
+            "kasten": [
+              "Rund 10 % Trinkgeld (*чаевые*) sind üblich, in einfachen Cafés rundet man auf. Oft legt man es einfach in die Rechnungsmappe."
+            ],
+            "titel": "Trinkgeld"
+          }
+        ]
+      },
+      {
+        "h2": "Kleine Kulturtipps",
+        "inhalt": [
+          {
+            "liste": [
+              "Zum Anstoßen sagt man *За здоровье!* – häufiger aber einen kurzen Trinkspruch: *За нас! За встречу!*",
+              "Brot gehört zu fast jeder Mahlzeit dazu.",
+              "Zum Abschied vom Kellner: *Спасибо, было очень вкусно!*"
+            ]
+          },
+          "Weitere Reisesätze stehen in [Russisch für den Urlaub](/ratgeber/russisch-fuer-den-urlaub/)."
+        ]
+      },
+      {
+        "h2": "Bestellen üben mit Davaigo",
+        "inhalt": [
+          "In Davaigo hörst du die Restaurantsätze in vertonten Dialogen und sprichst sie nach. Mit **Katja** spielst du das Gespräch mit dem Kellner frei durch, bis es sitzt."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Wie bestelle ich auf Russisch?",
+        "antwort": "Mit *Я буду …* oder *Мне, пожалуйста, …*: *Я буду пельмени.*"
+      },
+      {
+        "frage": "Wie frage ich nach der Rechnung?",
+        "antwort": "*Счёт, пожалуйста.* Wenn du mit Karte zahlen willst: *Можно картой?*"
+      },
+      {
+        "frage": "Gibt man in Russland Trinkgeld?",
+        "antwort": "Ja, etwa 10 % im Restaurant; in Cafés rundet man auf."
+      }
+    ],
+    "weiter": [
+      "russisch-fuer-den-urlaub",
+      "russischer-grundwortschatz"
+    ]
+  },
+  {
+    "slug": "russisch-kein-fortschritt",
+    "ab": "2027-06-14",
+    "datum": "2027-06-14",
+    "cluster": "motivation",
+    "stichworte": [
+      "Plateau",
+      "kein Fortschritt",
+      "Mittelstufe"
+    ],
+    "emoji": "📈",
+    "lesezeit": 7,
+    "seitentitel": "Kein Fortschritt beim Russisch? So geht es weiter",
+    "titel": "Kein Fortschritt mehr beim Russisch? So kommst du übers Plateau",
+    "beschreibung": "Du lernst Russisch, kommst aber nicht mehr voran? Warum das Plateau entsteht, woran du es erkennst und sechs konkrete Wege, wieder Fortschritte zu machen.",
+    "anreisser": "Erst das Alphabet, dann die ersten Sätze, die ersten Fälle – am Anfang geht es sichtbar voran. Irgendwann, oft zwischen A2 und B1, scheint alles stillzustehen. Das ist das Plateau – und es lässt sich überwinden.",
+    "abschnitte": [
+      {
+        "h2": "Warum das Plateau entsteht",
+        "inhalt": [
+          "Beim Russischen kommt zwischen A2 und B1 viel zusammen: sechs Fälle im Plural, Aspekt, Bewegungsverben mit Vorsilben. Du lernst viel, siehst aber wenig Ergebnis, weil alles gleichzeitig reifen muss. Gleichzeitig kommst du im Alltag zurecht – und hörst auf, dich zu fordern.",
+          {
+            "kasten": [
+              "Du verstehst Lehrbuchdialoge, aber keine echten Gespräche. Du sprichst, aber nur in sicheren Mustern. Die Endungen stimmen mal, mal nicht."
+            ],
+            "titel": "Typische Anzeichen"
+          }
+        ]
+      },
+      {
+        "h2": "Sechs Wege aus dem Plateau",
+        "inhalt": [
+          {
+            "nummern": [
+              "**Echte Inhalte hören**: Serien, Podcasts, YouTube für Muttersprachler – Tipps in [Russisch lernen mit Podcasts](/ratgeber/russisch-lernen-mit-podcasts/).",
+              "**Über neue Themen sprechen**: Arbeit, Pläne, Meinungen – nicht nur Familie und Hobbys.",
+              "**Ganze Wendungen lernen**: *по-моему, кстати, в общем, на самом деле*.",
+              "**Fälle gezielt üben**: [Dativ](/uebungen/russischer-dativ-uebung/), [Instrumental](/uebungen/instrumental-mit-s-uebung/), [Aspekt](/uebungen/russischer-aspekt-uebung/).",
+              "**Dich aufnehmen**: einmal im Monat dieselbe Geschichte erzählen und vergleichen.",
+              "**Lesen**: erst angepasste Texte, dann kurze Originale – Kurzgeschichten, Nachrichten, Liedtexte."
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Fortschritt anders messen",
+        "inhalt": [
+          "In der Mittelstufe zeigt sich Fortschritt in Fähigkeiten: ein Telefonat ohne Panik, eine Serienfolge mit russischen Untertiteln, eine Nachricht ohne Wörterbuch. Die Stufen dazu erklärt [Russisch-Niveaus A1 bis C2](/ratgeber/russisch-niveaus-a1-bis-c2/)."
+        ]
+      },
+      {
+        "h2": "Mit Davaigo übers Plateau",
+        "inhalt": [
+          "Davaigo baut die Mittelstufe in festen Schritten auf – Fälle, Aspekt und Bewegungsverben mit über 4.000 Audios. Mit **Katja** sprichst du frei über neue Themen und bekommst sofort Antwort. So wird aus Wissen wieder Können."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Warum mache ich beim Russisch keine Fortschritte mehr?",
+        "antwort": "Meist das Plateau zwischen A2 und B1: Viele Regeln müssen gleichzeitig reifen. Das ist normal und vorübergehend."
+      },
+      {
+        "frage": "Wie komme ich übers Plateau?",
+        "antwort": "Mehr echtes Hören, freies Sprechen über neue Themen, ganze Wendungen und gezieltes Üben der Fälle."
+      },
+      {
+        "frage": "Wie lange dauert das Plateau?",
+        "antwort": "Mit bewussten Änderungen meist wenige Monate."
+      }
+    ],
+    "weiter": [
+      "russisch-konversation-ueben",
+      "russisch-niveaus-a1-bis-c2"
+    ]
+  },
+  {
+    "slug": "russische-redewendungen",
+    "ab": "2027-06-21",
+    "datum": "2027-06-21",
+    "cluster": "vokabeln",
+    "stichworte": [
+      "Redewendungen",
+      "Sprichwörter",
+      "Idiome"
+    ],
+    "emoji": "💬",
+    "lesezeit": 7,
+    "seitentitel": "Russische Redewendungen, die du wirklich hörst",
+    "titel": "Russische Redewendungen, die du im Alltag wirklich hörst",
+    "beschreibung": "Вешать лапшу на уши, ни пуха ни пера, когда рак на горе свистнет: 15 russische Redewendungen mit Bedeutung, Beispiel und deutschem Gegenstück.",
+    "anreisser": "Russen lieben Redewendungen und Sprichwörter – im Gespräch, in Filmen, in Witzen. Wer ein paar davon kennt, versteht mehr zwischen den Zeilen und sorgt garantiert für ein Lächeln.",
+    "abschnitte": [
+      {
+        "h2": "Die Klassiker",
+        "inhalt": [
+          {
+            "kopf": [
+              "Redewendung",
+              "wörtlich",
+              "bedeutet"
+            ],
+            "tabelle": [
+              [
+                "*вешать лапшу на уши*",
+                "Nudeln auf die Ohren hängen",
+                "jemandem einen Bären aufbinden"
+              ],
+              [
+                "*ни пуха ни пера!*",
+                "weder Flaum noch Feder",
+                "Hals- und Beinbruch! (Antwort: *К чёрту!*)"
+              ],
+              [
+                "*когда рак на горе свистнет*",
+                "wenn der Krebs auf dem Berg pfeift",
+                "wenn Ostern und Pfingsten auf einen Tag fallen"
+              ],
+              [
+                "*бить баклуши*",
+                "Holzklötze schlagen",
+                "faulenzen"
+              ],
+              [
+                "*как с гуся вода*",
+                "wie Wasser von der Gans",
+                "perlt ab, lässt kalt"
+              ],
+              [
+                "*делать из мухи слона*",
+                "aus einer Fliege einen Elefanten machen",
+                "aus einer Mücke einen Elefanten machen"
+              ],
+              [
+                "*медвежья услуга*",
+                "Bärendienst",
+                "Bärendienst"
+              ],
+              [
+                "*не в своей тарелке*",
+                "nicht auf seinem Teller",
+                "sich unwohl fühlen"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Kleine Wörter, große Wirkung",
+        "inhalt": [
+          {
+            "kopf": [
+              "Ausdruck",
+              "Bedeutung"
+            ],
+            "tabelle": [
+              [
+                "*Ничего себе!*",
+                "Wahnsinn! / Na so was!"
+              ],
+              [
+                "*Да ладно!*",
+                "Ach komm! / Echt jetzt?"
+              ],
+              [
+                "*Без проблем.*",
+                "Kein Problem."
+              ],
+              [
+                "*Как бы …*",
+                "irgendwie, sozusagen (Füllwort)"
+              ],
+              [
+                "*Короче, …*",
+                "Kurz gesagt, … (umgangssprachlich)"
+              ],
+              [
+                "*Ну, …*",
+                "Na ja, … / Also, …"
+              ]
+            ]
+          },
+          "Viele davon hörst du schon im ersten Smalltalk – Beispiele in [Smalltalk auf Russisch](/vokabeln/smalltalk-auf-russisch/)."
+        ]
+      },
+      {
+        "h2": "Sprichwörter, die jeder kennt",
+        "inhalt": [
+          {
+            "liste": [
+              "*Тише едешь – дальше будешь.* – Eile mit Weile.",
+              "*Не имей сто рублей, а имей сто друзей.* – Freunde sind mehr wert als Geld.",
+              "*Без труда не вытащишь и рыбку из пруда.* – Ohne Fleiß kein Preis.",
+              "*Утро вечера мудренее.* – Morgen ist auch noch ein Tag / Darüber schlafen."
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "So lernst du Redewendungen",
+        "inhalt": [
+          {
+            "nummern": [
+              "**Sammeln statt pauken**: Notier, was du in Serien und Liedern hörst – mehr dazu in [Russisch lernen mit Musik](/ratgeber/russisch-lernen-mit-musik/).",
+              "**Mit Bild merken**: Nudeln auf den Ohren vergisst man nicht.",
+              "**Sparsam benutzen**: Eine passende Redewendung wirkt besser als fünf erzwungene."
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Redewendungen hören mit Davaigo",
+        "inhalt": [
+          "In Davaigo begegnen dir typische Wendungen in vertonten Dialogen, und mit **Katja** probierst du sie im Gespräch aus – ohne Angst, danebenzuliegen."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Was bedeutet „вешать лапшу на уши“?",
+        "antwort": "Jemandem einen Bären aufbinden – wörtlich „Nudeln auf die Ohren hängen“."
+      },
+      {
+        "frage": "Was antwortet man auf „ни пуха ни пера“?",
+        "antwort": "*К чёрту!* – das ist Tradition und bringt Glück."
+      },
+      {
+        "frage": "Was heißt „Ничего себе!“?",
+        "antwort": "Ausdruck von Staunen: Wahnsinn! Na so was!"
+      }
+    ],
+    "weiter": [
+      "russischer-grundwortschatz",
+      "russische-vokabeln-lernen"
+    ]
+  },
+  {
+    "slug": "russische-zeiten-ueberblick",
+    "ab": "2027-06-28",
+    "datum": "2027-06-28",
+    "cluster": "grammatik",
+    "stichworte": [
+      "Zeiten",
+      "Zeitformen",
+      "Vergangenheit",
+      "Zukunft"
+    ],
+    "emoji": "⏳",
+    "lesezeit": 8,
+    "seitentitel": "Die russischen Zeiten im Überblick: nur drei",
+    "titel": "Die russischen Zeiten im Überblick – warum drei reichen",
+    "beschreibung": "Gegenwart, Vergangenheit, Zukunft: Das Russische hat nur drei Zeiten. Wie du sie bildest, wie der Aspekt sie ergänzt und welche Übungen dir weiterhelfen.",
+    "anreisser": "Gute Nachricht für alle, die vor dem Spanischen oder Französischen mit seinen vielen Zeiten geflohen sind: Russisch hat nur drei. Die Feinheiten erledigt der Verbaspekt – und der ist logischer, als er aussieht.",
+    "abschnitte": [
+      {
+        "h2": "Drei Zeiten, zwei Aspekte",
+        "inhalt": [
+          {
+            "kopf": [
+              "",
+              "unvollendet (читать)",
+              "vollendet (прочитать)"
+            ],
+            "tabelle": [
+              [
+                "Gegenwart",
+                "*я читаю* – ich lese",
+                "—"
+              ],
+              [
+                "Vergangenheit",
+                "*я читал* – ich las / habe gelesen",
+                "*я прочитал* – ich habe (fertig) gelesen"
+              ],
+              [
+                "Zukunft",
+                "*я буду читать* – ich werde lesen",
+                "*я прочитаю* – ich werde (fertig) lesen"
+              ]
+            ]
+          },
+          {
+            "kasten": [
+              "Vollendete Verben haben keine Gegenwart. Ihre „Präsensform“ ist automatisch Zukunft: *Я прочитаю книгу.* – Ich werde das Buch lesen."
+            ],
+            "titel": "Der wichtigste Trick"
+          }
+        ]
+      },
+      {
+        "h2": "Die Gegenwart",
+        "inhalt": [
+          "Die Gegenwart bildest du mit den zwei Konjugationsmustern – erklärt in [Russische Verben konjugieren](/ratgeber/russische-verben-konjugieren/). Übungen: [Konjugation](/uebungen/russische-verben-konjugation-uebung/), [Verben auf -ить](/uebungen/russische-verben-auf-it-uebung/), [Verben mit -ся](/uebungen/russische-verben-mit-sja-uebung/)."
+        ]
+      },
+      {
+        "h2": "Die Vergangenheit",
+        "inhalt": [
+          "Infinitiv ohne *-ть* + **-л, -ла, -ло, -ли** – nach Geschlecht und Zahl, nicht nach Person: *он читал, она читала, они читали*. Unregelmäßig sind nur wenige: *идти → шёл, шла*; *мочь → мог, могла*. Übung: [russische Vergangenheit](/uebungen/russische-vergangenheit-uebung/)."
+        ]
+      },
+      {
+        "h2": "Die Zukunft",
+        "inhalt": [
+          {
+            "liste": [
+              "**Unvollendet**: *буду, будешь, будет …* + Infinitiv – *Я буду работать.* [Übung](/uebungen/russisch-zukunft-budu-uebung/)",
+              "**Vollendet**: Präsensform des vollendeten Verbs – *Я позвоню завтра.*"
+            ]
+          },
+          "Welcher Aspekt wann passt, erklärt [Der russische Verbaspekt](/ratgeber/russischer-verbaspekt/), üben kannst du ihn in der [Aspekt-Übung](/uebungen/russischer-aspekt-uebung/)."
+        ]
+      },
+      {
+        "h2": "Was das Deutsche anders macht",
+        "inhalt": [
+          "Russisch unterscheidet nicht zwischen „ich las“, „ich habe gelesen“ und „ich hatte gelesen“ – alles ist *я читал* oder *я прочитал*. Dafür musst du dich bei jedem Verb fragen: Geht es um den Vorgang oder das Ergebnis?"
+        ]
+      },
+      {
+        "h2": "Zeiten lernen mit Davaigo",
+        "inhalt": [
+          "Davaigo führt dich in 180 Lektionen von der Gegenwart über Vergangenheit und Zukunft bis zum Aspekt – mit vertonten Beispielsätzen statt Tabellen. Mit **Katja** erzählst du, was du gestern gemacht hast und morgen vorhast."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Wie viele Zeiten hat das Russische?",
+        "antwort": "Drei: Gegenwart, Vergangenheit und Zukunft. Feinheiten drückt der Verbaspekt aus."
+      },
+      {
+        "frage": "Wie bildet man die russische Vergangenheit?",
+        "antwort": "Infinitiv ohne *-ть* + *-л, -ла, -ло, -ли*: *читать → читал, читала*."
+      },
+      {
+        "frage": "Warum haben vollendete Verben keine Gegenwart?",
+        "antwort": "Weil sie ein abgeschlossenes Ergebnis ausdrücken – ihre Präsensform bezeichnet deshalb die Zukunft."
+      }
+    ],
+    "weiter": [
+      "russischer-verbaspekt",
+      "russische-verben-konjugieren"
+    ]
+  },
 ]

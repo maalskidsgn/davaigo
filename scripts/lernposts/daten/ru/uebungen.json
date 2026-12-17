@@ -8418,5 +8418,1447 @@
     "One-off requests usually take the perfective (*Позвоните мне*); invitations and negatives often the imperfective (*Садитесь! Не волнуйтесь!*)."
    ]
   ]
+ },
+ {
+  "id": "sja-1",
+  "thema": "verben",
+  "niveau": "A2",
+  "ab_de": "2027-06-04",
+  "ab_en": "2027-06-04",
+  "slug_de": "russische-verben-mit-sja-uebung",
+  "slug_en": "russian-reflexive-verbs-exercise",
+  "stichworte_de": [
+   "Verben mit -ся",
+   "reflexive Verben Russisch"
+  ],
+  "stichworte_en": [
+   "Russian reflexive verbs",
+   "-ся verbs"
+  ],
+  "titel_de": "Russische Verben mit -ся – Übung mit Lösungen",
+  "titel_en": "Russian reflexive verbs with -ся – exercise with answers",
+  "kurz_titel_de": "Verben mit -ся",
+  "kurz_titel_en": "Verbs with -ся",
+  "seitentitel_de": "Russische Verben mit -ся Übung mit Lösungen (A2)",
+  "seitentitel_en": "Russian -ся Verbs Exercise with Answers (A2)",
+  "beschreibung_de": "Заниматься, учиться, нравиться: wie russische Verben mit -ся und -сь funktionieren – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Заниматься, учиться, нравиться: how Russian verbs with -ся and -сь work – with 12 practice sentences and answers.",
+  "kurz_de": "Verben mit **-ся** werden ganz normal konjugiert, dann kommt **-ся** nach einem Konsonanten und **-сь** nach einem Vokal: *я учусь, ты учишься, он учится, мы учимся, вы учитесь, они учатся*. Viele entsprechen deutschen „sich“-Verben (*одеваться* – sich anziehen), andere nicht (*смеяться* – lachen).",
+  "kurz_en": "Verbs with **-ся** are conjugated normally, then add **-ся** after a consonant and **-сь** after a vowel: *я учусь, ты учишься, он учится, мы учимся, вы учитесь, они учатся*. Many match English “oneself” ideas (*одеваться* – to get dressed), others don’t (*смеяться* – to laugh).",
+  "bild_titel_de": "Verben mit -ся",
+  "bild_titel_en": "Verbs with -ся",
+  "bild_unter_de": "-ся oder -сь?",
+  "bild_unter_en": "-ся or -сь?",
+  "bild_alt_de": "Infografik: russische Verben mit -ся und -сь",
+  "bild_alt_en": "Infographic: Russian verbs with -ся and -сь",
+  "tafel_de": [
+   [
+    "ich lerne",
+    "я учусь"
+   ],
+   [
+    "du lernst",
+    "ты учишься"
+   ],
+   [
+    "er lernt",
+    "он учится"
+   ],
+   [
+    "wir treiben Sport",
+    "мы занимаемся"
+   ],
+   [
+    "ihr lacht",
+    "вы смеётесь"
+   ],
+   [
+    "sie gefallen",
+    "они нравятся"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I study",
+    "я учусь"
+   ],
+   [
+    "you study",
+    "ты учишься"
+   ],
+   [
+    "he studies",
+    "он учится"
+   ],
+   [
+    "we do sport",
+    "мы занимаемся"
+   ],
+   [
+    "you all laugh",
+    "вы смеётесь"
+   ],
+   [
+    "they are liked",
+    "они нравятся"
+   ]
+  ],
+  "intro_de": [
+   "*Как тебя зовут? Где ты учишься? Чем ты занимаешься?* – schon in den ersten Gesprächen stecken viele -ся-Verben. Die Regel dahinter ist zum Glück einfach."
+  ],
+  "intro_en": [
+   "*Где ты учишься? Чем ты занимаешься?* – -ся verbs show up in your very first conversations. Luckily the rule behind them is simple."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "учиться",
+     "заниматься"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*учусь*",
+      "*занимаюсь*"
+     ],
+     [
+      "ты",
+      "*учишься*",
+      "*занимаешься*"
+     ],
+     [
+      "он / она",
+      "*учится*",
+      "*занимается*"
+     ],
+     [
+      "мы",
+      "*учимся*",
+      "*занимаемся*"
+     ],
+     [
+      "вы",
+      "*учитесь*",
+      "*занимаетесь*"
+     ],
+     [
+      "они",
+      "*учатся*",
+      "*занимаются*"
+     ]
+    ]
+   },
+   "Nach Konsonant **-ся** (*учится, учишься*), nach Vokal **-сь** (*учусь, учитесь*). In der Vergangenheit genauso: *он учился, она училась, они учились*. *-тся* und *-ться* klingen beide wie „-zza“."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "учиться",
+     "заниматься"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*учусь*",
+      "*занимаюсь*"
+     ],
+     [
+      "ты",
+      "*учишься*",
+      "*занимаешься*"
+     ],
+     [
+      "он / она",
+      "*учится*",
+      "*занимается*"
+     ],
+     [
+      "мы",
+      "*учимся*",
+      "*занимаемся*"
+     ],
+     [
+      "вы",
+      "*учитесь*",
+      "*занимаетесь*"
+     ],
+     [
+      "они",
+      "*учатся*",
+      "*занимаются*"
+     ]
+    ]
+   },
+   "After a consonant **-ся** (*учится, учишься*), after a vowel **-сь** (*учусь, учитесь*). Same in the past: *он учился, она училась, они учились*. *-тся* and *-ться* both sound like “-tsa”."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Я ___ в университете. (учиться)",
+    "loesung": "учусь",
+    "optionen": [
+     "учусь",
+     "учуся",
+     "учится"
+    ],
+    "de": "Ich studiere an der Uni.",
+    "en": "I study at university.",
+    "warum_de": "Nach Vokal *-у* → *-сь*.",
+    "warum_en": "After the vowel *-у* → *-сь*."
+   },
+   {
+    "satz": "Где ты ___? (учиться)",
+    "loesung": "учишься",
+    "optionen": [
+     "учишься",
+     "учишь",
+     "учись"
+    ],
+    "de": "Wo lernst / studierst du?",
+    "en": "Where do you study?",
+    "warum_de": "Nach Konsonant *-шь* → *-ся*.",
+    "warum_en": "After the consonant *-шь* → *-ся*."
+   },
+   {
+    "satz": "Чем вы ___? (заниматься)",
+    "loesung": "занимаетесь",
+    "optionen": [
+     "занимаетесь",
+     "занимаетеся",
+     "занимаете"
+    ],
+    "de": "Was machen Sie (beruflich / in der Freizeit)?",
+    "en": "What do you do?",
+    "warum_de": "Nach Vokal *-е* → *-сь*.",
+    "warum_en": "After the vowel *-е* → *-сь*."
+   },
+   {
+    "satz": "Мы ___ спортом каждый день. (заниматься)",
+    "loesung": "занимаемся",
+    "optionen": [
+     "занимаемся",
+     "занимаемсь",
+     "занимаем"
+    ],
+    "de": "Wir treiben jeden Tag Sport.",
+    "en": "We do sport every day.",
+    "warum_de": "Nach Konsonant *-м* → *-ся*.",
+    "warum_en": "After the consonant *-м* → *-ся*."
+   },
+   {
+    "satz": "Мне ___ этот город. (нравиться)",
+    "loesung": "нравится",
+    "optionen": [
+     "нравится",
+     "нравятся",
+     "нравиться"
+    ],
+    "de": "Mir gefällt diese Stadt.",
+    "en": "I like this city.",
+    "warum_de": "Ein Subjekt (*город*) → *нравится*.",
+    "warum_en": "One subject (*город*) → *нравится*."
+   },
+   {
+    "satz": "Мне ___ эти песни. (нравиться)",
+    "loesung": "нравятся",
+    "optionen": [
+     "нравятся",
+     "нравится",
+     "нравюсь"
+    ],
+    "de": "Mir gefallen diese Lieder.",
+    "en": "I like these songs.",
+    "warum_de": "Plural-Subjekt → *нравятся*.",
+    "warum_en": "Plural subject → *нравятся*."
+   },
+   {
+    "satz": "Она ___ очень быстро. (одеваться)",
+    "loesung": "одевается",
+    "optionen": [
+     "одевается",
+     "одеваетсь",
+     "одевает"
+    ],
+    "de": "Sie zieht sich sehr schnell an.",
+    "en": "She gets dressed very quickly.",
+    "warum_de": "Nach Konsonant *-т* → *-ся*.",
+    "warum_en": "After the consonant *-т* → *-ся*."
+   },
+   {
+    "satz": "Почему вы ___? (смеяться)",
+    "loesung": "смеётесь",
+    "optionen": [
+     "смеётесь",
+     "смеётеся",
+     "смеёте"
+    ],
+    "de": "Warum lachen Sie?",
+    "en": "Why are you laughing?",
+    "warum_de": "Nach Vokal → *-сь*.",
+    "warum_en": "After a vowel → *-сь*."
+   },
+   {
+    "satz": "Урок ___ в девять. (начинаться)",
+    "loesung": "начинается",
+    "optionen": [
+     "начинается",
+     "начинает",
+     "начинаются"
+    ],
+    "de": "Der Unterricht beginnt um neun.",
+    "en": "The lesson starts at nine.",
+    "warum_de": "Etwas beginnt (von selbst) → *-ся*.",
+    "warum_en": "Something starts (by itself) → *-ся*."
+   },
+   {
+    "satz": "Вчера она долго ___ к экзамену. (готовиться)",
+    "loesung": "готовилась",
+    "optionen": [
+     "готовилась",
+     "готовилася",
+     "готовила"
+    ],
+    "de": "Gestern hat sie lange für die Prüfung gelernt.",
+    "en": "Yesterday she studied for the exam for a long time.",
+    "warum_de": "Vergangenheit weiblich *-ла* → *-сь*.",
+    "warum_en": "Feminine past *-ла* → *-сь*."
+   },
+   {
+    "satz": "Как вас ___? – Анна. (звать)",
+    "loesung": "зовут",
+    "optionen": [
+     "зовут",
+     "зовутся",
+     "зовётся"
+    ],
+    "de": "Wie heißen Sie? – Anna.",
+    "en": "What’s your name? – Anna.",
+    "warum_de": "Vorsicht: *Как вас зовут* hat kein *-ся*.",
+    "warum_en": "Careful: *Как вас зовут* has no *-ся*."
+   },
+   {
+    "satz": "Магазин ___ в восемь. (закрываться)",
+    "loesung": "закрывается",
+    "optionen": [
+     "закрывается",
+     "закрывает",
+     "закрываются"
+    ],
+    "de": "Der Laden schließt um acht.",
+    "en": "The shop closes at eight.",
+    "warum_de": "Ein Laden schließt (von selbst) → *-ся*.",
+    "warum_en": "A shop closes (by itself) → *-ся*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann schreibt man -ся und wann -сь?",
+    "*-ся* nach Konsonant (*учится, учишься*), *-сь* nach Vokal (*учусь, учитесь, училась*)."
+   ],
+   [
+    "Sind alle -ся-Verben reflexiv?",
+    "Nein. Manche bedeuten „sich“ (*одеваться*), andere einfach etwas anderes (*смеяться* – lachen, *нравиться* – gefallen)."
+   ],
+   [
+    "Wie spricht man -тся und -ться aus?",
+    "Beide gleich, ungefähr wie „-zza“: *учится* und *учиться* klingen identisch."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When do I write -ся and when -сь?",
+    "*-ся* after a consonant (*учится, учишься*), *-сь* after a vowel (*учусь, учитесь, училась*)."
+   ],
+   [
+    "Are all -ся verbs reflexive?",
+    "No. Some mean “oneself” (*одеваться*), others just mean something else (*смеяться* – to laugh, *нравиться* – to be liked)."
+   ],
+   [
+    "How are -тся and -ться pronounced?",
+    "The same, roughly “-tsa”: *учится* and *учиться* sound identical."
+   ]
+  ]
+ },
+ {
+  "id": "dativ-1",
+  "thema": "faelle",
+  "niveau": "A2",
+  "ab_de": "2027-06-11",
+  "ab_en": "2027-06-11",
+  "slug_de": "russischer-dativ-uebung",
+  "slug_en": "russian-dative-exercise",
+  "stichworte_de": [
+   "Dativ Russisch",
+   "дательный падеж"
+  ],
+  "stichworte_en": [
+   "Russian dative case",
+   "dative"
+  ],
+  "titel_de": "Der russische Dativ – Übung mit Lösungen",
+  "titel_en": "The Russian dative case – exercise with answers",
+  "kurz_titel_de": "Der Dativ",
+  "kurz_titel_en": "The dative",
+  "seitentitel_de": "Russischer Dativ Übung mit Lösungen (A2)",
+  "seitentitel_en": "Russian Dative Case Exercise with Answers (A2)",
+  "beschreibung_de": "Мне, тебе, маме, брату: wie du den russischen Dativ bildest und wann du ihn brauchst – bei „geben“, „helfen“, Alter, мне нравится und к – mit 12 Übungssätzen.",
+  "beschreibung_en": "Мне, тебе, маме, брату: how to form the Russian dative and when you need it – with giving, helping, age, мне нравится and к – with 12 practice sentences.",
+  "kurz_de": "Der Dativ antwortet auf **wem?** (*кому?*). Endungen im Singular: männlich und sächlich **-у/-ю** (*брату, другу*), weiblich **-е** (*маме, сестре*), Wörter auf *-ия* → **-ии** (*Марии*). Pronomen: **мне, тебе, ему, ей, нам, вам, им**. Du brauchst ihn bei *давать, помогать, звонить*, bei Alter (*Мне 30 лет*) und nach **к** (zu).",
+  "kurz_en": "The dative answers **to whom?** (*кому?*). Singular endings: masculine and neuter **-у/-ю** (*брату, другу*), feminine **-е** (*маме, сестре*), nouns in *-ия* → **-ии** (*Марии*). Pronouns: **мне, тебе, ему, ей, нам, вам, им**. You need it with *давать, помогать, звонить*, for age (*Мне 30 лет*) and after **к** (to, towards).",
+  "bild_titel_de": "Der Dativ",
+  "bild_titel_en": "The dative",
+  "bild_unter_de": "Кому? – Wem?",
+  "bild_unter_en": "Кому? – To whom?",
+  "bild_alt_de": "Infografik: russischer Dativ mit Endungen und Beispielen",
+  "bild_alt_en": "Infographic: the Russian dative with endings and examples",
+  "tafel_de": [
+   [
+    "dem Bruder",
+    "брату"
+   ],
+   [
+    "der Mutter",
+    "маме"
+   ],
+   [
+    "dem Freund",
+    "другу"
+   ],
+   [
+    "mir",
+    "мне"
+   ],
+   [
+    "ihm / ihr",
+    "ему / ей"
+   ],
+   [
+    "zu Anna",
+    "к Анне"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "to the brother",
+    "брату"
+   ],
+   [
+    "to mum",
+    "маме"
+   ],
+   [
+    "to the friend",
+    "другу"
+   ],
+   [
+    "to me",
+    "мне"
+   ],
+   [
+    "to him / her",
+    "ему / ей"
+   ],
+   [
+    "to Anna’s",
+    "к Анне"
+   ]
+  ],
+  "intro_de": [
+   "*Мне холодно. Мне 25 лет. Мне нравится.* – im Russischen steckt der Dativ in vielen Sätzen, in denen das Deutsche „ich“ sagt. Wer ihn sicher kann, klingt sofort natürlicher."
+  ],
+  "intro_en": [
+   "*Мне холодно. Мне 25 лет. Мне нравится.* – Russian uses the dative in lots of sentences where English says “I”. Get it right and you instantly sound more natural."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Grundform",
+     "Dativ",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "*брат* (m)",
+      "*брату*",
+      "*Я звоню брату.*"
+     ],
+     [
+      "*учитель* (m, -ь)",
+      "*учителю*",
+      "*Дай учителю тетрадь.*"
+     ],
+     [
+      "*мама* (f)",
+      "*маме*",
+      "*Я помогаю маме.*"
+     ],
+     [
+      "*Мария* (f, -ия)",
+      "*Марии*",
+      "*Подарок Марии.*"
+     ],
+     [
+      "*я / ты / он / она*",
+      "*мне / тебе / ему / ей*",
+      "*Мне 30 лет.*"
+     ],
+     [
+      "*мы / вы / они*",
+      "*нам / вам / им*",
+      "*Вам холодно?*"
+     ]
+    ]
+   },
+   "Nach **к** steht immer Dativ: *Я иду к врачу.* Und *нравиться* braucht den Dativ für die Person, der etwas gefällt – das übst du in der [мне нравится-Übung](/uebungen/mne-nravitsja-uebung/)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Base form",
+     "Dative",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "*брат* (m)",
+      "*брату*",
+      "*Я звоню брату.*"
+     ],
+     [
+      "*учитель* (m, -ь)",
+      "*учителю*",
+      "*Дай учителю тетрадь.*"
+     ],
+     [
+      "*мама* (f)",
+      "*маме*",
+      "*Я помогаю маме.*"
+     ],
+     [
+      "*Мария* (f, -ия)",
+      "*Марии*",
+      "*Подарок Марии.*"
+     ],
+     [
+      "*я / ты / он / она*",
+      "*мне / тебе / ему / ей*",
+      "*Мне 30 лет.*"
+     ],
+     [
+      "*мы / вы / они*",
+      "*нам / вам / им*",
+      "*Вам холодно?*"
+     ]
+    ]
+   },
+   "After **к** it’s always dative: *Я иду к врачу.* And *нравиться* takes the dative for the person who likes something – practise it in the [мне нравится exercise](/blog/russian-exercises/mne-nravitsya-exercise/)."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Я каждый день звоню ___. (мама)",
+    "loesung": "маме",
+    "optionen": [
+     "маме",
+     "маму",
+     "мамы"
+    ],
+    "de": "Ich rufe jeden Tag meine Mutter an.",
+    "en": "I call my mum every day.",
+    "warum_de": "*звонить* + Dativ; weiblich → *-е*.",
+    "warum_en": "*звонить* + dative; feminine → *-е*."
+   },
+   {
+    "satz": "Дай, пожалуйста, книгу ___. (брат)",
+    "loesung": "брату",
+    "optionen": [
+     "брату",
+     "брата",
+     "брат"
+    ],
+    "de": "Gib bitte meinem Bruder das Buch.",
+    "en": "Please give the book to my brother.",
+    "warum_de": "*дать* кому? männlich → *-у*.",
+    "warum_en": "*дать* to whom? masculine → *-у*."
+   },
+   {
+    "satz": "___ тридцать лет. (я)",
+    "loesung": "Мне",
+    "optionen": [
+     "Мне",
+     "Меня",
+     "Я"
+    ],
+    "de": "Ich bin dreißig.",
+    "en": "I’m thirty.",
+    "warum_de": "Alter: Dativ + *лет*.",
+    "warum_en": "Age: dative + *лет*."
+   },
+   {
+    "satz": "Мы помогаем ___. (сосед)",
+    "loesung": "соседу",
+    "optionen": [
+     "соседу",
+     "соседа",
+     "соседе"
+    ],
+    "de": "Wir helfen dem Nachbarn.",
+    "en": "We’re helping the neighbour.",
+    "warum_de": "*помогать* + Dativ → *-у*.",
+    "warum_en": "*помогать* + dative → *-у*."
+   },
+   {
+    "satz": "Завтра я иду к ___. (врач)",
+    "loesung": "врачу",
+    "optionen": [
+     "врачу",
+     "врача",
+     "врачом"
+    ],
+    "de": "Morgen gehe ich zum Arzt.",
+    "en": "Tomorrow I’m going to the doctor’s.",
+    "warum_de": "Nach *к* → Dativ.",
+    "warum_en": "After *к* → dative."
+   },
+   {
+    "satz": "___ нравится Москва? (ты)",
+    "loesung": "Тебе",
+    "optionen": [
+     "Тебе",
+     "Тебя",
+     "Ты"
+    ],
+    "de": "Gefällt dir Moskau?",
+    "en": "Do you like Moscow?",
+    "warum_de": "*нравиться*: Person im Dativ.",
+    "warum_en": "*нравиться*: person in the dative."
+   },
+   {
+    "satz": "Я написал письмо ___. (Мария)",
+    "loesung": "Марии",
+    "optionen": [
+     "Марии",
+     "Марие",
+     "Марию"
+    ],
+    "de": "Ich habe Maria einen Brief geschrieben.",
+    "en": "I wrote Maria a letter.",
+    "warum_de": "*-ия* → *-ии*.",
+    "warum_en": "*-ия* → *-ии*."
+   },
+   {
+    "satz": "Позвони ___, он ждёт. (он)",
+    "loesung": "ему",
+    "optionen": [
+     "ему",
+     "его",
+     "ей"
+    ],
+    "de": "Ruf ihn an, er wartet.",
+    "en": "Call him, he’s waiting.",
+    "warum_de": "*он* → *ему*.",
+    "warum_en": "*он* → *ему*."
+   },
+   {
+    "satz": "___ холодно? Закрыть окно? (вы)",
+    "loesung": "Вам",
+    "optionen": [
+     "Вам",
+     "Вас",
+     "Вы"
+    ],
+    "de": "Ist Ihnen kalt? Soll ich das Fenster schließen?",
+    "en": "Are you cold? Shall I close the window?",
+    "warum_de": "Zustand: Dativ + *холодно*.",
+    "warum_en": "State: dative + *холодно*."
+   },
+   {
+    "satz": "Мы едем к ___ на дачу. (бабушка)",
+    "loesung": "бабушке",
+    "optionen": [
+     "бабушке",
+     "бабушку",
+     "бабушки"
+    ],
+    "de": "Wir fahren zur Oma auf die Datscha.",
+    "en": "We’re going to Grandma’s dacha.",
+    "warum_de": "*к* + weiblich → *-е*.",
+    "warum_en": "*к* + feminine → *-е*."
+   },
+   {
+    "satz": "Я подарил ___ цветы. (она)",
+    "loesung": "ей",
+    "optionen": [
+     "ей",
+     "её",
+     "ему"
+    ],
+    "de": "Ich habe ihr Blumen geschenkt.",
+    "en": "I gave her flowers.",
+    "warum_de": "*она* → *ей*.",
+    "warum_en": "*она* → *ей*."
+   },
+   {
+    "satz": "Учитель объясняет ___ грамматику. (мы)",
+    "loesung": "нам",
+    "optionen": [
+     "нам",
+     "нас",
+     "мы"
+    ],
+    "de": "Der Lehrer erklärt uns die Grammatik.",
+    "en": "The teacher explains the grammar to us.",
+    "warum_de": "*мы* → *нам*.",
+    "warum_en": "*мы* → *нам*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann benutzt man den Dativ im Russischen?",
+    "Für „wem“ (*дать брату*), bei Alter (*мне 20 лет*), Gefühlen und Zuständen (*мне холодно*), mit *нравиться* und nach *к*."
+   ],
+   [
+    "Welche Endung hat der Dativ?",
+    "Männlich/sächlich *-у/-ю*, weiblich *-е*, Wörter auf *-ия* und *-ь* (f) *-ии/-и*."
+   ],
+   [
+    "Wie heißen die Pronomen im Dativ?",
+    "*мне, тебе, ему, ей, нам, вам, им*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When is the dative used in Russian?",
+    "For “to whom” (*дать брату*), age (*мне 20 лет*), feelings and states (*мне холодно*), with *нравиться* and after *к*."
+   ],
+   [
+    "What are the dative endings?",
+    "Masculine/neuter *-у/-ю*, feminine *-е*, nouns in *-ия* and feminine *-ь* take *-ии/-и*."
+   ],
+   [
+    "What are the dative pronouns?",
+    "*мне, тебе, ему, ей, нам, вам, им*."
+   ]
+  ]
+ },
+ {
+  "id": "genitiv-1",
+  "thema": "faelle",
+  "niveau": "A2",
+  "ab_de": "2027-06-18",
+  "ab_en": "2027-06-18",
+  "slug_de": "russischer-genitiv-uebung",
+  "slug_en": "russian-genitive-exercise",
+  "stichworte_de": [
+   "Genitiv Russisch",
+   "родительный падеж"
+  ],
+  "stichworte_en": [
+   "Russian genitive case",
+   "genitive"
+  ],
+  "titel_de": "Der russische Genitiv – Übung mit Lösungen",
+  "titel_en": "The Russian genitive case – exercise with answers",
+  "kurz_titel_de": "Der Genitiv",
+  "kurz_titel_en": "The genitive",
+  "seitentitel_de": "Russischer Genitiv Übung mit Lösungen (A2)",
+  "seitentitel_en": "Russian Genitive Case Exercise with Answers (A2)",
+  "beschreibung_de": "У брата, из Москвы, чашка чая: wann du den russischen Genitiv brauchst – bei у, из, до, без, Besitz und Mengen – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "У брата, из Москвы, чашка чая: when you need the Russian genitive – with у, из, до, без, possession and quantities – with 12 practice sentences and answers.",
+  "kurz_de": "Der Genitiv antwortet auf **wessen? / von wem?** (*кого? чего?*). Endungen im Singular: männlich und sächlich **-а/-я** (*брата, моря*), weiblich **-ы/-и** (*мамы, Москвы, недели*). Du brauchst ihn nach **у, из, от, до, без, для, после**, für Besitz (*машина брата*), Mengen (*чашка чая*) und nach *нет*.",
+  "kurz_en": "The genitive answers **whose? / of what?** (*кого? чего?*). Singular endings: masculine and neuter **-а/-я** (*брата, моря*), feminine **-ы/-и** (*мамы, Москвы, недели*). You need it after **у, из, от, до, без, для, после**, for possession (*машина брата*), quantities (*чашка чая*) and after *нет*.",
+  "bild_titel_de": "Der Genitiv",
+  "bild_titel_en": "The genitive",
+  "bild_unter_de": "Кого? Чего?",
+  "bild_unter_en": "Of whom? Of what?",
+  "bild_alt_de": "Infografik: russischer Genitiv mit Präpositionen und Beispielen",
+  "bild_alt_en": "Infographic: the Russian genitive with prepositions and examples",
+  "tafel_de": [
+   [
+    "beim Bruder",
+    "у брата"
+   ],
+   [
+    "aus Moskau",
+    "из Москвы"
+   ],
+   [
+    "bis zum Abend",
+    "до вечера"
+   ],
+   [
+    "ohne Zucker",
+    "без сахара"
+   ],
+   [
+    "eine Tasse Tee",
+    "чашка чая"
+   ],
+   [
+    "Mamas Auto",
+    "машина мамы"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "at my brother’s",
+    "у брата"
+   ],
+   [
+    "from Moscow",
+    "из Москвы"
+   ],
+   [
+    "until evening",
+    "до вечера"
+   ],
+   [
+    "without sugar",
+    "без сахара"
+   ],
+   [
+    "a cup of tea",
+    "чашка чая"
+   ],
+   [
+    "mum’s car",
+    "машина мамы"
+   ]
+  ],
+  "intro_de": [
+   "Der Genitiv ist der häufigste Fall im Russischen nach dem Nominativ. Du brauchst ihn für „ich habe“ (*у меня есть*), für Herkunft, für Mengen und nach vielen kleinen Präpositionen – höchste Zeit für eine Übung."
+  ],
+  "intro_en": [
+   "The genitive is the most common Russian case after the nominative. You need it for “I have” (*у меня есть*), origin, quantities and after lots of small prepositions – time to practise."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Grundform",
+     "Genitiv",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "*брат* (m)",
+      "*брата*",
+      "*У брата есть машина.*"
+     ],
+     [
+      "*чай* (m, -й)",
+      "*чая*",
+      "*Чашка чая, пожалуйста.*"
+     ],
+     [
+      "*море* (n)",
+      "*моря*",
+      "*Дом у моря.*"
+     ],
+     [
+      "*Москва* (f)",
+      "*Москвы*",
+      "*Я из Москвы.*"
+     ],
+     [
+      "*неделя* (f, -я)",
+      "*недели*",
+      "*До конца недели.*"
+     ],
+     [
+      "*ночь* (f, -ь)",
+      "*ночи*",
+      "*До ночи.*"
+     ]
+    ]
+   },
+   "Nach *к, г, х, ж, ш, ч, щ* steht im Weiblichen *-и* statt *-ы*: *книги, дочки*. Den Genitiv nach *нет* übst du in der [нет-Übung](/uebungen/net-genitiv-uebung/)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Base form",
+     "Genitive",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "*брат* (m)",
+      "*брата*",
+      "*У брата есть машина.*"
+     ],
+     [
+      "*чай* (m, -й)",
+      "*чая*",
+      "*Чашка чая, пожалуйста.*"
+     ],
+     [
+      "*море* (n)",
+      "*моря*",
+      "*Дом у моря.*"
+     ],
+     [
+      "*Москва* (f)",
+      "*Москвы*",
+      "*Я из Москвы.*"
+     ],
+     [
+      "*неделя* (f, -я)",
+      "*недели*",
+      "*До конца недели.*"
+     ],
+     [
+      "*ночь* (f, -ь)",
+      "*ночи*",
+      "*До ночи.*"
+     ]
+    ]
+   },
+   "After *к, г, х, ж, ш, ч, щ*, feminine nouns take *-и* instead of *-ы*: *книги, дочки*. Practise the genitive after *нет* in the [нет exercise](/blog/russian-exercises/russian-net-genitive-exercise/)."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "У ___ есть собака. (брат)",
+    "loesung": "брата",
+    "optionen": [
+     "брата",
+     "брату",
+     "брат"
+    ],
+    "de": "Mein Bruder hat einen Hund.",
+    "en": "My brother has a dog.",
+    "warum_de": "*у* + Genitiv, männlich → *-а*.",
+    "warum_en": "*у* + genitive, masculine → *-а*."
+   },
+   {
+    "satz": "Я из ___. (Москва)",
+    "loesung": "Москвы",
+    "optionen": [
+     "Москвы",
+     "Москве",
+     "Москву"
+    ],
+    "de": "Ich komme aus Moskau.",
+    "en": "I’m from Moscow.",
+    "warum_de": "*из* + Genitiv, weiblich → *-ы*.",
+    "warum_en": "*из* + genitive, feminine → *-ы*."
+   },
+   {
+    "satz": "Кофе без ___, пожалуйста. (сахар)",
+    "loesung": "сахара",
+    "optionen": [
+     "сахара",
+     "сахаром",
+     "сахар"
+    ],
+    "de": "Kaffee ohne Zucker, bitte.",
+    "en": "Coffee without sugar, please.",
+    "warum_de": "*без* + Genitiv.",
+    "warum_en": "*без* + genitive."
+   },
+   {
+    "satz": "Это машина ___. (мама)",
+    "loesung": "мамы",
+    "optionen": [
+     "мамы",
+     "маме",
+     "маму"
+    ],
+    "de": "Das ist Mamas Auto.",
+    "en": "That’s mum’s car.",
+    "warum_de": "Besitz → Genitiv.",
+    "warum_en": "Possession → genitive."
+   },
+   {
+    "satz": "Чашку ___, пожалуйста. (чай)",
+    "loesung": "чая",
+    "optionen": [
+     "чая",
+     "чаю",
+     "чаем"
+    ],
+    "de": "Eine Tasse Tee, bitte.",
+    "en": "A cup of tea, please.",
+    "warum_de": "Menge → Genitiv; *-й* → *-я*.",
+    "warum_en": "Quantity → genitive; *-й* → *-я*."
+   },
+   {
+    "satz": "Магазин работает до ___. (вечер)",
+    "loesung": "вечера",
+    "optionen": [
+     "вечера",
+     "вечеру",
+     "вечер"
+    ],
+    "de": "Der Laden hat bis zum Abend geöffnet.",
+    "en": "The shop is open until the evening.",
+    "warum_de": "*до* + Genitiv.",
+    "warum_en": "*до* + genitive."
+   },
+   {
+    "satz": "Мы живём недалеко от ___. (море)",
+    "loesung": "моря",
+    "optionen": [
+     "моря",
+     "морю",
+     "морем"
+    ],
+    "de": "Wir wohnen nicht weit vom Meer.",
+    "en": "We live not far from the sea.",
+    "warum_de": "*от* + Genitiv; *-е* → *-я*.",
+    "warum_en": "*от* + genitive; *-е* → *-я*."
+   },
+   {
+    "satz": "Это подарок для ___. (сестра)",
+    "loesung": "сестры",
+    "optionen": [
+     "сестры",
+     "сестре",
+     "сестру"
+    ],
+    "de": "Das ist ein Geschenk für meine Schwester.",
+    "en": "This is a present for my sister.",
+    "warum_de": "*для* + Genitiv.",
+    "warum_en": "*для* + genitive."
+   },
+   {
+    "satz": "У ___ болит голова. (дочка)",
+    "loesung": "дочки",
+    "optionen": [
+     "дочки",
+     "дочке",
+     "дочкы"
+    ],
+    "de": "Meine Tochter hat Kopfschmerzen.",
+    "en": "My daughter has a headache.",
+    "warum_de": "Nach *к* → *-и*, nicht *-ы*.",
+    "warum_en": "After *к* → *-и*, not *-ы*."
+   },
+   {
+    "satz": "После ___ мы пошли в кафе. (урок)",
+    "loesung": "урока",
+    "optionen": [
+     "урока",
+     "уроку",
+     "урок"
+    ],
+    "de": "Nach dem Unterricht gingen wir ins Café.",
+    "en": "After the lesson we went to a café.",
+    "warum_de": "*после* + Genitiv.",
+    "warum_en": "*после* + genitive."
+   },
+   {
+    "satz": "Я буду в отпуске до конца ___. (неделя)",
+    "loesung": "недели",
+    "optionen": [
+     "недели",
+     "неделе",
+     "неделю"
+    ],
+    "de": "Ich bin bis Ende der Woche im Urlaub.",
+    "en": "I’m on holiday until the end of the week.",
+    "warum_de": "*-я* → *-и*.",
+    "warum_en": "*-я* → *-и*."
+   },
+   {
+    "satz": "У ___ есть вопрос. (я)",
+    "loesung": "меня",
+    "optionen": [
+     "меня",
+     "мне",
+     "мой"
+    ],
+    "de": "Ich habe eine Frage.",
+    "en": "I have a question.",
+    "warum_de": "*у* + Pronomen im Genitiv: *меня*.",
+    "warum_en": "*у* + genitive pronoun: *меня*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann benutzt man den Genitiv im Russischen?",
+    "Nach *у, из, от, до, без, для, после*, für Besitz (*дом брата*), Mengen (*бутылка воды*) und nach *нет*."
+   ],
+   [
+    "Welche Endungen hat der Genitiv?",
+    "Männlich/sächlich *-а/-я*, weiblich *-ы/-и*. Nach *к, г, х, ж, ш, ч, щ* immer *-и*."
+   ],
+   [
+    "Warum heißt „ich habe“ у меня?",
+    "Wörtlich „bei mir ist“: *у* braucht den Genitiv, und *я* wird zu *меня*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When is the genitive used in Russian?",
+    "After *у, из, от, до, без, для, после*, for possession (*дом брата*), quantities (*бутылка воды*) and after *нет*."
+   ],
+   [
+    "What are the genitive endings?",
+    "Masculine/neuter *-а/-я*, feminine *-ы/-и*. After *к, г, х, ж, ш, ч, щ* always *-и*."
+   ],
+   [
+    "Why is “I have” у меня?",
+    "Literally “by me there is”: *у* takes the genitive, and *я* becomes *меня*."
+   ]
+  ]
+ },
+ {
+  "id": "eto-etot-1",
+  "thema": "pronomen",
+  "niveau": "A1",
+  "ab_de": "2027-06-25",
+  "ab_en": "2027-06-25",
+  "slug_de": "eto-oder-etot-uebung",
+  "slug_en": "eto-vs-etot-exercise",
+  "stichworte_de": [
+   "это oder этот",
+   "Demonstrativpronomen Russisch"
+  ],
+  "stichworte_en": [
+   "это vs этот",
+   "Russian demonstratives"
+  ],
+  "titel_de": "это, этот, эта, эти – Übung mit Lösungen",
+  "titel_en": "это, этот, эта, эти – exercise with answers",
+  "kurz_titel_de": "это oder этот?",
+  "kurz_titel_en": "это or этот?",
+  "seitentitel_de": "это oder этот Übung mit Lösungen (A1)",
+  "seitentitel_en": "это vs этот Exercise with Answers (A1)",
+  "beschreibung_de": "Это мой дом oder этот дом мой? Der Unterschied zwischen это und этот / эта / эти einfach erklärt – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Это мой дом or этот дом мой? The difference between это and этот / эта / эти explained simply – with 12 practice sentences and answers.",
+  "kurz_de": "**это** heißt „das ist / das sind“ und ändert sich nie: *Это мой брат. Это мои друзья.* **этот, эта, это, эти** heißen „dieser, diese, dieses, diese“ und richten sich nach dem Nomen: *этот дом, эта книга, это окно, эти люди*.",
+  "kurz_en": "**это** means “this is / these are” and never changes: *Это мой брат. Это мои друзья.* **этот, эта, это, эти** mean “this / these” before a noun and agree with it: *этот дом, эта книга, это окно, эти люди*.",
+  "bild_titel_de": "это oder этот?",
+  "bild_titel_en": "это or этот?",
+  "bild_unter_de": "Das ist … / dieser …",
+  "bild_unter_en": "This is … / this …",
+  "bild_alt_de": "Infografik: Unterschied zwischen это und этот, эта, эти",
+  "bild_alt_en": "Infographic: difference between это and этот, эта, эти",
+  "tafel_de": [
+   [
+    "das ist mein Haus",
+    "это мой дом"
+   ],
+   [
+    "dieses Haus",
+    "этот дом"
+   ],
+   [
+    "dieses Buch",
+    "эта книга"
+   ],
+   [
+    "dieses Fenster",
+    "это окно"
+   ],
+   [
+    "diese Leute",
+    "эти люди"
+   ],
+   [
+    "das sind Freunde",
+    "это друзья"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "this is my house",
+    "это мой дом"
+   ],
+   [
+    "this house",
+    "этот дом"
+   ],
+   [
+    "this book",
+    "эта книга"
+   ],
+   [
+    "this window",
+    "это окно"
+   ],
+   [
+    "these people",
+    "эти люди"
+   ],
+   [
+    "these are friends",
+    "это друзья"
+   ]
+  ],
+  "intro_de": [
+   "*Это* ist eines der ersten russischen Wörter – und trotzdem stolpern viele über *этот*. Der Trick: Steht ein „ist“ im Satz, nimm *это*. Steht „dieser“ direkt vor einem Nomen, passt du es an."
+  ],
+  "intro_en": [
+   "*Это* is one of the first Russian words you learn – yet many people trip over *этот*. The trick: if the sentence means “this is”, use *это*. If “this” sits right in front of a noun, make it agree."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Bedeutung",
+     "Form",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "das ist / das sind",
+      "*это* (unverändert)",
+      "*Это моя сестра. Это мои дети.*"
+     ],
+     [
+      "dieser (m)",
+      "*этот*",
+      "*Этот город очень красивый.*"
+     ],
+     [
+      "diese (f)",
+      "*эта*",
+      "*Эта книга интересная.*"
+     ],
+     [
+      "dieses (n)",
+      "*это*",
+      "*Это место свободно?*"
+     ],
+     [
+      "diese (Pl.)",
+      "*эти*",
+      "*Эти туфли дорогие.*"
+     ]
+    ]
+   },
+   "Vorsicht beim Sächlichen: *это окно* kann „dieses Fenster“ oder „das ist ein Fenster“ heißen – der Satz zeigt, was gemeint ist. Das Geschlecht der Nomen übst du in der [мой/моя/моё-Übung](/uebungen/moj-moja-mojo-uebung/)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Meaning",
+     "Form",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "this is / these are",
+      "*это* (never changes)",
+      "*Это моя сестра. Это мои дети.*"
+     ],
+     [
+      "this (m)",
+      "*этот*",
+      "*Этот город очень красивый.*"
+     ],
+     [
+      "this (f)",
+      "*эта*",
+      "*Эта книга интересная.*"
+     ],
+     [
+      "this (n)",
+      "*это*",
+      "*Это место свободно?*"
+     ],
+     [
+      "these (pl)",
+      "*эти*",
+      "*Эти туфли дорогие.*"
+     ]
+    ]
+   },
+   "Watch the neuter: *это окно* can mean “this window” or “this is a window” – the sentence shows which. Practise noun gender in the [мой/моя/моё exercise](/blog/russian-exercises/moy-moya-moyo-exercise/)."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "___ мой брат.",
+    "loesung": "Это",
+    "optionen": [
+     "Это",
+     "Этот",
+     "Эти"
+    ],
+    "de": "Das ist mein Bruder.",
+    "en": "This is my brother.",
+    "warum_de": "„Das ist“ → *это*.",
+    "warum_en": "“This is” → *это*."
+   },
+   {
+    "satz": "___ город очень красивый.",
+    "loesung": "Этот",
+    "optionen": [
+     "Этот",
+     "Это",
+     "Эта"
+    ],
+    "de": "Diese Stadt ist sehr schön.",
+    "en": "This city is very beautiful.",
+    "warum_de": "*город* ist männlich → *этот*.",
+    "warum_en": "*город* is masculine → *этот*."
+   },
+   {
+    "satz": "___ книга интересная.",
+    "loesung": "Эта",
+    "optionen": [
+     "Эта",
+     "Это",
+     "Этот"
+    ],
+    "de": "Dieses Buch ist interessant.",
+    "en": "This book is interesting.",
+    "warum_de": "*книга* ist weiblich → *эта*.",
+    "warum_en": "*книга* is feminine → *эта*."
+   },
+   {
+    "satz": "___ мои друзья.",
+    "loesung": "Это",
+    "optionen": [
+     "Это",
+     "Эти",
+     "Этот"
+    ],
+    "de": "Das sind meine Freunde.",
+    "en": "These are my friends.",
+    "warum_de": "„Das sind“ → auch *это*.",
+    "warum_en": "“These are” → still *это*."
+   },
+   {
+    "satz": "___ люди из Германии.",
+    "loesung": "Эти",
+    "optionen": [
+     "Эти",
+     "Это",
+     "Этот"
+    ],
+    "de": "Diese Leute sind aus Deutschland.",
+    "en": "These people are from Germany.",
+    "warum_de": "Plural vor Nomen → *эти*.",
+    "warum_en": "Plural before a noun → *эти*."
+   },
+   {
+    "satz": "Сколько стоит ___ сумка?",
+    "loesung": "эта",
+    "optionen": [
+     "эта",
+     "этот",
+     "это"
+    ],
+    "de": "Wie viel kostet diese Tasche?",
+    "en": "How much is this bag?",
+    "warum_de": "*сумка* ist weiblich → *эта*.",
+    "warum_en": "*сумка* is feminine → *эта*."
+   },
+   {
+    "satz": "Что ___?",
+    "loesung": "это",
+    "optionen": [
+     "это",
+     "этот",
+     "эти"
+    ],
+    "de": "Was ist das?",
+    "en": "What’s this?",
+    "warum_de": "„Was ist das?“ → *это*.",
+    "warum_en": "“What is this?” → *это*."
+   },
+   {
+    "satz": "___ место свободно?",
+    "loesung": "Это",
+    "optionen": [
+     "Это",
+     "Этот",
+     "Эта"
+    ],
+    "de": "Ist dieser Platz frei?",
+    "en": "Is this seat free?",
+    "warum_de": "*место* ist sächlich → *это*.",
+    "warum_en": "*место* is neuter → *это*."
+   },
+   {
+    "satz": "Мне нравится ___ ресторан.",
+    "loesung": "этот",
+    "optionen": [
+     "этот",
+     "это",
+     "эта"
+    ],
+    "de": "Mir gefällt dieses Restaurant.",
+    "en": "I like this restaurant.",
+    "warum_de": "*ресторан* männlich → *этот*.",
+    "warum_en": "*ресторан* masculine → *этот*."
+   },
+   {
+    "satz": "___ туфли очень дорогие.",
+    "loesung": "Эти",
+    "optionen": [
+     "Эти",
+     "Это",
+     "Эта"
+    ],
+    "de": "Diese Schuhe sind sehr teuer.",
+    "en": "These shoes are very expensive.",
+    "warum_de": "*туфли* Plural → *эти*.",
+    "warum_en": "*туфли* plural → *эти*."
+   },
+   {
+    "satz": "Кто ___? – Это Анна.",
+    "loesung": "это",
+    "optionen": [
+     "это",
+     "эта",
+     "этот"
+    ],
+    "de": "Wer ist das? – Das ist Anna.",
+    "en": "Who’s that? – That’s Anna.",
+    "warum_de": "„Wer ist das?“ → *это*.",
+    "warum_en": "“Who is that?” → *это*."
+   },
+   {
+    "satz": "___ неделя была трудная.",
+    "loesung": "Эта",
+    "optionen": [
+     "Эта",
+     "Этот",
+     "Это"
+    ],
+    "de": "Diese Woche war schwer.",
+    "en": "This week was hard.",
+    "warum_de": "*неделя* weiblich → *эта*.",
+    "warum_en": "*неделя* feminine → *эта*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen это und этот?",
+    "*это* = „das ist“, unveränderlich. *этот/эта/это/эти* = „dieser/diese/dieses“ direkt vor einem Nomen, angepasst an Geschlecht und Zahl."
+   ],
+   [
+    "Heißt es „это мои друзья“ oder „эти мои друзья“?",
+    "„Das sind meine Freunde“ = *Это мои друзья.* *Эти друзья* heißt „diese Freunde“."
+   ],
+   [
+    "Warum ist это manchmal „dieses“?",
+    "Weil die sächliche Form von *этот* auch *это* lautet: *это окно* – dieses Fenster."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between это and этот?",
+    "*это* = “this is”, never changes. *этот/эта/это/эти* = “this/these” right before a noun, agreeing in gender and number."
+   ],
+   [
+    "Is it “это мои друзья” or “эти мои друзья”?",
+    "“These are my friends” = *Это мои друзья.* *Эти друзья* means “these friends”."
+   ],
+   [
+    "Why is это sometimes “this” before a noun?",
+    "Because the neuter form of *этот* is also *это*: *это окно* – this window."
+   ]
+  ]
  }
 ]

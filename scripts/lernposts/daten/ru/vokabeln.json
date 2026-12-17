@@ -5334,5 +5334,1097 @@
     "The Russian sauna with moist heat, birch switches (*веник*) and tea afterwards."
    ]
   ]
+ },
+ {
+  "id": "hotel",
+  "thema": "reise",
+  "niveau": "A1",
+  "ab_de": "2027-06-02",
+  "ab_en": "2027-06-02",
+  "slug_de": "im-hotel-auf-russisch",
+  "slug_en": "at-the-hotel-in-russian",
+  "stichworte_de": [
+   "im Hotel auf Russisch",
+   "Hotel"
+  ],
+  "stichworte_en": [
+   "hotel in Russian",
+   "at the hotel in Russian"
+  ],
+  "titel_de": "Im Hotel auf Russisch – Check-in, Zimmer, Probleme",
+  "titel_en": "At the hotel in Russian – check-in, rooms, problems",
+  "seitentitel_de": "Im Hotel auf Russisch: Sätze & Vokabeln",
+  "seitentitel_en": "At the Hotel in Russian: Phrases and Vocabulary",
+  "beschreibung_de": "У меня забронирован номер: die wichtigsten russischen Sätze und Wörter für Check-in, Zimmer, Frühstück und kleine Probleme im Hotel.",
+  "beschreibung_en": "У меня забронирован номер: the key Russian phrases and words for check-in, rooms, breakfast and small problems at the hotel.",
+  "kurz_de": "Beim Check-in sagst du **У меня забронирован номер** (Ich habe ein Zimmer reserviert). Das Hotelzimmer heißt **номер**, nicht *комната*. Das Frühstück ist **завтрак**: *Завтрак включён?* Probleme meldest du mit **… не работает**: *Кондиционер не работает.*",
+  "kurz_en": "At check-in say **У меня забронирован номер** (I have a room booked). A hotel room is **номер**, not *комната*. Breakfast is **завтрак**: *Завтрак включён?* Report problems with **… не работает** (… isn’t working): *Кондиционер не работает.*",
+  "bild_titel_de": "Im Hotel",
+  "bild_titel_en": "At the hotel",
+  "bild_unter_de": "В гостинице",
+  "bild_unter_en": "В гостинице",
+  "bild_alt_de": "Infografik: russische Sätze und Wörter fürs Hotel",
+  "bild_alt_en": "Infographic: Russian phrases and words for the hotel",
+  "intro_de": [
+   "Rezeption, Pass, Schlüsselkarte: Im Hotel laufen die Gespräche fast immer gleich ab. Mit diesen Sätzen kommst du auch dort zurecht, wo an der Rezeption niemand Englisch spricht."
+  ],
+  "intro_en": [
+   "Reception, passport, key card: hotel conversations almost always follow the same pattern. These phrases get you through even where nobody at reception speaks English."
+  ],
+  "gruppen": [
+   {
+    "de": "Ankunft und Zimmer",
+    "en": "Arrival and room",
+    "woerter": [
+     [
+      "гостиница / отель",
+      "das Hotel",
+      "the hotel",
+      "Где здесь гостиница?",
+      "Wo ist hier ein Hotel?",
+      "Where’s a hotel around here?"
+     ],
+     [
+      "номер",
+      "das Hotelzimmer",
+      "the hotel room",
+      "У меня забронирован номер.",
+      "Ich habe ein Zimmer reserviert.",
+      "I have a room booked."
+     ],
+     [
+      "на имя …",
+      "auf den Namen …",
+      "under the name …",
+      "Бронь на имя Мюллер.",
+      "Die Reservierung ist auf den Namen Müller.",
+      "The booking is under the name Müller."
+     ],
+     [
+      "паспорт",
+      "der Pass",
+      "the passport",
+      "Ваш паспорт, пожалуйста.",
+      "Ihren Pass, bitte.",
+      "Your passport, please."
+     ],
+     [
+      "ключ",
+      "der Schlüssel",
+      "the key",
+      "Вот ваш ключ.",
+      "Hier ist Ihr Schlüssel.",
+      "Here’s your key."
+     ],
+     [
+      "завтрак",
+      "das Frühstück",
+      "breakfast",
+      "Завтрак включён?",
+      "Ist das Frühstück inklusive?",
+      "Is breakfast included?"
+     ],
+     [
+      "лифт",
+      "der Aufzug",
+      "the lift",
+      "Лифт направо.",
+      "Der Aufzug ist rechts.",
+      "The lift is on the right."
+     ]
+    ]
+   },
+   {
+    "de": "Fragen und Probleme",
+    "en": "Questions and problems",
+    "woerter": [
+     [
+      "Во сколько …?",
+      "Um wie viel Uhr …?",
+      "What time …?",
+      "Во сколько завтрак?",
+      "Um wie viel Uhr ist Frühstück?",
+      "What time is breakfast?"
+     ],
+     [
+      "пароль от вайфая",
+      "das WLAN-Passwort",
+      "the Wi-Fi password",
+      "Какой пароль от вайфая?",
+      "Wie ist das WLAN-Passwort?",
+      "What’s the Wi-Fi password?"
+     ],
+     [
+      "… не работает",
+      "… funktioniert nicht",
+      "… isn’t working",
+      "Кондиционер не работает.",
+      "Die Klimaanlage funktioniert nicht.",
+      "The air conditioning isn’t working."
+     ],
+     [
+      "полотенце",
+      "das Handtuch",
+      "the towel",
+      "Можно ещё одно полотенце?",
+      "Kann ich noch ein Handtuch bekommen?",
+      "Could I have another towel?"
+     ],
+     [
+      "шумно",
+      "laut",
+      "noisy",
+      "В номере очень шумно.",
+      "Im Zimmer ist es sehr laut.",
+      "The room is very noisy."
+     ],
+     [
+      "оставить багаж",
+      "das Gepäck lassen",
+      "to leave the luggage",
+      "Можно оставить багаж?",
+      "Kann ich das Gepäck hierlassen?",
+      "Can I leave my luggage?"
+     ],
+     [
+      "выезд",
+      "der Check-out",
+      "check-out",
+      "Выезд до двенадцати.",
+      "Check-out ist bis zwölf.",
+      "Check-out is by twelve."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Das Hotelzimmer ist *номер* – dasselbe Wort wie „Nummer“. *комната* ist ein Zimmer in der Wohnung. *гостиница* klingt etwas klassischer, *отель* moderner – beide sind richtig.",
+   {
+    "kasten": [
+     "In Russland ist es üblich, dass das Hotel deinen Pass für die Registrierung kurz behält oder kopiert. Frag nach, wann du ihn zurückbekommst: *Когда можно забрать паспорт?*"
+    ]
+   },
+   "*не работает* ist das Zauberwort für Probleme: *Душ не работает. Телевизор не работает.*"
+  ],
+  "merk_en": [
+   "A hotel room is *номер* – the same word as “number”. *комната* is a room in a flat. *гостиница* sounds a bit more traditional, *отель* more modern – both are fine.",
+   {
+    "kasten": [
+     "In Russia hotels often keep or copy your passport briefly for registration. Ask when you’ll get it back: *Когда можно забрать паспорт?*"
+    ]
+   },
+   "*не работает* is the magic phrase for problems: *Душ не работает. Телевизор не работает.*"
+  ],
+  "faq_de": [
+   [
+    "Wie sage ich auf Russisch „Ich habe ein Zimmer reserviert“?",
+    "*У меня забронирован номер* – oder kurz: *У меня бронь на имя …*"
+   ],
+   [
+    "Was ist der Unterschied zwischen номер und комната?",
+    "*номер* ist das Hotelzimmer, *комната* ein Zimmer in einer Wohnung."
+   ],
+   [
+    "Wie melde ich ein Problem im Zimmer?",
+    "Mit *… не работает*: *Кондиционер не работает.*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I say “I have a room booked” in Russian?",
+    "*У меня забронирован номер* – or simply *У меня бронь на имя …*"
+   ],
+   [
+    "What’s the difference between номер and комната?",
+    "*номер* is a hotel room, *комната* a room in a flat."
+   ],
+   [
+    "How do I report a problem in the room?",
+    "With *… не работает*: *Кондиционер не работает.*"
+   ]
+  ]
+ },
+ {
+  "id": "bahnhof-flughafen",
+  "thema": "reise",
+  "niveau": "A1",
+  "ab_de": "2027-06-09",
+  "ab_en": "2027-06-09",
+  "slug_de": "bahnhof-und-flughafen-auf-russisch",
+  "slug_en": "train-station-and-airport-in-russian",
+  "stichworte_de": [
+   "Bahnhof auf Russisch",
+   "Flughafen auf Russisch"
+  ],
+  "stichworte_en": [
+   "train station in Russian",
+   "airport in Russian"
+  ],
+  "titel_de": "Bahnhof und Flughafen auf Russisch – Tickets, Gleis, Gate",
+  "titel_en": "Train station and airport in Russian – tickets, platforms, gates",
+  "seitentitel_de": "Bahnhof & Flughafen auf Russisch: Vokabeln",
+  "seitentitel_en": "Train Station & Airport in Russian: Vocabulary",
+  "beschreibung_de": "Вокзал, поезд, аэропорт, рейс: die wichtigsten russischen Wörter und Sätze für Zug und Flug – von der Fahrkarte bis zum verlorenen Koffer.",
+  "beschreibung_en": "Вокзал, поезд, аэропорт, рейс: the key Russian words and phrases for trains and flights – from tickets to lost luggage.",
+  "kurz_de": "Der Bahnhof heißt **вокзал**, der Zug **поезд**, das Gleis **путь**, der Bahnsteig **платформа**. Am Flughafen (**аэропорт**) ist der Flug **рейс** und das Gate **выход**. Eine Fahrkarte kaufst du mit **Один билет до …, пожалуйста.**",
+  "kurz_en": "A train station is **вокзал**, a train **поезд**, a track **путь**, a platform **платформа**. At the airport (**аэропорт**) a flight is **рейс** and the gate **выход**. Buy a ticket with **Один билет до …, пожалуйста.**",
+  "bild_titel_de": "Unterwegs",
+  "bild_titel_en": "On the move",
+  "bild_unter_de": "Вокзал и аэропорт",
+  "bild_unter_en": "Вокзал и аэропорт",
+  "bild_alt_de": "Infografik: russische Wörter für Bahnhof und Flughafen",
+  "bild_alt_en": "Infographic: Russian words for the train station and airport",
+  "intro_de": [
+   "Lange Zugfahrten gehören in Russland zum Reisen dazu – vom Nachtzug bis zur Transsib. Mit diesen Wörtern findest du Gleis, Wagen und Platz und verstehst die Anzeigen am Flughafen."
+  ],
+  "intro_en": [
+   "Long train journeys are part of travelling in Russia – from overnight trains to the Trans-Siberian. These words help you find your platform, carriage and seat, and read airport screens."
+  ],
+  "gruppen": [
+   {
+    "de": "Am Bahnhof",
+    "en": "At the station",
+    "woerter": [
+     [
+      "вокзал",
+      "der Bahnhof",
+      "the station",
+      "Как доехать до вокзала?",
+      "Wie komme ich zum Bahnhof?",
+      "How do I get to the station?"
+     ],
+     [
+      "поезд",
+      "der Zug",
+      "the train",
+      "Поезд отправляется в восемь.",
+      "Der Zug fährt um acht ab.",
+      "The train leaves at eight."
+     ],
+     [
+      "билет",
+      "die Fahrkarte, das Ticket",
+      "the ticket",
+      "Один билет до Казани, пожалуйста.",
+      "Eine Fahrkarte nach Kasan, bitte.",
+      "One ticket to Kazan, please."
+     ],
+     [
+      "касса",
+      "der Schalter, die Kasse",
+      "the ticket office",
+      "Где касса?",
+      "Wo ist der Fahrkartenschalter?",
+      "Where’s the ticket office?"
+     ],
+     [
+      "путь / платформа",
+      "das Gleis / der Bahnsteig",
+      "the track / platform",
+      "Поезд на третьем пути.",
+      "Der Zug steht auf Gleis drei.",
+      "The train is on track three."
+     ],
+     [
+      "вагон",
+      "der Waggon",
+      "the carriage",
+      "У нас пятый вагон.",
+      "Wir sind im Wagen fünf.",
+      "We’re in carriage five."
+     ],
+     [
+      "место",
+      "der Platz",
+      "the seat, berth",
+      "Это моё место.",
+      "Das ist mein Platz.",
+      "That’s my seat."
+     ]
+    ]
+   },
+   {
+    "de": "Am Flughafen",
+    "en": "At the airport",
+    "woerter": [
+     [
+      "аэропорт",
+      "der Flughafen",
+      "the airport",
+      "Сколько ехать до аэропорта?",
+      "Wie lange fährt man zum Flughafen?",
+      "How long does it take to get to the airport?"
+     ],
+     [
+      "рейс",
+      "der Flug",
+      "the flight",
+      "Мой рейс задерживается.",
+      "Mein Flug hat Verspätung.",
+      "My flight is delayed."
+     ],
+     [
+      "регистрация",
+      "der Check-in",
+      "check-in",
+      "Где регистрация на рейс?",
+      "Wo ist der Check-in für den Flug?",
+      "Where’s check-in for the flight?"
+     ],
+     [
+      "посадочный талон",
+      "die Bordkarte",
+      "the boarding pass",
+      "Ваш посадочный талон, пожалуйста.",
+      "Ihre Bordkarte, bitte.",
+      "Your boarding pass, please."
+     ],
+     [
+      "выход",
+      "das Gate, der Ausgang",
+      "the gate, exit",
+      "Выход номер двенадцать.",
+      "Gate Nummer zwölf.",
+      "Gate number twelve."
+     ],
+     [
+      "багаж",
+      "das Gepäck",
+      "the luggage",
+      "Где можно получить багаж?",
+      "Wo bekomme ich mein Gepäck?",
+      "Where can I collect my luggage?"
+     ],
+     [
+      "вылет / прилёт",
+      "der Abflug / die Ankunft",
+      "departure / arrival",
+      "Табло вылета там.",
+      "Die Abflugtafel ist dort.",
+      "The departures board is over there."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*вокзал* ist der Bahnhof als Gebäude, *станция* ein kleiner Halt oder eine Metrostation. Mit *до* + Genitiv sagst du, wohin: *билет до Москвы*.",
+   {
+    "kasten": [
+     "In russischen Nachtzügen heißt der einfache Liegewagen *плацкарт*, das Viererabteil *купе*. Der Schaffner ist *проводник* bzw. *проводница*."
+    ]
+   },
+   "Am Flughafen hörst du oft *Посадка заканчивается* – das Boarding endet gleich."
+  ],
+  "merk_en": [
+   "*вокзал* is the station building, *станция* a small stop or a metro station. Use *до* + genitive for where to: *билет до Москвы*.",
+   {
+    "kasten": [
+     "On Russian overnight trains the open sleeper carriage is *плацкарт* and the four-berth compartment *купе*. The attendant is *проводник* or *проводница*."
+    ]
+   },
+   "At the airport you’ll often hear *Посадка заканчивается* – boarding is closing."
+  ],
+  "faq_de": [
+   [
+    "Was heißt Bahnhof auf Russisch?",
+    "*вокзал*. Eine kleine Station oder Metrostation ist *станция*."
+   ],
+   [
+    "Wie kaufe ich eine Fahrkarte auf Russisch?",
+    "*Один билет до …, пожалуйста* – mit dem Ziel im Genitiv: *до Санкт-Петербурга*."
+   ],
+   [
+    "Was ist рейс?",
+    "Der Flug, z. B. *Мой рейс задерживается* – mein Flug hat Verspätung."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s “train station” in Russian?",
+    "*вокзал*. A small station or metro station is *станция*."
+   ],
+   [
+    "How do I buy a ticket in Russian?",
+    "*Один билет до …, пожалуйста* – with the destination in the genitive: *до Санкт-Петербурга*."
+   ],
+   [
+    "What does рейс mean?",
+    "A flight, e.g. *Мой рейс задерживается* – my flight is delayed."
+   ]
+  ]
+ },
+ {
+  "id": "smalltalk",
+  "thema": "begruessung",
+  "niveau": "A1",
+  "ab_de": "2027-06-16",
+  "ab_en": "2027-06-16",
+  "slug_de": "smalltalk-auf-russisch",
+  "slug_en": "small-talk-in-russian",
+  "stichworte_de": [
+   "Smalltalk auf Russisch"
+  ],
+  "stichworte_en": [
+   "small talk in Russian",
+   "Russian conversation starters"
+  ],
+  "titel_de": "Smalltalk auf Russisch – Gespräche beginnen und am Laufen halten",
+  "titel_en": "Small talk in Russian – starting conversations and keeping them going",
+  "seitentitel_de": "Smalltalk auf Russisch: Die besten Sätze",
+  "seitentitel_en": "Small Talk in Russian: The Best Phrases",
+  "beschreibung_de": "Откуда вы? Чем вы занимаетесь? Die wichtigsten Smalltalk-Sätze auf Russisch – zum Ins-Gespräch-Kommen, Nachfragen und freundlichen Verabschieden.",
+  "beschreibung_en": "Откуда вы? Чем вы занимаетесь? The key Russian small-talk phrases – for starting conversations, asking follow-up questions and saying goodbye.",
+  "kurz_de": "Klassische Einstiegsfragen: **Откуда вы?** (Woher kommen Sie?), **Чем вы занимаетесь?** (Was machen Sie beruflich?), **Вы здесь в первый раз?** (Sind Sie zum ersten Mal hier?). Gespräche hältst du am Laufen mit **А вы?**, **Правда?** und **Как интересно!** Zum Abschied: **Было очень приятно.**",
+  "kurz_en": "Classic openers: **Откуда вы?** (Where are you from?), **Чем вы занимаетесь?** (What do you do?), **Вы здесь в первый раз?** (Is this your first time here?). Keep it going with **А вы?**, **Правда?** and **Как интересно!** To say goodbye: **Было очень приятно.**",
+  "bild_titel_de": "Smalltalk auf Russisch",
+  "bild_titel_en": "Small talk in Russian",
+  "bild_unter_de": "А вы?",
+  "bild_unter_en": "А вы?",
+  "bild_alt_de": "Infografik: russische Smalltalk-Sätze",
+  "bild_alt_en": "Infographic: Russian small-talk phrases",
+  "intro_de": [
+   "Russen gelten als zurückhaltend mit Fremden – aber wer einmal im Gespräch ist, merkt schnell, wie herzlich es wird. Ein paar Sätze auf Russisch öffnen dabei fast jede Tür."
+  ],
+  "intro_en": [
+   "Russians are often reserved with strangers – but once you’re talking, things warm up fast. A few sentences in Russian open almost any door."
+  ],
+  "gruppen": [
+   {
+    "de": "Ins Gespräch kommen",
+    "en": "Starting a conversation",
+    "woerter": [
+     [
+      "Откуда вы?",
+      "Woher kommen Sie?",
+      "Where are you from?",
+      "Откуда вы? – Я из Германии.",
+      "Woher kommen Sie? – Ich komme aus Deutschland.",
+      "Where are you from? – I’m from Germany."
+     ],
+     [
+      "Чем вы занимаетесь?",
+      "Was machen Sie beruflich?",
+      "What do you do?",
+      "Чем вы занимаетесь? – Я инженер.",
+      "Was machen Sie beruflich? – Ich bin Ingenieur.",
+      "What do you do? – I’m an engineer."
+     ],
+     [
+      "Вы здесь в первый раз?",
+      "Sind Sie zum ersten Mal hier?",
+      "Is this your first time here?",
+      "Вы в Москве в первый раз?",
+      "Sind Sie zum ersten Mal in Moskau?",
+      "Is this your first time in Moscow?"
+     ],
+     [
+      "Как давно вы здесь?",
+      "Seit wann sind Sie hier?",
+      "How long have you been here?",
+      "Как давно вы живёте в Берлине?",
+      "Wie lange leben Sie schon in Berlin?",
+      "How long have you lived in Berlin?"
+     ],
+     [
+      "Вы говорите по-английски?",
+      "Sprechen Sie Englisch?",
+      "Do you speak English?",
+      "Вы говорите по-английски? Я плохо говорю по-русски.",
+      "Sprechen Sie Englisch? Mein Russisch ist schlecht.",
+      "Do you speak English? My Russian is poor."
+     ],
+     [
+      "Что вы посоветуете?",
+      "Was empfehlen Sie?",
+      "What do you recommend?",
+      "Что вы посоветуете посмотреть?",
+      "Was sollte ich mir anschauen?",
+      "What do you recommend I see?"
+     ],
+     [
+      "Хорошая погода сегодня!",
+      "Schönes Wetter heute!",
+      "Nice weather today!",
+      "Хорошая погода сегодня, правда?",
+      "Schönes Wetter heute, oder?",
+      "Nice weather today, isn’t it?"
+     ]
+    ]
+   },
+   {
+    "de": "Gespräch am Laufen halten",
+    "en": "Keeping it going",
+    "woerter": [
+     [
+      "А вы?",
+      "Und Sie?",
+      "And you?",
+      "Я работаю в банке. А вы?",
+      "Ich arbeite bei einer Bank. Und Sie?",
+      "I work at a bank. And you?"
+     ],
+     [
+      "Правда?",
+      "Wirklich?",
+      "Really?",
+      "Правда? Не может быть!",
+      "Wirklich? Das kann nicht sein!",
+      "Really? No way!"
+     ],
+     [
+      "Как интересно!",
+      "Wie interessant!",
+      "How interesting!",
+      "Как интересно! Расскажите ещё.",
+      "Wie interessant! Erzählen Sie mehr.",
+      "How interesting! Tell me more."
+     ],
+     [
+      "Здорово!",
+      "Toll!",
+      "Great!",
+      "Вы живёте у моря? Здорово!",
+      "Sie wohnen am Meer? Toll!",
+      "You live by the sea? Great!"
+     ],
+     [
+      "Давай на ты?",
+      "Wollen wir uns duzen?",
+      "Shall we use ты?",
+      "Давай на ты? – Давай!",
+      "Wollen wir uns duzen? – Gern!",
+      "Shall we switch to ты? – Sure!"
+     ],
+     [
+      "Было очень приятно.",
+      "Es war sehr schön.",
+      "It was lovely.",
+      "Было очень приятно познакомиться.",
+      "Es war sehr schön, Sie kennenzulernen.",
+      "It was lovely to meet you."
+     ],
+     [
+      "До встречи!",
+      "Bis bald!",
+      "See you!",
+      "До встречи в субботу!",
+      "Bis Samstag!",
+      "See you on Saturday!"
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Mit Fremden und Älteren bleibst du bei *вы*. Den Wechsel zu *ты* bietet meist der Ältere an: *Давай на ты?* – mehr dazu im Ratgeber zu [Namen und Anrede](/ratgeber/russische-namen-und-anrede/).",
+   {
+    "kasten": [
+     "Lächeln ohne Grund wirkt in Russland eher seltsam. Wer ernst schaut, ist nicht unfreundlich – sobald ihr redet, wird es warm."
+    ]
+   },
+   "*Чем вы занимаетесь?* fragt allgemein, was jemand tut – Beruf, Studium oder Hobby."
+  ],
+  "merk_en": [
+   "With strangers and older people stick to *вы*. The switch to *ты* is usually offered by the older person: *Давай на ты?*",
+   {
+    "kasten": [
+     "Smiling for no reason can seem odd in Russia. A serious face isn’t unfriendly – once you’re talking, things warm up."
+    ]
+   },
+   "*Чем вы занимаетесь?* asks generally what someone does – job, studies or hobbies."
+  ],
+  "faq_de": [
+   [
+    "Wie beginne ich ein Gespräch auf Russisch?",
+    "Mit einer einfachen Frage: *Откуда вы?*, *Вы здесь в первый раз?* oder einem Satz übers Wetter."
+   ],
+   [
+    "Wie frage ich nach dem Beruf?",
+    "*Чем вы занимаетесь?* – oder direkter: *Кем вы работаете?*"
+   ],
+   [
+    "Wann wechselt man zu ты?",
+    "Wenn einer – meist der Ältere – es anbietet: *Давай на ты?*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I start a conversation in Russian?",
+    "With a simple question: *Откуда вы?*, *Вы здесь в первый раз?* or a remark about the weather."
+   ],
+   [
+    "How do I ask what someone does?",
+    "*Чем вы занимаетесь?* – or more directly: *Кем вы работаете?*"
+   ],
+   [
+    "When do you switch to ты?",
+    "When one person – usually the older – offers: *Давай на ты?*"
+   ]
+  ]
+ },
+ {
+  "id": "buero",
+  "thema": "arbeit",
+  "niveau": "A2",
+  "ab_de": "2027-06-23",
+  "ab_en": "2027-06-23",
+  "slug_de": "im-buero-auf-russisch",
+  "slug_en": "at-work-in-russian",
+  "stichworte_de": [
+   "im Büro auf Russisch",
+   "Arbeit auf Russisch"
+  ],
+  "stichworte_en": [
+   "office in Russian",
+   "work vocabulary Russian"
+  ],
+  "titel_de": "Im Büro auf Russisch – Arbeit, Besprechungen, E-Mails",
+  "titel_en": "At work in Russian – office, meetings, emails",
+  "seitentitel_de": "Im Büro auf Russisch: Vokabeln für die Arbeit",
+  "seitentitel_en": "At Work in Russian: Office Vocabulary",
+  "beschreibung_de": "Офис, совещание, начальник: die wichtigsten russischen Wörter und Sätze für Büro, Besprechungen und E-Mails – mit Beispielsätzen.",
+  "beschreibung_en": "Офис, совещание, начальник: the key Russian words and phrases for the office, meetings and emails – with example sentences.",
+  "kurz_de": "Das Büro heißt **офис**, die Besprechung **совещание**, der Chef **начальник**, der Kollege **коллега**. E-Mails beginnst du förmlich mit **Уважаемый/Уважаемая …** und beendest sie mit **С уважением**. Im Homeoffice arbeitest du **удалённо**.",
+  "kurz_en": "The office is **офис**, a meeting **совещание**, the boss **начальник**, a colleague **коллега**. Formal emails start with **Уважаемый/Уважаемая …** and end with **С уважением**. Working remotely is **удалённо**.",
+  "bild_titel_de": "Im Büro",
+  "bild_titel_en": "At work",
+  "bild_unter_de": "В офисе",
+  "bild_unter_en": "В офисе",
+  "bild_alt_de": "Infografik: russische Wörter für Büro und Arbeit",
+  "bild_alt_en": "Infographic: Russian words for the office and work",
+  "intro_de": [
+   "Ob russischsprachige Kollegen, Kunden oder ein Praktikum: Diese Wörter brauchst du jeden Arbeitstag. Und wer Kollegen mit Vor- und Vatersnamen anspricht, macht sofort einen guten Eindruck."
+  ],
+  "intro_en": [
+   "Russian-speaking colleagues, clients or an internship: you’ll need these words every working day. And addressing colleagues by first name and patronymic makes a great impression."
+  ],
+  "gruppen": [
+   {
+    "de": "Im Büro",
+    "en": "In the office",
+    "woerter": [
+     [
+      "офис",
+      "das Büro",
+      "the office",
+      "Я в офисе с девяти.",
+      "Ich bin ab neun im Büro.",
+      "I’m in the office from nine."
+     ],
+     [
+      "начальник",
+      "der Chef, die Chefin",
+      "the boss",
+      "Начальник на совещании.",
+      "Der Chef ist in einer Besprechung.",
+      "The boss is in a meeting."
+     ],
+     [
+      "коллега",
+      "der Kollege, die Kollegin",
+      "the colleague",
+      "Мои коллеги очень милые.",
+      "Meine Kollegen sind sehr nett.",
+      "My colleagues are really nice."
+     ],
+     [
+      "совещание",
+      "die Besprechung",
+      "the meeting",
+      "Совещание в одиннадцать.",
+      "Die Besprechung ist um elf.",
+      "The meeting is at eleven."
+     ],
+     [
+      "срок",
+      "die Frist",
+      "the deadline",
+      "Срок – до пятницы.",
+      "Die Frist ist bis Freitag.",
+      "The deadline is Friday."
+     ],
+     [
+      "удалённо",
+      "im Homeoffice, remote",
+      "remotely",
+      "Сегодня я работаю удалённо.",
+      "Heute arbeite ich im Homeoffice.",
+      "I’m working from home today."
+     ],
+     [
+      "отпуск",
+      "der Urlaub",
+      "holiday, leave",
+      "Я в отпуске до понедельника.",
+      "Ich bin bis Montag im Urlaub.",
+      "I’m on holiday until Monday."
+     ]
+    ]
+   },
+   {
+    "de": "E-Mails und Telefon",
+    "en": "Emails and phone",
+    "woerter": [
+     [
+      "письмо",
+      "die E-Mail, der Brief",
+      "the email, letter",
+      "Я отправлю вам письмо.",
+      "Ich schicke Ihnen eine E-Mail.",
+      "I’ll send you an email."
+     ],
+     [
+      "Уважаемый / Уважаемая …",
+      "Sehr geehrter / Sehr geehrte …",
+      "Dear … (formal)",
+      "Уважаемая Анна Сергеевна!",
+      "Sehr geehrte Anna Sergejewna,",
+      "Dear Anna Sergeyevna,"
+     ],
+     [
+      "во вложении",
+      "im Anhang",
+      "attached",
+      "Отчёт во вложении.",
+      "Der Bericht ist im Anhang.",
+      "The report is attached."
+     ],
+     [
+      "С уважением",
+      "Mit freundlichen Grüßen",
+      "Kind regards",
+      "С уважением, Мария",
+      "Mit freundlichen Grüßen, Maria",
+      "Kind regards, Maria"
+     ],
+     [
+      "перезвонить",
+      "zurückrufen",
+      "to call back",
+      "Я вам перезвоню.",
+      "Ich rufe Sie zurück.",
+      "I’ll call you back."
+     ],
+     [
+      "больничный",
+      "die Krankmeldung",
+      "sick leave",
+      "Я на больничном.",
+      "Ich bin krankgeschrieben.",
+      "I’m off sick."
+     ],
+     [
+      "зарплата",
+      "das Gehalt",
+      "the salary",
+      "Зарплата приходит десятого.",
+      "Das Gehalt kommt am Zehnten.",
+      "Salary comes on the tenth."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Im Büro spricht man Vorgesetzte und ältere Kollegen mit Vor- und Vatersnamen und *вы* an: *Иван Петрович, у вас есть минута?* Unter Gleichaltrigen reicht oft der Vorname.",
+   {
+    "kasten": [
+     "Russische E-Mails sind oft kürzer und direkter als deutsche. Nach *Уважаемый …* steht meist ein Ausrufezeichen, kein Komma."
+    ]
+   },
+   "*коллега* ist für Männer und Frauen gleich: *мой коллега* (er), *моя коллега* (sie)."
+  ],
+  "merk_en": [
+   "At work, address bosses and older colleagues by first name and patronymic with *вы*: *Иван Петрович, у вас есть минута?* Among peers the first name is often enough.",
+   {
+    "kasten": [
+     "Russian emails are often shorter and more direct than English ones. After *Уважаемый …* there’s usually an exclamation mark, not a comma."
+    ]
+   },
+   "*коллега* is the same for men and women: *мой коллега* (he), *моя коллега* (she)."
+  ],
+  "faq_de": [
+   [
+    "Wie beginne ich eine förmliche E-Mail auf Russisch?",
+    "Mit *Уважаемый* (Mann) oder *Уважаемая* (Frau) + Vor- und Vatersname + Ausrufezeichen: *Уважаемый Иван Петрович!*"
+   ],
+   [
+    "Wie beende ich eine E-Mail?",
+    "Förmlich mit *С уважением*, locker mit *Всего доброго* oder *Хорошего дня*."
+   ],
+   [
+    "Wie sagt man „Homeoffice“ auf Russisch?",
+    "*работать удалённо* oder umgangssprachlich *работать из дома*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I start a formal email in Russian?",
+    "With *Уважаемый* (man) or *Уважаемая* (woman) + first name and patronymic + exclamation mark: *Уважаемый Иван Петрович!*"
+   ],
+   [
+    "How do I end an email?",
+    "Formally *С уважением*; casually *Всего доброго* or *Хорошего дня*."
+   ],
+   [
+    "How do you say “working from home” in Russian?",
+    "*работать удалённо*, or colloquially *работать из дома*."
+   ]
+  ]
+ },
+ {
+  "id": "top-verben",
+  "thema": "verben",
+  "niveau": "A1",
+  "ab_de": "2027-06-30",
+  "ab_en": "2027-06-30",
+  "slug_de": "die-wichtigsten-russischen-verben",
+  "slug_en": "most-common-russian-verbs",
+  "stichworte_de": [
+   "wichtigste russische Verben",
+   "häufigste Verben"
+  ],
+  "stichworte_en": [
+   "most common Russian verbs",
+   "Russian verbs list"
+  ],
+  "titel_de": "Die wichtigsten russischen Verben – mit Beispielsätzen",
+  "titel_en": "The most common Russian verbs – with example sentences",
+  "seitentitel_de": "Die wichtigsten russischen Verben: Liste mit Beispielen",
+  "seitentitel_en": "Most Common Russian Verbs: List with Examples",
+  "beschreibung_de": "Быть, знать, говорить, хотеть, мочь: die häufigsten russischen Verben mit Bedeutung und Beispielsätzen – die Grundlage für fast jeden Satz.",
+  "beschreibung_en": "Быть, знать, говорить, хотеть, мочь: the most common Russian verbs with meanings and example sentences – the foundation of almost every sentence.",
+  "kurz_de": "Zu den häufigsten russischen Verben gehören **быть** (sein), **знать** (wissen), **говорить** (sprechen), **хотеть** (wollen), **мочь** (können), **делать** (machen), **идти** (gehen), **видеть** (sehen), **думать** (denken) und **жить** (leben). Mit ihnen baust du einen Großteil aller Alltagssätze.",
+  "kurz_en": "The most common Russian verbs include **быть** (to be), **знать** (to know), **говорить** (to speak), **хотеть** (to want), **мочь** (can), **делать** (to do), **идти** (to go), **видеть** (to see), **думать** (to think) and **жить** (to live). They build a large share of everyday sentences.",
+  "bild_titel_de": "Die wichtigsten Verben",
+  "bild_titel_en": "Most common verbs",
+  "bild_unter_de": "Главные глаголы",
+  "bild_unter_en": "Главные глаголы",
+  "bild_alt_de": "Infografik: die wichtigsten russischen Verben mit Übersetzung",
+  "bild_alt_en": "Infographic: the most common Russian verbs with translation",
+  "intro_de": [
+   "Zwanzig Verben, und du kannst über fast alles reden. Diese Liste ist nach Häufigkeit sortiert – mit der ich-Form, weil sie oft nicht direkt aus dem Infinitiv ableitbar ist."
+  ],
+  "intro_en": [
+   "Twenty verbs and you can talk about almost anything. This list is sorted by frequency – with the I-form, because it often can’t be guessed from the infinitive."
+  ],
+  "gruppen": [
+   {
+    "de": "Die Top 10",
+    "en": "The top 10",
+    "woerter": [
+     [
+      "быть",
+      "sein",
+      "to be",
+      "Вчера я был дома.",
+      "Gestern war ich zu Hause.",
+      "Yesterday I was at home."
+     ],
+     [
+      "знать (знаю)",
+      "wissen, kennen",
+      "to know",
+      "Я не знаю.",
+      "Ich weiß nicht.",
+      "I don’t know."
+     ],
+     [
+      "говорить (говорю)",
+      "sprechen, sagen",
+      "to speak, say",
+      "Я говорю по-русски.",
+      "Ich spreche Russisch.",
+      "I speak Russian."
+     ],
+     [
+      "хотеть (хочу)",
+      "wollen",
+      "to want",
+      "Я хочу кофе.",
+      "Ich möchte Kaffee.",
+      "I’d like a coffee."
+     ],
+     [
+      "мочь (могу)",
+      "können",
+      "can, be able",
+      "Я могу помочь.",
+      "Ich kann helfen.",
+      "I can help."
+     ],
+     [
+      "делать (делаю)",
+      "machen",
+      "to do, make",
+      "Что ты делаешь?",
+      "Was machst du?",
+      "What are you doing?"
+     ],
+     [
+      "идти (иду)",
+      "gehen (zu Fuß, gerade)",
+      "to go (on foot, now)",
+      "Я иду домой.",
+      "Ich gehe nach Hause.",
+      "I’m going home."
+     ],
+     [
+      "видеть (вижу)",
+      "sehen",
+      "to see",
+      "Я тебя не вижу.",
+      "Ich sehe dich nicht.",
+      "I can’t see you."
+     ],
+     [
+      "думать (думаю)",
+      "denken",
+      "to think",
+      "Я думаю, что ты прав.",
+      "Ich denke, du hast recht.",
+      "I think you’re right."
+     ],
+     [
+      "жить (живу)",
+      "leben, wohnen",
+      "to live",
+      "Я живу в Берлине.",
+      "Ich wohne in Berlin.",
+      "I live in Berlin."
+     ]
+    ]
+   },
+   {
+    "de": "Die nächsten 10",
+    "en": "The next 10",
+    "woerter": [
+     [
+      "любить (люблю)",
+      "lieben, mögen",
+      "to love, like",
+      "Я люблю читать.",
+      "Ich lese gern.",
+      "I love reading."
+     ],
+     [
+      "работать (работаю)",
+      "arbeiten",
+      "to work",
+      "Я работаю в офисе.",
+      "Ich arbeite im Büro.",
+      "I work in an office."
+     ],
+     [
+      "понимать (понимаю)",
+      "verstehen",
+      "to understand",
+      "Я не понимаю.",
+      "Ich verstehe nicht.",
+      "I don’t understand."
+     ],
+     [
+      "сказать (скажу)",
+      "sagen (einmal)",
+      "to say, tell (once)",
+      "Скажите, пожалуйста, где метро?",
+      "Sagen Sie bitte, wo ist die Metro?",
+      "Excuse me, where’s the metro?"
+     ],
+     [
+      "смотреть (смотрю)",
+      "schauen",
+      "to watch, look",
+      "Мы смотрим фильм.",
+      "Wir schauen einen Film.",
+      "We’re watching a film."
+     ],
+     [
+      "есть (ем)",
+      "essen",
+      "to eat",
+      "Я не ем мясо.",
+      "Ich esse kein Fleisch.",
+      "I don’t eat meat."
+     ],
+     [
+      "пить (пью)",
+      "trinken",
+      "to drink",
+      "Ты пьёшь чай?",
+      "Trinkst du Tee?",
+      "Do you drink tea?"
+     ],
+     [
+      "ехать (еду)",
+      "fahren (gerade)",
+      "to go (by transport, now)",
+      "Я еду на работу.",
+      "Ich fahre zur Arbeit.",
+      "I’m on my way to work."
+     ],
+     [
+      "давать (даю)",
+      "geben",
+      "to give",
+      "Я даю тебе книгу.",
+      "Ich gebe dir das Buch.",
+      "I’m giving you the book."
+     ],
+     [
+      "спать (сплю)",
+      "schlafen",
+      "to sleep",
+      "Ребёнок уже спит.",
+      "Das Kind schläft schon.",
+      "The child is already asleep."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Lern jedes Verb mit der ich-Form: *хотеть – хочу*, *мочь – могу*, *жить – живу*. Daraus ergeben sich die übrigen Formen fast von selbst. Die Muster erklärt [Russische Verben konjugieren](/ratgeber/russische-verben-konjugieren/).",
+   {
+    "kasten": [
+     "*быть* hat im Präsens keine Form – man sagt einfach *Я дома* (Ich bin zu Hause). Im Präteritum und Futur ist es da: *был, буду*."
+    ]
+   },
+   "Viele Verben haben ein Paar aus unvollendetem und vollendetem Aspekt: *говорить / сказать*, *делать / сделать*."
+  ],
+  "merk_en": [
+   "Learn each verb with its I-form: *хотеть – хочу*, *мочь – могу*, *жить – живу*. The other forms follow almost automatically.",
+   {
+    "kasten": [
+     "*быть* has no present-tense form – you just say *Я дома* (I’m at home). It appears in the past and future: *был, буду*."
+    ]
+   },
+   "Many verbs come in an imperfective/perfective pair: *говорить / сказать*, *делать / сделать*."
+  ],
+  "faq_de": [
+   [
+    "Welche russischen Verben sollte ich zuerst lernen?",
+    "*быть, знать, говорить, хотеть, мочь, делать, идти, видеть, думать, жить* – damit kommst du sehr weit."
+   ],
+   [
+    "Warum gibt es zwei Verben für „sagen“?",
+    "*говорить* ist unvollendet (sprechen, sagen allgemein), *сказать* vollendet (etwas einmal sagen). Das ist der Verbaspekt."
+   ],
+   [
+    "Wie lerne ich Verben am besten?",
+    "Mit ich- und du-Form und in ganzen Sätzen mit Ton – nicht als Tabelle."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Which Russian verbs should I learn first?",
+    "*быть, знать, говорить, хотеть, мочь, делать, идти, видеть, думать, жить* – they get you a long way."
+   ],
+   [
+    "Why are there two verbs for “to say”?",
+    "*говорить* is imperfective (speak, say in general), *сказать* perfective (say something once). That’s verb aspect."
+   ],
+   [
+    "What’s the best way to learn verbs?",
+    "With the I and you forms, in whole sentences with audio – not as tables."
+   ]
+  ]
  }
 ]
