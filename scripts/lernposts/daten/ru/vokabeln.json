@@ -3664,5 +3664,838 @@
     "*Где пересадка на …?* – Where do I change for …? On maps, *переход* marks the walkway between two lines."
    ]
   ]
+ },
+ {
+  "id": "tiere",
+  "thema": "tiere",
+  "niveau": "A1",
+  "ab_de": "2027-04-07",
+  "ab_en": "2027-04-07",
+  "slug_de": "tiere-auf-russisch",
+  "slug_en": "animals-in-russian",
+  "stichworte_de": [
+   "Tiere auf Russisch"
+  ],
+  "stichworte_en": [
+   "animals in Russian"
+  ],
+  "titel_de": "Tiere auf Russisch – Haustiere, Bauernhof und Wald",
+  "titel_en": "Animals in Russian – pets, farm animals and forest wildlife",
+  "seitentitel_de": "Tiere auf Russisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Animals in Russian: Vocabulary with Examples",
+  "beschreibung_de": "Собака, кошка, медведь: die wichtigsten Tiere auf Russisch mit Beispielsätzen – von Haustieren bis zum Bären.",
+  "beschreibung_en": "Собака, кошка, медведь: the key animals in Russian with example sentences – from pets to the bear.",
+  "kurz_de": "Die häufigsten Tiere: *собака* (Hund), *кошка* (Katze), *птица* (Vogel), *рыба* (Fisch), *лошадь* (Pferd), *корова* (Kuh), *медведь* (Bär). Nach Haustieren fragst du: **У тебя есть домашние животные?** Antwort: **У меня есть кошка.**",
+  "kurz_en": "The most common animals: *собака* (dog), *кошка* (cat), *птица* (bird), *рыба* (fish), *лошадь* (horse), *корова* (cow), *медведь* (bear). Ask about pets with **У тебя есть домашние животные?** Answer: **У меня есть кошка.**",
+  "bild_titel_de": "Tiere auf Russisch",
+  "bild_titel_en": "Animals in Russian",
+  "bild_unter_de": "Животные",
+  "bild_unter_en": "Животные",
+  "bild_alt_de": "Infografik: russische Tiernamen mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian animal names with English translation",
+  "intro_de": [
+   "Russen lieben ihre Haustiere – fast jede zweite Familie hat eine Katze. Und in Märchen, Sprichwörtern und Zeichentrickfilmen begegnen dir Bär, Wolf und Fuchs auf Schritt und Tritt."
+  ],
+  "intro_en": [
+   "Russians love their pets – almost every other household has a cat. And in fairy tales, proverbs and cartoons you’ll meet the bear, the wolf and the fox at every turn."
+  ],
+  "gruppen": [
+   {
+    "de": "Haustiere",
+    "en": "Pets",
+    "woerter": [
+     [
+      "домашнее животное",
+      "das Haustier",
+      "the pet",
+      "У тебя есть домашние животные?",
+      "Hast du Haustiere?",
+      "Do you have any pets?"
+     ],
+     [
+      "собака",
+      "der Hund",
+      "the dog",
+      "Моя собака любит гулять.",
+      "Mein Hund geht gern spazieren.",
+      "My dog loves going for walks."
+     ],
+     [
+      "кошка / кот",
+      "die Katze / der Kater",
+      "the cat / tomcat",
+      "Кот спит на диване.",
+      "Der Kater schläft auf dem Sofa.",
+      "The cat is asleep on the sofa."
+     ],
+     [
+      "птица",
+      "der Vogel",
+      "the bird",
+      "Птицы поют утром.",
+      "Die Vögel singen morgens.",
+      "The birds sing in the morning."
+     ],
+     [
+      "рыба",
+      "der Fisch",
+      "the fish",
+      "У сына есть аквариум с рыбками.",
+      "Mein Sohn hat ein Aquarium mit Fischen.",
+      "My son has an aquarium with fish."
+     ],
+     [
+      "хомяк",
+      "der Hamster",
+      "the hamster",
+      "Хомяк ест семечки.",
+      "Der Hamster frisst Sonnenblumenkerne.",
+      "The hamster is eating sunflower seeds."
+     ]
+    ]
+   },
+   {
+    "de": "Bauernhof und Wald",
+    "en": "Farm and forest",
+    "woerter": [
+     [
+      "лошадь",
+      "das Pferd",
+      "the horse",
+      "Лошадь бежит по полю.",
+      "Das Pferd läuft über das Feld.",
+      "The horse is running across the field."
+     ],
+     [
+      "корова",
+      "die Kuh",
+      "the cow",
+      "В деревне у бабушки есть корова.",
+      "Oma hat im Dorf eine Kuh.",
+      "Grandma has a cow in the village."
+     ],
+     [
+      "свинья",
+      "das Schwein",
+      "the pig",
+      "Свинья лежит в грязи.",
+      "Das Schwein liegt im Schlamm.",
+      "The pig is lying in the mud."
+     ],
+     [
+      "курица",
+      "das Huhn",
+      "the hen",
+      "Курица несёт яйца.",
+      "Das Huhn legt Eier.",
+      "The hen lays eggs."
+     ],
+     [
+      "медведь",
+      "der Bär",
+      "the bear",
+      "Медведь живёт в лесу.",
+      "Der Bär lebt im Wald.",
+      "The bear lives in the forest."
+     ],
+     [
+      "волк",
+      "der Wolf",
+      "the wolf",
+      "Не бойся, волка здесь нет.",
+      "Keine Angst, hier gibt es keinen Wolf.",
+      "Don’t worry, there’s no wolf here."
+     ],
+     [
+      "лиса",
+      "der Fuchs",
+      "the fox",
+      "В сказках лиса всегда хитрая.",
+      "Im Märchen ist der Fuchs immer schlau.",
+      "In fairy tales the fox is always cunning."
+     ],
+     [
+      "белка",
+      "das Eichhörnchen",
+      "the squirrel",
+      "В парке много белок.",
+      "Im Park gibt es viele Eichhörnchen.",
+      "There are lots of squirrels in the park."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Bei Tieren richtet sich das Geschlecht oft nach dem Wort, nicht nach dem Tier: *собака* ist weiblich, auch wenn es ein Rüde ist. Wer es genau sagen will, nimmt *пёс* (Rüde) oder *кот* (Kater) statt *кошка*.",
+   {
+    "kasten": [
+     "Russische Tiere machen andere Geräusche: Hund *гав-гав*, Katze *мяу*, Kuh *му*, Hahn *кукареку*."
+    ]
+   },
+   "Nach *у меня нет* steht der Genitiv: *У меня нет собаки.* – Ich habe keinen Hund. Mehr dazu in der Übung zu *нет* + Genitiv."
+  ],
+  "merk_en": [
+   "With animals, grammatical gender follows the word, not the animal: *собака* is feminine even for a male dog. To be specific, use *пёс* (male dog) or *кот* (tomcat) instead of *кошка*.",
+   {
+    "kasten": [
+     "Russian animals make different sounds: dog *гав-гав*, cat *мяу*, cow *му*, rooster *кукареку*."
+    ]
+   },
+   "After *у меня нет* use the genitive: *У меня нет собаки.* – I don’t have a dog."
+  ],
+  "faq_de": [
+   [
+    "Wie sagt man „Haustier“ auf Russisch?",
+    "*домашнее животное*, Plural *домашние животные*. Umgangssprachlich auch *питомец*."
+   ],
+   [
+    "Was ist der Unterschied zwischen кошка und кот?",
+    "*кошка* ist die Katze allgemein und das Weibchen, *кот* der Kater. Russen sagen oft *кот*, wenn sie ihr Tier meinen."
+   ],
+   [
+    "Welches Tier ist das Symbol Russlands?",
+    "Der Bär – *медведь*. Wörtlich heißt das „Honig-Wisser“: *мёд* (Honig) + *ведать* (wissen)."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do you say “pet” in Russian?",
+    "*домашнее животное*, plural *домашние животные*. Colloquially also *питомец*."
+   ],
+   [
+    "What’s the difference between кошка and кот?",
+    "*кошка* is a cat in general and the female, *кот* the tomcat. Russians often say *кот* about their own pet."
+   ],
+   [
+    "Which animal symbolises Russia?",
+    "The bear – *медведь*. Literally “the honey knower”: *мёд* (honey) + *ведать* (to know)."
+   ]
+  ]
+ },
+ {
+  "id": "obst-gemuese",
+  "thema": "essen",
+  "niveau": "A1",
+  "ab_de": "2027-04-14",
+  "ab_en": "2027-04-14",
+  "slug_de": "obst-und-gemuese-auf-russisch",
+  "slug_en": "fruit-and-vegetables-in-russian",
+  "stichworte_de": [
+   "Obst und Gemüse auf Russisch"
+  ],
+  "stichworte_en": [
+   "fruit in Russian",
+   "vegetables in Russian"
+  ],
+  "titel_de": "Obst und Gemüse auf Russisch – vom Markt bis zur Datscha",
+  "titel_en": "Fruit and vegetables in Russian – from the market to the dacha",
+  "seitentitel_de": "Obst und Gemüse auf Russisch: Vokabeln",
+  "seitentitel_en": "Fruit and Vegetables in Russian: Vocabulary",
+  "beschreibung_de": "Яблоко, картошка, огурец: Obst und Gemüse auf Russisch mit Beispielsätzen – und wie du auf dem Markt nach Kilo und Preis fragst.",
+  "beschreibung_en": "Яблоко, картошка, огурец: fruit and vegetables in Russian with example sentences – plus how to ask for kilos and prices at the market.",
+  "kurz_de": "Obst heißt **фрукты**, Gemüse **овощи**. Häufige Sorten: *яблоко* (Apfel), *банан*, *апельсин* (Orange), *клубника* (Erdbeere), *картошка* (Kartoffel), *помидор* (Tomate), *огурец* (Gurke), *лук* (Zwiebel). Auf dem Markt sagst du: **Килограмм помидоров, пожалуйста.**",
+  "kurz_en": "Fruit is **фрукты**, vegetables **овощи**. Common ones: *яблоко* (apple), *банан*, *апельсин* (orange), *клубника* (strawberry), *картошка* (potato), *помидор* (tomato), *огурец* (cucumber), *лук* (onion). At the market say: **Килограмм помидоров, пожалуйста.**",
+  "bild_titel_de": "Obst und Gemüse",
+  "bild_titel_en": "Fruit and vegetables",
+  "bild_unter_de": "Фрукты и овощи",
+  "bild_unter_en": "Фрукты и овощи",
+  "bild_alt_de": "Infografik: russische Wörter für Obst und Gemüse mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian words for fruit and vegetables with English translation",
+  "intro_de": [
+   "Gurken, Tomaten, Kartoffeln und Dill – das ist die Grundlage der russischen Küche. Viele Familien bauen ihr Gemüse auf der Datscha selbst an und legen es für den Winter ein."
+  ],
+  "intro_en": [
+   "Cucumbers, tomatoes, potatoes and dill – the backbone of Russian cooking. Many families grow their own vegetables at the dacha and pickle them for winter."
+  ],
+  "gruppen": [
+   {
+    "de": "Obst",
+    "en": "Fruit",
+    "woerter": [
+     [
+      "яблоко",
+      "der Apfel",
+      "the apple",
+      "Я ем яблоко каждый день.",
+      "Ich esse jeden Tag einen Apfel.",
+      "I eat an apple every day."
+     ],
+     [
+      "груша",
+      "die Birne",
+      "the pear",
+      "Груши очень сладкие.",
+      "Die Birnen sind sehr süß.",
+      "The pears are very sweet."
+     ],
+     [
+      "банан",
+      "die Banane",
+      "the banana",
+      "Дайте, пожалуйста, три банана.",
+      "Geben Sie mir bitte drei Bananen.",
+      "Three bananas, please."
+     ],
+     [
+      "апельсин",
+      "die Orange",
+      "the orange",
+      "Апельсиновый сок, пожалуйста.",
+      "Einen Orangensaft, bitte.",
+      "An orange juice, please."
+     ],
+     [
+      "клубника",
+      "die Erdbeeren",
+      "the strawberries",
+      "Летом на даче есть клубника.",
+      "Im Sommer gibt es auf der Datscha Erdbeeren.",
+      "In summer there are strawberries at the dacha."
+     ],
+     [
+      "арбуз",
+      "die Wassermelone",
+      "the watermelon",
+      "В августе все покупают арбузы.",
+      "Im August kaufen alle Wassermelonen.",
+      "In August everyone buys watermelons."
+     ]
+    ]
+   },
+   {
+    "de": "Gemüse",
+    "en": "Vegetables",
+    "woerter": [
+     [
+      "картошка",
+      "die Kartoffeln",
+      "the potatoes",
+      "На ужин картошка с грибами.",
+      "Zum Abendessen gibt es Kartoffeln mit Pilzen.",
+      "Potatoes with mushrooms for dinner."
+     ],
+     [
+      "помидор",
+      "die Tomate",
+      "the tomato",
+      "Салат из помидоров и огурцов.",
+      "Ein Salat aus Tomaten und Gurken.",
+      "A tomato and cucumber salad."
+     ],
+     [
+      "огурец",
+      "die Gurke",
+      "the cucumber",
+      "Бабушка солит огурцы.",
+      "Oma legt Gurken ein.",
+      "Grandma pickles cucumbers."
+     ],
+     [
+      "лук",
+      "die Zwiebel",
+      "the onion",
+      "Без лука, пожалуйста.",
+      "Ohne Zwiebeln, bitte.",
+      "No onion, please."
+     ],
+     [
+      "морковь",
+      "die Karotte",
+      "the carrot",
+      "В борщ кладут морковь и свёклу.",
+      "In den Borschtsch kommen Karotten und Rote Bete.",
+      "Borscht has carrots and beetroot in it."
+     ],
+     [
+      "свёкла",
+      "die Rote Bete",
+      "the beetroot",
+      "Свёкла – главный овощ в борще.",
+      "Rote Bete ist das wichtigste Gemüse im Borschtsch.",
+      "Beetroot is the key vegetable in borscht."
+     ],
+     [
+      "капуста",
+      "der Kohl",
+      "the cabbage",
+      "Щи – суп из капусты.",
+      "Schtschi ist eine Kohlsuppe.",
+      "Shchi is cabbage soup."
+     ],
+     [
+      "укроп",
+      "der Dill",
+      "the dill",
+      "Русские кладут укроп везде.",
+      "Russen geben überall Dill dazu.",
+      "Russians put dill in everything."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*картошка* ist die Alltagsform, *картофель* das formelle Wort (auf Speisekarten und Preisschildern). Beide heißen Kartoffeln und stehen meist im Singular.",
+   {
+    "kasten": [
+     "Mengen stehen mit dem Genitiv: *килограмм яблок*, *полкило клубники*, *пять помидоров*. Auf dem Markt reicht oft: *Сколько стоит килограмм?*"
+    ]
+   },
+   "*клубника* und *морковь* sind Sammelwörter im Singular: *Я люблю клубнику* – Ich mag Erdbeeren."
+  ],
+  "merk_en": [
+   "*картошка* is the everyday word, *картофель* the formal one (on menus and price tags). Both mean potatoes and are usually singular.",
+   {
+    "kasten": [
+     "Quantities take the genitive: *килограмм яблок*, *полкило клубники*, *пять помидоров*. At the market, *Сколько стоит килограмм?* usually does the job."
+    ]
+   },
+   "*клубника* and *морковь* are collective nouns in the singular: *Я люблю клубнику* – I love strawberries."
+  ],
+  "faq_de": [
+   [
+    "Wie frage ich auf dem Markt nach dem Preis?",
+    "*Сколько стоит килограмм?* – Was kostet das Kilo? Oder kurz: *Почём помидоры?*"
+   ],
+   [
+    "Was ist der Unterschied zwischen картошка und картофель?",
+    "Kein Unterschied in der Bedeutung: *картошка* ist umgangssprachlich, *картофель* formell."
+   ],
+   [
+    "Warum sagt man „килограмм яблок“?",
+    "Nach Mengenangaben steht der Genitiv Plural: *яблоко → яблок*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I ask the price at the market?",
+    "*Сколько стоит килограмм?* – How much is a kilo? Or colloquially: *Почём помидоры?*"
+   ],
+   [
+    "What’s the difference between картошка and картофель?",
+    "Same meaning: *картошка* is colloquial, *картофель* formal."
+   ],
+   [
+    "Why is it “килограмм яблок”?",
+    "After quantities Russian uses the genitive plural: *яблоко → яблок*."
+   ]
+  ]
+ },
+ {
+  "id": "einkaufen",
+  "thema": "einkaufen",
+  "niveau": "A1",
+  "ab_de": "2027-04-21",
+  "ab_en": "2027-04-21",
+  "slug_de": "einkaufen-auf-russisch",
+  "slug_en": "shopping-in-russian",
+  "stichworte_de": [
+   "Einkaufen auf Russisch",
+   "im Supermarkt"
+  ],
+  "stichworte_en": [
+   "shopping in Russian",
+   "at the supermarket"
+  ],
+  "titel_de": "Einkaufen auf Russisch – Laden, Preise und Bezahlen",
+  "titel_en": "Shopping in Russian – shops, prices and paying",
+  "seitentitel_de": "Einkaufen auf Russisch: Sätze & Vokabeln",
+  "seitentitel_en": "Shopping in Russian: Phrases and Vocabulary",
+  "beschreibung_de": "Сколько стоит? Die wichtigsten Wörter und Sätze fürs Einkaufen auf Russisch – im Laden, an der Kasse und beim Bezahlen mit Karte.",
+  "beschreibung_en": "Сколько стоит? The key words and phrases for shopping in Russian – in the shop, at the checkout and when paying by card.",
+  "kurz_de": "Nach dem Preis fragst du mit **Сколько стоит?** (eine Sache) oder **Сколько стоят?** (mehrere). Im Laden hilft **Дайте, пожалуйста, …** (Geben Sie mir bitte …). An der Kasse (*касса*) hörst du **Картой или наличными?** – mit Karte oder bar? Eine Tüte heißt **пакет**.",
+  "kurz_en": "Ask the price with **Сколько стоит?** (one item) or **Сколько стоят?** (several). In a shop, **Дайте, пожалуйста, …** (Please give me …) is your friend. At the checkout (*касса*) you’ll hear **Картой или наличными?** – card or cash? A bag is **пакет**.",
+  "bild_titel_de": "Einkaufen auf Russisch",
+  "bild_titel_en": "Shopping in Russian",
+  "bild_unter_de": "Сколько стоит?",
+  "bild_unter_en": "Сколько стоит?",
+  "bild_alt_de": "Infografik: russische Sätze und Wörter fürs Einkaufen",
+  "bild_alt_en": "Infographic: Russian phrases and words for shopping",
+  "intro_de": [
+   "Supermarkt, Kiosk, Markt: Einkaufen ist die erste Situation, in der du auf Reisen Russisch sprichst. Mit diesen Sätzen klappt es ohne Zeigen und Raten."
+  ],
+  "intro_en": [
+   "Supermarket, kiosk, market: shopping is the first situation where you’ll speak Russian on a trip. These phrases get you through without pointing and guessing."
+  ],
+  "gruppen": [
+   {
+    "de": "Im Laden",
+    "en": "In the shop",
+    "woerter": [
+     [
+      "Сколько стоит?",
+      "Wie viel kostet das?",
+      "How much is it?",
+      "Сколько стоит этот сыр?",
+      "Wie viel kostet dieser Käse?",
+      "How much is this cheese?"
+     ],
+     [
+      "Дайте, пожалуйста, …",
+      "Geben Sie mir bitte …",
+      "Please give me …",
+      "Дайте, пожалуйста, хлеб.",
+      "Geben Sie mir bitte ein Brot.",
+      "A loaf of bread, please."
+     ],
+     [
+      "магазин",
+      "der Laden",
+      "the shop",
+      "Магазин работает до десяти.",
+      "Der Laden hat bis zehn geöffnet.",
+      "The shop is open until ten."
+     ],
+     [
+      "супермаркет",
+      "der Supermarkt",
+      "the supermarket",
+      "Супермаркет рядом с домом.",
+      "Der Supermarkt ist neben dem Haus.",
+      "The supermarket is next to the building."
+     ],
+     [
+      "рынок",
+      "der Markt",
+      "the market",
+      "На рынке овощи дешевле.",
+      "Auf dem Markt ist Gemüse billiger.",
+      "Vegetables are cheaper at the market."
+     ],
+     [
+      "дорого / дёшево",
+      "teuer / billig",
+      "expensive / cheap",
+      "Это слишком дорого.",
+      "Das ist zu teuer.",
+      "That’s too expensive."
+     ],
+     [
+      "скидка",
+      "der Rabatt",
+      "the discount",
+      "Сегодня скидка двадцать процентов.",
+      "Heute gibt es zwanzig Prozent Rabatt.",
+      "There’s twenty percent off today."
+     ]
+    ]
+   },
+   {
+    "de": "An der Kasse",
+    "en": "At the checkout",
+    "woerter": [
+     [
+      "касса",
+      "die Kasse",
+      "the checkout",
+      "Где касса?",
+      "Wo ist die Kasse?",
+      "Where’s the checkout?"
+     ],
+     [
+      "платить",
+      "bezahlen",
+      "to pay",
+      "Можно платить картой?",
+      "Kann man mit Karte zahlen?",
+      "Can I pay by card?"
+     ],
+     [
+      "наличные",
+      "das Bargeld",
+      "cash",
+      "У меня нет наличных.",
+      "Ich habe kein Bargeld.",
+      "I don’t have any cash."
+     ],
+     [
+      "карта",
+      "die Karte",
+      "the card",
+      "Картой или наличными?",
+      "Mit Karte oder bar?",
+      "Card or cash?"
+     ],
+     [
+      "пакет",
+      "die Tüte",
+      "the bag",
+      "Пакет нужен? – Нет, спасибо.",
+      "Brauchen Sie eine Tüte? – Nein, danke.",
+      "Do you need a bag? – No, thanks."
+     ],
+     [
+      "чек",
+      "der Kassenbon",
+      "the receipt",
+      "Чек вам нужен?",
+      "Brauchen Sie den Bon?",
+      "Do you need the receipt?"
+     ],
+     [
+      "сдача",
+      "das Wechselgeld",
+      "the change",
+      "Возьмите сдачу.",
+      "Hier ist Ihr Wechselgeld.",
+      "Here’s your change."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*Сколько стоит?* für eine Sache, *Сколько стоят?* für mehrere: *Сколько стоят яблоки?* Auf Märkten hörst du auch *Почём?* – umgangssprachlich für „Wie viel?“.",
+   {
+    "kasten": [
+     "Mit *Дайте, пожалуйста* + Akkusativ bestellst du alles: *Дайте, пожалуйста, воду.* Das klingt im Russischen höflich, nicht zu direkt."
+    ]
+   },
+   "An der Kasse fragt man oft *Пакет нужен?* – Tüten kosten meist extra. Kartenzahlung ist in Städten überall üblich."
+  ],
+  "merk_en": [
+   "*Сколько стоит?* for one item, *Сколько стоят?* for several: *Сколько стоят яблоки?* At markets you’ll also hear *Почём?* – colloquial for “How much?”.",
+   {
+    "kasten": [
+     "*Дайте, пожалуйста* + accusative orders anything: *Дайте, пожалуйста, воду.* In Russian it sounds polite, not pushy."
+    ]
+   },
+   "At the till you’ll often hear *Пакет нужен?* – bags usually cost extra. Card payment is standard everywhere in cities."
+  ],
+  "faq_de": [
+   [
+    "Wie frage ich auf Russisch nach dem Preis?",
+    "*Сколько стоит?* (eine Sache), *Сколько стоят?* (mehrere) oder umgangssprachlich *Почём?*"
+   ],
+   [
+    "Wie sage ich „Ich zahle mit Karte“?",
+    "*Я заплачу картой.* Bar: *наличными*."
+   ],
+   [
+    "Ist „Дайте“ nicht zu unhöflich?",
+    "Nein. *Дайте, пожалуйста, …* ist die normale, höfliche Art, im Laden etwas zu verlangen."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I ask the price in Russian?",
+    "*Сколько стоит?* (one item), *Сколько стоят?* (several) or colloquially *Почём?*"
+   ],
+   [
+    "How do I say “I’ll pay by card”?",
+    "*Я заплачу картой.* Cash: *наличными*."
+   ],
+   [
+    "Isn’t “Дайте” rude?",
+    "No. *Дайте, пожалуйста, …* is the normal, polite way to ask for something in a shop."
+   ]
+  ]
+ },
+ {
+  "id": "ostern",
+  "thema": "feste",
+  "niveau": "A1",
+  "ab_de": "2027-04-28",
+  "ab_en": "2027-04-28",
+  "slug_de": "ostern-auf-russisch",
+  "slug_en": "easter-in-russian",
+  "stichworte_de": [
+   "Ostern auf Russisch",
+   "Христос воскресе"
+  ],
+  "stichworte_en": [
+   "Easter in Russian",
+   "Christ is risen in Russian"
+  ],
+  "titel_de": "Ostern auf Russisch – Bräuche, Wörter und der Ostergruß",
+  "titel_en": "Easter in Russian – traditions, words and the Easter greeting",
+  "seitentitel_de": "Ostern auf Russisch: Wörter & Ostergruß",
+  "seitentitel_en": "Easter in Russian: Words and Greetings",
+  "beschreibung_de": "Христос воскресе! – Воистину воскресе! Die wichtigsten Wörter zum orthodoxen Osterfest auf Russisch: Kulitsch, Pascha, gefärbte Eier und der traditionelle Ostergruß.",
+  "beschreibung_en": "Христос воскресе! – Воистину воскресе! The key words for Orthodox Easter in Russian: kulich, paskha, dyed eggs and the traditional Easter greeting.",
+  "kurz_de": "Ostern heißt **Пасха**. Am Ostersonntag grüßt man sich mit **Христос воскресе!** (Christus ist auferstanden!) und antwortet **Воистину воскресе!** (Er ist wahrhaftig auferstanden!). Dazu gehören *кулич* (Osterbrot), *пасха* (Quarkspeise) und *крашеные яйца* (gefärbte Eier). 2027 fällt das orthodoxe Ostern auf den **2. Mai**.",
+  "kurz_en": "Easter is **Пасха**. On Easter Sunday people greet each other with **Христос воскресе!** (Christ is risen!) and reply **Воистину воскресе!** (He is risen indeed!). Traditions include *кулич* (Easter bread), *пасха* (a sweet curd dish) and *крашеные яйца* (dyed eggs). In 2027 Orthodox Easter falls on **2 May**.",
+  "bild_titel_de": "Ostern auf Russisch",
+  "bild_titel_en": "Easter in Russian",
+  "bild_unter_de": "Христос воскресе!",
+  "bild_unter_en": "Христос воскресе!",
+  "bild_alt_de": "Infografik: russische Wörter zum orthodoxen Osterfest",
+  "bild_alt_en": "Infographic: Russian words for Orthodox Easter",
+  "intro_de": [
+   "Ostern ist das wichtigste Fest der orthodoxen Kirche. Auch wer nicht religiös ist, backt Kulitsch, färbt Eier mit Zwiebelschalen und ruft am Sonntagmorgen *Христос воскресе!*"
+  ],
+  "intro_en": [
+   "Easter is the most important feast in the Orthodox Church. Even non-religious families bake kulich, dye eggs with onion skins and greet each other with *Христос воскресе!* on Sunday morning."
+  ],
+  "gruppen": [
+   {
+    "de": "Das Fest",
+    "en": "The feast",
+    "woerter": [
+     [
+      "Пасха",
+      "Ostern",
+      "Easter",
+      "В этом году Пасха второго мая.",
+      "Dieses Jahr ist Ostern am zweiten Mai.",
+      "This year Easter is on the second of May."
+     ],
+     [
+      "Христос воскресе!",
+      "Christus ist auferstanden!",
+      "Christ is risen!",
+      "Христос воскресе, мама!",
+      "Christus ist auferstanden, Mama!",
+      "Christ is risen, Mum!"
+     ],
+     [
+      "Воистину воскресе!",
+      "Er ist wahrhaftig auferstanden!",
+      "He is risen indeed!",
+      "– Христос воскресе! – Воистину воскресе!",
+      "– Christus ist auferstanden! – Er ist wahrhaftig auferstanden!",
+      "– Christ is risen! – He is risen indeed!"
+     ],
+     [
+      "С Праздником!",
+      "Frohes Fest!",
+      "Happy holiday!",
+      "Со Светлой Пасхой!",
+      "Frohe Ostern!",
+      "Happy Easter!"
+     ],
+     [
+      "церковь",
+      "die Kirche",
+      "the church",
+      "Ночью мы идём в церковь.",
+      "In der Nacht gehen wir in die Kirche.",
+      "At night we go to church."
+     ],
+     [
+      "пост",
+      "die Fastenzeit",
+      "Lent, the fast",
+      "Пост длится семь недель.",
+      "Die Fastenzeit dauert sieben Wochen.",
+      "Lent lasts seven weeks."
+     ],
+     [
+      "Вербное воскресенье",
+      "der Palmsonntag",
+      "Palm Sunday",
+      "В Вербное воскресенье покупают вербу.",
+      "Am Palmsonntag kauft man Weidenkätzchen.",
+      "On Palm Sunday people buy pussy willow."
+     ]
+    ]
+   },
+   {
+    "de": "Auf dem Tisch",
+    "en": "On the table",
+    "woerter": [
+     [
+      "кулич",
+      "der Kulitsch (Osterbrot)",
+      "kulich (Easter bread)",
+      "Бабушка печёт кулич.",
+      "Oma backt einen Kulitsch.",
+      "Grandma is baking a kulich."
+     ],
+     [
+      "пасха",
+      "die Pascha (Quarkspeise)",
+      "paskha (sweet curd dish)",
+      "Пасха делается из творога.",
+      "Die Pascha wird aus Quark gemacht.",
+      "Paskha is made from curd cheese."
+     ],
+     [
+      "яйцо / яйца",
+      "das Ei / die Eier",
+      "egg / eggs",
+      "Мы красим яйца луковой шелухой.",
+      "Wir färben die Eier mit Zwiebelschalen.",
+      "We dye the eggs with onion skins."
+     ],
+     [
+      "красить",
+      "färben",
+      "to dye",
+      "Дети красят яйца в красный цвет.",
+      "Die Kinder färben die Eier rot.",
+      "The children are dyeing the eggs red."
+     ],
+     [
+      "христосоваться",
+      "sich zu Ostern dreimal küssen",
+      "to exchange the Easter kiss",
+      "На Пасху люди христосуются.",
+      "Zu Ostern küsst man sich dreimal.",
+      "At Easter people exchange the triple kiss."
+     ],
+     [
+      "биться яйцами",
+      "Eier titschen",
+      "to tap eggs",
+      "Давай биться яйцами!",
+      "Lass uns Eier titschen!",
+      "Let’s have an egg-tapping contest!"
+     ],
+     [
+      "освящать",
+      "segnen",
+      "to bless",
+      "В субботу освящают куличи.",
+      "Am Samstag werden die Kulitschi gesegnet.",
+      "On Saturday the kulichi are blessed."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Das orthodoxe Ostern richtet sich nach dem julianischen Kalender und liegt meist später als das westliche. 2027: westlich am 28. März, orthodox am **2. Mai**.",
+   {
+    "kasten": [
+     "*Пасха* mit großem П ist das Fest, *пасха* mit kleinem п die süße Quarkspeise in Pyramidenform mit den Buchstaben *ХВ* (*Христос воскресе*)."
+    ]
+   },
+   "*воскресе* ist eine alte kirchenslawische Form. Im modernen Russisch hieße es *воскрес*. Das Wort *воскресенье* (Sonntag) kommt von derselben Wurzel – „Auferstehung“."
+  ],
+  "merk_en": [
+   "Orthodox Easter follows the Julian calendar and usually falls later than Western Easter. In 2027: Western on 28 March, Orthodox on **2 May**.",
+   {
+    "kasten": [
+     "*Пасха* with a capital П is the feast; *пасха* with a small п is the sweet curd pyramid marked *ХВ* (*Христос воскресе*)."
+    ]
+   },
+   "*воскресе* is an old Church Slavonic form; modern Russian would say *воскрес*. The word *воскресенье* (Sunday) comes from the same root – “resurrection”."
+  ],
+  "faq_de": [
+   [
+    "Wie wünscht man auf Russisch frohe Ostern?",
+    "*С Праздником Светлой Пасхи!* oder kurz *С Пасхой!* Am Ostersonntag grüßt man mit *Христос воскресе!*"
+   ],
+   [
+    "Was antwortet man auf „Христос воскресе“?",
+    "*Воистину воскресе!* – Er ist wahrhaftig auferstanden!"
+   ],
+   [
+    "Wann ist das russische Ostern 2027?",
+    "Am 2. Mai 2027 – fünf Wochen nach dem westlichen Ostern."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do you say Happy Easter in Russian?",
+    "*С Праздником Светлой Пасхи!* or simply *С Пасхой!* On Easter Sunday the greeting is *Христос воскресе!*"
+   ],
+   [
+    "What’s the reply to “Христос воскресе”?",
+    "*Воистину воскресе!* – He is risen indeed!"
+   ],
+   [
+    "When is Russian Orthodox Easter 2027?",
+    "On 2 May 2027 – five weeks after Western Easter."
+   ]
+  ]
  }
 ]

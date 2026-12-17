@@ -5205,5 +5205,1796 @@
     "*год* (1), *года* (2–4), *лет* (5+). *лет* comes from *лето* (summer) – years used to be counted in summers."
    ]
   ]
+ },
+ {
+  "id": "hotet-1",
+  "thema": "verben",
+  "niveau": "A1",
+  "ab_de": "2027-04-02",
+  "ab_en": "2027-04-02",
+  "slug_de": "russisch-hotet-uebung",
+  "slug_en": "russian-hotet-exercise",
+  "stichworte_de": [
+   "хотеть konjugieren",
+   "хочу"
+  ],
+  "stichworte_en": [
+   "хотеть conjugation",
+   "хочу"
+  ],
+  "titel_de": "хотеть (wollen) konjugieren – Übung mit Lösungen",
+  "titel_en": "Russian хотеть (to want) conjugation – exercise with answers",
+  "kurz_titel_de": "хотеть – wollen",
+  "kurz_titel_en": "хотеть – to want",
+  "seitentitel_de": "хотеть Übung mit Lösungen (A1)",
+  "seitentitel_en": "Хотеть Exercise with Answers (A1)",
+  "beschreibung_de": "Я хочу, ты хочешь, мы хотим: das unregelmäßige Verb хотеть im Präsens, mit Beispielen, 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Я хочу, ты хочешь, мы хотим: the irregular verb хотеть in the present tense, with examples, 12 practice sentences and answers.",
+  "kurz_de": "**хотеть** (wollen) ist halb unregelmäßig: im Singular **хочу, хочешь, хочет**, im Plural **хотим, хотите, хотят**. Danach steht ein **Infinitiv** (*Я хочу спать*) oder ein **Akkusativ** (*Я хочу кофе*). Höflicher als *хочу* ist **Я хотел бы …** / **Я хотела бы …** – Ich hätte gern …",
+  "kurz_en": "**хотеть** (to want) is half irregular: singular **хочу, хочешь, хочет**, plural **хотим, хотите, хотят**. It’s followed by an **infinitive** (*Я хочу спать*) or an **accusative** (*Я хочу кофе*). More polite than *хочу* is **Я хотел бы …** / **Я хотела бы …** – I’d like …",
+  "bild_titel_de": "хотеть – wollen",
+  "bild_titel_en": "хотеть – to want",
+  "bild_unter_de": "Я хочу …",
+  "bild_unter_en": "Я хочу …",
+  "bild_alt_de": "Infografik: Konjugation des russischen Verbs хотеть",
+  "bild_alt_en": "Infographic: conjugation of the Russian verb хотеть",
+  "tafel_de": [
+   [
+    "я",
+    "хочу"
+   ],
+   [
+    "ты",
+    "хочешь"
+   ],
+   [
+    "он / она",
+    "хочет"
+   ],
+   [
+    "мы",
+    "хотим"
+   ],
+   [
+    "вы",
+    "хотите"
+   ],
+   [
+    "они",
+    "хотят"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "я",
+    "хочу"
+   ],
+   [
+    "ты",
+    "хочешь"
+   ],
+   [
+    "он / она",
+    "хочет"
+   ],
+   [
+    "мы",
+    "хотим"
+   ],
+   [
+    "вы",
+    "хотите"
+   ],
+   [
+    "они",
+    "хотят"
+   ]
+  ],
+  "intro_de": [
+   "*Хочу* ist eines der ersten Wörter, die man auf Russisch braucht: im Café, im Laden, bei Plänen fürs Wochenende. Der Haken: Singular und Plural sehen unterschiedlich aus."
+  ],
+  "intro_en": [
+   "*Хочу* is one of the first words you need in Russian: in cafés, in shops, when making plans. The catch: the singular and plural look different."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Person",
+     "хотеть",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*хочу*",
+      "*Я хочу чай.*"
+     ],
+     [
+      "ты",
+      "*хочешь*",
+      "*Ты хочешь есть?*"
+     ],
+     [
+      "он / она",
+      "*хочет*",
+      "*Она хочет спать.*"
+     ],
+     [
+      "мы",
+      "*хотим*",
+      "*Мы хотим в кино.*"
+     ],
+     [
+      "вы",
+      "*хотите*",
+      "*Что вы хотите?*"
+     ],
+     [
+      "они",
+      "*хотят*",
+      "*Они хотят домой.*"
+     ]
+    ]
+   },
+   "Im Singular wechselt *т* zu *ч* (*хочу, хочешь, хочет*), im Plural bleibt *т* (*хотим, хотите, хотят*). Die Betonung springt im Plural ans Ende. Mit Richtung geht es auch ohne Verb: *Я хочу домой.* – Ich will nach Hause."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Person",
+     "хотеть",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*хочу*",
+      "*Я хочу чай.*"
+     ],
+     [
+      "ты",
+      "*хочешь*",
+      "*Ты хочешь есть?*"
+     ],
+     [
+      "он / она",
+      "*хочет*",
+      "*Она хочет спать.*"
+     ],
+     [
+      "мы",
+      "*хотим*",
+      "*Мы хотим в кино.*"
+     ],
+     [
+      "вы",
+      "*хотите*",
+      "*Что вы хотите?*"
+     ],
+     [
+      "они",
+      "*хотят*",
+      "*Они хотят домой.*"
+     ]
+    ]
+   },
+   "In the singular *т* becomes *ч* (*хочу, хочешь, хочет*); in the plural it stays *т* (*хотим, хотите, хотят*). With a destination you don’t need a verb of motion: *Я хочу домой.* – I want to go home."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Я ___ кофе с молоком.",
+    "loesung": "хочу",
+    "optionen": [
+     "хочу",
+     "хотим",
+     "хочет"
+    ],
+    "de": "Ich möchte Kaffee mit Milch.",
+    "en": "I’d like coffee with milk.",
+    "warum_de": "*я* → *хочу*.",
+    "warum_en": "*я* → *хочу*."
+   },
+   {
+    "satz": "Что ты ___ на ужин?",
+    "loesung": "хочешь",
+    "optionen": [
+     "хочешь",
+     "хотите",
+     "хочет"
+    ],
+    "de": "Was möchtest du zum Abendessen?",
+    "en": "What do you want for dinner?",
+    "warum_de": "*ты* → *хочешь*.",
+    "warum_en": "*ты* → *хочешь*."
+   },
+   {
+    "satz": "Мы ___ поехать в Петербург.",
+    "loesung": "хотим",
+    "optionen": [
+     "хотим",
+     "хочем",
+     "хотят"
+    ],
+    "de": "Wir wollen nach Sankt Petersburg fahren.",
+    "en": "We want to go to St Petersburg.",
+    "warum_de": "Plural mit *т*: *хотим* (nicht *хочем*).",
+    "warum_en": "Plural keeps *т*: *хотим* (not *хочем*)."
+   },
+   {
+    "satz": "Дети ___ спать.",
+    "loesung": "хотят",
+    "optionen": [
+     "хотят",
+     "хочут",
+     "хочет"
+    ],
+    "de": "Die Kinder wollen schlafen.",
+    "en": "The children want to sleep.",
+    "warum_de": "*они* → *хотят*.",
+    "warum_en": "*они* → *хотят*."
+   },
+   {
+    "satz": "Вы ___ чай или кофе?",
+    "loesung": "хотите",
+    "optionen": [
+     "хотите",
+     "хочете",
+     "хочешь"
+    ],
+    "de": "Möchten Sie Tee oder Kaffee?",
+    "en": "Would you like tea or coffee?",
+    "warum_de": "*вы* → *хотите*.",
+    "warum_en": "*вы* → *хотите*."
+   },
+   {
+    "satz": "Анна ___ учить японский.",
+    "loesung": "хочет",
+    "optionen": [
+     "хочет",
+     "хотит",
+     "хочу"
+    ],
+    "de": "Anna will Japanisch lernen.",
+    "en": "Anna wants to learn Japanese.",
+    "warum_de": "*она* → *хочет*.",
+    "warum_en": "*она* → *хочет*."
+   },
+   {
+    "satz": "Я очень ___ домой.",
+    "loesung": "хочу",
+    "optionen": [
+     "хочу",
+     "хотю",
+     "хотел"
+    ],
+    "de": "Ich will unbedingt nach Hause.",
+    "en": "I really want to go home.",
+    "warum_de": "*я* → *хочу*; nach Hause ohne Bewegungsverb.",
+    "warum_en": "*я* → *хочу*; no verb of motion needed."
+   },
+   {
+    "satz": "Ты не ___ пойти с нами?",
+    "loesung": "хочешь",
+    "optionen": [
+     "хочешь",
+     "хотишь",
+     "хотим"
+    ],
+    "de": "Willst du nicht mit uns kommen?",
+    "en": "Don’t you want to come with us?",
+    "warum_de": "*ты* → *хочешь*.",
+    "warum_en": "*ты* → *хочешь*."
+   },
+   {
+    "satz": "Мои друзья ___ в Москву летом.",
+    "loesung": "хотят",
+    "optionen": [
+     "хотят",
+     "хочут",
+     "хотим"
+    ],
+    "de": "Meine Freunde wollen im Sommer nach Moskau.",
+    "en": "My friends want to go to Moscow in summer.",
+    "warum_de": "*мои друзья* = *они* → *хотят*.",
+    "warum_en": "*мои друзья* = *они* → *хотят*."
+   },
+   {
+    "satz": "Я бы ___ заказать столик. (Mann)",
+    "loesung": "хотел",
+    "optionen": [
+     "хотел",
+     "хочу",
+     "хотела"
+    ],
+    "de": "Ich würde gern einen Tisch reservieren.",
+    "en": "I’d like to book a table.",
+    "warum_de": "Höflich: *хотел бы* (Mann), *хотела бы* (Frau).",
+    "warum_en": "Polite: *хотел бы* (man), *хотела бы* (woman)."
+   },
+   {
+    "satz": "Мы не ___ ждать.",
+    "loesung": "хотим",
+    "optionen": [
+     "хотим",
+     "хотите",
+     "хочем"
+    ],
+    "de": "Wir wollen nicht warten.",
+    "en": "We don’t want to wait.",
+    "warum_de": "*мы* → *хотим*.",
+    "warum_en": "*мы* → *хотим*."
+   },
+   {
+    "satz": "Он ___ новую машину.",
+    "loesung": "хочет",
+    "optionen": [
+     "хочет",
+     "хочит",
+     "хотят"
+    ],
+    "de": "Er will ein neues Auto.",
+    "en": "He wants a new car.",
+    "warum_de": "*он* → *хочет*; danach Akkusativ *новую машину*.",
+    "warum_en": "*он* → *хочет*; then accusative *новую машину*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Ist хотеть unregelmäßig?",
+    "Ja, teilweise: Im Singular endet es wie ein e-Verb mit *ч* (*хочу, хочешь, хочет*), im Plural wie ein i-Verb mit *т* (*хотим, хотите, хотят*)."
+   ],
+   [
+    "Wie sage ich höflich „Ich hätte gern …“?",
+    "*Я хотел бы …* (Mann) oder *Я хотела бы …* (Frau). Im Café reicht auch *Мне, пожалуйста, …*"
+   ],
+   [
+    "Heißt es „я хочу кофе“ oder „я хочу кофу“?",
+    "*кофе* ist unveränderlich: *Я хочу кофе.* Andere weibliche Wörter gehen in den Akkusativ: *Я хочу воду.*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "Is хотеть irregular?",
+    "Partly: in the singular it ends like an e-verb with *ч* (*хочу, хочешь, хочет*), in the plural like an i-verb with *т* (*хотим, хотите, хотят*)."
+   ],
+   [
+    "How do I politely say “I’d like …”?",
+    "*Я хотел бы …* (man) or *Я хотела бы …* (woman). In a café *Мне, пожалуйста, …* also works."
+   ],
+   [
+    "Is it “я хочу кофе” or “я хочу кофу”?",
+    "*кофе* never changes: *Я хочу кофе.* Other feminine nouns take the accusative: *Я хочу воду.*"
+   ]
+  ]
+ },
+ {
+  "id": "moch-1",
+  "thema": "verben",
+  "niveau": "A1",
+  "ab_de": "2027-04-09",
+  "ab_en": "2027-04-09",
+  "slug_de": "russisch-moch-uebung",
+  "slug_en": "russian-moch-exercise",
+  "stichworte_de": [
+   "мочь konjugieren",
+   "können auf Russisch"
+  ],
+  "stichworte_en": [
+   "мочь conjugation",
+   "can in Russian"
+  ],
+  "titel_de": "мочь (können) konjugieren – Übung mit Lösungen",
+  "titel_en": "Russian мочь (can) conjugation – exercise with answers",
+  "kurz_titel_de": "мочь – können",
+  "kurz_titel_en": "мочь – can",
+  "seitentitel_de": "мочь Übung mit Lösungen (A1)",
+  "seitentitel_en": "Мочь Exercise with Answers (A1)",
+  "beschreibung_de": "Я могу, ты можешь, мы можем: das Verb мочь im Präsens und in der Vergangenheit – plus der Unterschied zu уметь, mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Я могу, ты можешь, мы можем: the verb мочь in the present and past – plus how it differs from уметь, with 12 practice sentences and answers.",
+  "kurz_de": "**мочь** (können) wechselt zwischen *г* und *ж*: **могу, можешь, может, можем, можете, могут**. Vergangenheit: **мог, могла, могли**. *мочь* heißt „können“ im Sinne von **möglich sein / dürfen**: *Я не могу прийти.* Gelernte Fähigkeiten drückt man mit **уметь** aus: *Я умею плавать.*",
+  "kurz_en": "**мочь** (can) alternates *г* and *ж*: **могу, можешь, может, можем, можете, могут**. Past: **мог, могла, могли**. *мочь* means “can” in the sense of **being able / allowed**: *Я не могу прийти.* Learned skills use **уметь**: *Я умею плавать.*",
+  "bild_titel_de": "мочь – können",
+  "bild_titel_en": "мочь – can",
+  "bild_unter_de": "Я могу …",
+  "bild_unter_en": "Я могу …",
+  "bild_alt_de": "Infografik: Konjugation des russischen Verbs мочь",
+  "bild_alt_en": "Infographic: conjugation of the Russian verb мочь",
+  "tafel_de": [
+   [
+    "я",
+    "могу"
+   ],
+   [
+    "ты",
+    "можешь"
+   ],
+   [
+    "он / она",
+    "может"
+   ],
+   [
+    "мы",
+    "можем"
+   ],
+   [
+    "вы",
+    "можете"
+   ],
+   [
+    "они",
+    "могут"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "я",
+    "могу"
+   ],
+   [
+    "ты",
+    "можешь"
+   ],
+   [
+    "он / она",
+    "может"
+   ],
+   [
+    "мы",
+    "можем"
+   ],
+   [
+    "вы",
+    "можете"
+   ],
+   [
+    "они",
+    "могут"
+   ]
+  ],
+  "intro_de": [
+   "„Kannst du mir helfen?“ – „Ich kann heute nicht.“ Ohne *мочь* kommst du durch keinen Alltag. Das Verb ist kurz, aber unregelmäßig – mit etwas Übung sitzt es."
+  ],
+  "intro_en": [
+   "“Can you help me?” – “I can’t today.” You won’t get through a day without *мочь*. It’s short but irregular – with a little practice it sticks."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Person",
+     "мочь",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*могу*",
+      "*Я могу помочь.*"
+     ],
+     [
+      "ты",
+      "*можешь*",
+      "*Ты можешь позвонить?*"
+     ],
+     [
+      "он / она",
+      "*может*",
+      "*Он не может прийти.*"
+     ],
+     [
+      "мы",
+      "*можем*",
+      "*Мы можем встретиться.*"
+     ],
+     [
+      "вы",
+      "*можете*",
+      "*Вы можете повторить?*"
+     ],
+     [
+      "они",
+      "*могут*",
+      "*Они могут подождать.*"
+     ]
+    ]
+   },
+   "*г* steht bei *я* und *они* (*могу, могут*), *ж* bei allen anderen. Vergangenheit: *мог* (er), *могла* (sie), *могли* (Plural). *Можно?* (Darf man?) ist die unpersönliche Form: *Можно войти?* – Darf ich reinkommen?"
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Person",
+     "мочь",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*могу*",
+      "*Я могу помочь.*"
+     ],
+     [
+      "ты",
+      "*можешь*",
+      "*Ты можешь позвонить?*"
+     ],
+     [
+      "он / она",
+      "*может*",
+      "*Он не может прийти.*"
+     ],
+     [
+      "мы",
+      "*можем*",
+      "*Мы можем встретиться.*"
+     ],
+     [
+      "вы",
+      "*можете*",
+      "*Вы можете повторить?*"
+     ],
+     [
+      "они",
+      "*могут*",
+      "*Они могут подождать.*"
+     ]
+    ]
+   },
+   "*г* appears with *я* and *они* (*могу, могут*), *ж* everywhere else. Past: *мог* (he), *могла* (she), *могли* (plural). *Можно?* (May I?) is the impersonal form: *Можно войти?* – May I come in?"
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Я не ___ прийти завтра.",
+    "loesung": "могу",
+    "optionen": [
+     "могу",
+     "можу",
+     "может"
+    ],
+    "de": "Ich kann morgen nicht kommen.",
+    "en": "I can’t come tomorrow.",
+    "warum_de": "*я* → *могу* (mit *г*).",
+    "warum_en": "*я* → *могу* (with *г*)."
+   },
+   {
+    "satz": "Ты ___ мне помочь?",
+    "loesung": "можешь",
+    "optionen": [
+     "можешь",
+     "могешь",
+     "можете"
+    ],
+    "de": "Kannst du mir helfen?",
+    "en": "Can you help me?",
+    "warum_de": "*ты* → *можешь* (mit *ж*).",
+    "warum_en": "*ты* → *можешь* (with *ж*)."
+   },
+   {
+    "satz": "Вы ___ повторить, пожалуйста?",
+    "loesung": "можете",
+    "optionen": [
+     "можете",
+     "могете",
+     "можешь"
+    ],
+    "de": "Können Sie das bitte wiederholen?",
+    "en": "Could you repeat that, please?",
+    "warum_de": "*вы* → *можете*.",
+    "warum_en": "*вы* → *можете*."
+   },
+   {
+    "satz": "Они не ___ найти гостиницу.",
+    "loesung": "могут",
+    "optionen": [
+     "могут",
+     "можут",
+     "может"
+    ],
+    "de": "Sie können das Hotel nicht finden.",
+    "en": "They can’t find the hotel.",
+    "warum_de": "*они* → *могут* (mit *г*).",
+    "warum_en": "*они* → *могут* (with *г*)."
+   },
+   {
+    "satz": "Мы ___ встретиться в субботу.",
+    "loesung": "можем",
+    "optionen": [
+     "можем",
+     "могем",
+     "могут"
+    ],
+    "de": "Wir können uns am Samstag treffen.",
+    "en": "We can meet on Saturday.",
+    "warum_de": "*мы* → *можем*.",
+    "warum_en": "*мы* → *можем*."
+   },
+   {
+    "satz": "Она ___ работать из дома.",
+    "loesung": "может",
+    "optionen": [
+     "может",
+     "могет",
+     "можем"
+    ],
+    "de": "Sie kann von zu Hause arbeiten.",
+    "en": "She can work from home.",
+    "warum_de": "*она* → *может*.",
+    "warum_en": "*она* → *может*."
+   },
+   {
+    "satz": "Вчера я не ___ позвонить. (Frau)",
+    "loesung": "могла",
+    "optionen": [
+     "могла",
+     "мог",
+     "могли"
+    ],
+    "de": "Gestern konnte ich nicht anrufen.",
+    "en": "I couldn’t call yesterday.",
+    "warum_de": "Vergangenheit, weiblich → *могла*.",
+    "warum_en": "Past tense, feminine → *могла*."
+   },
+   {
+    "satz": "Он не ___ спать всю ночь.",
+    "loesung": "мог",
+    "optionen": [
+     "мог",
+     "могла",
+     "может"
+    ],
+    "de": "Er konnte die ganze Nacht nicht schlafen.",
+    "en": "He couldn’t sleep all night.",
+    "warum_de": "Vergangenheit, männlich → *мог*.",
+    "warum_en": "Past tense, masculine → *мог*."
+   },
+   {
+    "satz": "___ войти? (Darf man …?)",
+    "loesung": "Можно",
+    "optionen": [
+     "Можно",
+     "Могу",
+     "Может"
+    ],
+    "de": "Darf ich reinkommen?",
+    "en": "May I come in?",
+    "warum_de": "Unpersönlich: *Можно …?* – Darf man …?",
+    "warum_en": "Impersonal: *Можно …?* – May I …?"
+   },
+   {
+    "satz": "Мой сын уже ___ читать.",
+    "loesung": "умеет",
+    "optionen": [
+     "умеет",
+     "может",
+     "могут"
+    ],
+    "de": "Mein Sohn kann schon lesen.",
+    "en": "My son can already read.",
+    "warum_de": "Gelernte Fähigkeit → *уметь*.",
+    "warum_en": "Learned skill → *уметь*."
+   },
+   {
+    "satz": "Извините, я не ___ говорить, я за рулём.",
+    "loesung": "могу",
+    "optionen": [
+     "могу",
+     "умею",
+     "можем"
+    ],
+    "de": "Entschuldigung, ich kann nicht sprechen, ich fahre gerade.",
+    "en": "Sorry, I can’t talk, I’m driving.",
+    "warum_de": "Situation, nicht Fähigkeit → *мочь*.",
+    "warum_en": "Circumstance, not skill → *мочь*."
+   },
+   {
+    "satz": "Вы ___ сказать, где метро?",
+    "loesung": "можете",
+    "optionen": [
+     "можете",
+     "умеете",
+     "может"
+    ],
+    "de": "Können Sie mir sagen, wo die Metro ist?",
+    "en": "Can you tell me where the metro is?",
+    "warum_de": "Höfliche Bitte → *можете*.",
+    "warum_en": "Polite request → *можете*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen мочь und уметь?",
+    "*уметь* = etwas gelernt haben (*Я умею плавать*). *мочь* = in der Lage sein oder dürfen, je nach Situation (*Я не могу плавать – вода холодная*)."
+   ],
+   [
+    "Wie bilde ich die Vergangenheit von мочь?",
+    "*мог* (männlich), *могла* (weiblich), *могло* (sächlich), *могли* (Plural)."
+   ],
+   [
+    "Was bedeutet „можно“?",
+    "„Man darf / man kann“: *Можно?* – Darf ich? *Здесь можно курить?* – Darf man hier rauchen?"
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between мочь and уметь?",
+    "*уметь* = have learned how (*Я умею плавать*). *мочь* = be able or allowed in a given situation (*Я не могу плавать – вода холодная*)."
+   ],
+   [
+    "How do I form the past of мочь?",
+    "*мог* (masculine), *могла* (feminine), *могло* (neuter), *могли* (plural)."
+   ],
+   [
+    "What does “можно” mean?",
+    "“One may / it’s possible”: *Можно?* – May I? *Здесь можно курить?* – Is smoking allowed here?"
+   ]
+  ]
+ },
+ {
+  "id": "idti-ehat-1",
+  "thema": "bewegung",
+  "niveau": "A2",
+  "ab_de": "2027-04-16",
+  "ab_en": "2027-04-16",
+  "slug_de": "idti-oder-ehat-uebung",
+  "slug_en": "idti-vs-ehat-exercise",
+  "stichworte_de": [
+   "идти oder ехать",
+   "gehen oder fahren"
+  ],
+  "stichworte_en": [
+   "идти vs ехать",
+   "walk or ride"
+  ],
+  "titel_de": "идти oder ехать? – Übung mit Lösungen",
+  "titel_en": "Идти vs ехать – Russian exercise with answers",
+  "kurz_titel_de": "идти oder ехать?",
+  "kurz_titel_en": "идти or ехать?",
+  "seitentitel_de": "идти oder ехать Übung mit Lösungen (A2)",
+  "seitentitel_en": "Идти vs Ехать Exercise with Answers (A2)",
+  "beschreibung_de": "Я иду, я еду: wann du auf Russisch идти und wann ехать sagst – beide Verben im Präsens, mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Я иду, я еду: when to say идти and when ехать in Russian – both verbs in the present, with 12 practice sentences and answers.",
+  "kurz_de": "**идти** heißt gehen **zu Fuß**: *Я иду в магазин.* **ехать** heißt fahren **mit einem Verkehrsmittel**: *Я еду на работу на метро.* Präsens: **иду, идёшь, идёт, идём, идёте, идут** und **еду, едешь, едет, едем, едете, едут**. Beide beschreiben eine Bewegung in eine Richtung, gerade jetzt.",
+  "kurz_en": "**идти** means to go **on foot**: *Я иду в магазин.* **ехать** means to go **by vehicle**: *Я еду на работу на метро.* Present: **иду, идёшь, идёт, идём, идёте, идут** and **еду, едешь, едет, едем, едете, едут**. Both describe one-way movement happening now.",
+  "bild_titel_de": "идти oder ехать?",
+  "bild_titel_en": "идти or ехать?",
+  "bild_unter_de": "zu Fuß oder gefahren?",
+  "bild_unter_en": "on foot or by vehicle?",
+  "bild_alt_de": "Infografik: Unterschied zwischen идти und ехать im Russischen",
+  "bild_alt_en": "Infographic: the difference between идти and ехать in Russian",
+  "tafel_de": [
+   [
+    "ich gehe (zu Fuß)",
+    "я иду"
+   ],
+   [
+    "ich fahre",
+    "я еду"
+   ],
+   [
+    "wohin gehst du?",
+    "куда ты идёшь?"
+   ],
+   [
+    "wir fahren mit dem Bus",
+    "мы едем на автобусе"
+   ],
+   [
+    "sie gehen nach Hause",
+    "они идут домой"
+   ],
+   [
+    "sie fahren ans Meer",
+    "они едут на море"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I’m walking",
+    "я иду"
+   ],
+   [
+    "I’m going (by vehicle)",
+    "я еду"
+   ],
+   [
+    "where are you going?",
+    "куда ты идёшь?"
+   ],
+   [
+    "we’re going by bus",
+    "мы едем на автобусе"
+   ],
+   [
+    "they’re walking home",
+    "они идут домой"
+   ],
+   [
+    "they’re going to the seaside",
+    "они едут на море"
+   ]
+  ],
+  "intro_de": [
+   "Im Deutschen „geht“ man auch zur Arbeit, wenn man mit der Bahn fährt. Im Russischen nicht: Sobald ein Fahrzeug im Spiel ist, heißt es *ехать*. Die Hintergründe stehen im Ratgeber zu den Bewegungsverben."
+  ],
+  "intro_en": [
+   "English says “I’m going to work” whether you walk or drive. Russian doesn’t: as soon as a vehicle is involved, it’s *ехать*."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Person",
+     "идти (zu Fuß)",
+     "ехать (gefahren)"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*иду*",
+      "*еду*"
+     ],
+     [
+      "ты",
+      "*идёшь*",
+      "*едешь*"
+     ],
+     [
+      "он / она",
+      "*идёт*",
+      "*едет*"
+     ],
+     [
+      "мы",
+      "*идём*",
+      "*едем*"
+     ],
+     [
+      "вы",
+      "*идёте*",
+      "*едете*"
+     ],
+     [
+      "они",
+      "*идут*",
+      "*едут*"
+     ]
+    ]
+   },
+   "Wohin? steht mit *в / на* + Akkusativ: *Я иду в парк. Мы едем на дачу.* Womit? mit *на* + Präpositiv: *на автобусе, на поезде, на машине*. Auch Regen, Filme und Unterricht „gehen“: *Идёт дождь. Идёт фильм.*"
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Person",
+     "идти (on foot)",
+     "ехать (by vehicle)"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*иду*",
+      "*еду*"
+     ],
+     [
+      "ты",
+      "*идёшь*",
+      "*едешь*"
+     ],
+     [
+      "он / она",
+      "*идёт*",
+      "*едет*"
+     ],
+     [
+      "мы",
+      "*идём*",
+      "*едем*"
+     ],
+     [
+      "вы",
+      "*идёте*",
+      "*едете*"
+     ],
+     [
+      "они",
+      "*идут*",
+      "*едут*"
+     ]
+    ]
+   },
+   "Where to? *в / на* + accusative: *Я иду в парк. Мы едем на дачу.* By what? *на* + prepositional: *на автобусе, на поезде, на машине*. Rain, films and lessons also “go”: *Идёт дождь. Идёт фильм.*"
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Я ___ в магазин, он рядом.",
+    "loesung": "иду",
+    "optionen": [
+     "иду",
+     "еду"
+    ],
+    "de": "Ich gehe in den Laden, er ist gleich nebenan.",
+    "en": "I’m walking to the shop, it’s close by.",
+    "warum_de": "Zu Fuß → *идти*.",
+    "warum_en": "On foot → *идти*."
+   },
+   {
+    "satz": "Мы ___ в Москву на поезде.",
+    "loesung": "едем",
+    "optionen": [
+     "едем",
+     "идём"
+    ],
+    "de": "Wir fahren mit dem Zug nach Moskau.",
+    "en": "We’re going to Moscow by train.",
+    "warum_de": "Zug → *ехать*.",
+    "warum_en": "Train → *ехать*."
+   },
+   {
+    "satz": "Куда ты ___? – Домой, пешком.",
+    "loesung": "идёшь",
+    "optionen": [
+     "идёшь",
+     "едешь"
+    ],
+    "de": "Wohin gehst du? – Nach Hause, zu Fuß.",
+    "en": "Where are you going? – Home, on foot.",
+    "warum_de": "*пешком* (zu Fuß) → *идти*.",
+    "warum_en": "*пешком* (on foot) → *идти*."
+   },
+   {
+    "satz": "Она ___ на работу на метро.",
+    "loesung": "едет",
+    "optionen": [
+     "едет",
+     "идёт"
+    ],
+    "de": "Sie fährt mit der Metro zur Arbeit.",
+    "en": "She takes the metro to work.",
+    "warum_de": "Metro → *ехать*.",
+    "warum_en": "Metro → *ехать*."
+   },
+   {
+    "satz": "Смотри, ___ дождь.",
+    "loesung": "идёт",
+    "optionen": [
+     "идёт",
+     "едет"
+    ],
+    "de": "Schau, es regnet.",
+    "en": "Look, it’s raining.",
+    "warum_de": "Fester Ausdruck: *идёт дождь*.",
+    "warum_en": "Fixed phrase: *идёт дождь*."
+   },
+   {
+    "satz": "Летом они ___ на море.",
+    "loesung": "едут",
+    "optionen": [
+     "едут",
+     "идут"
+    ],
+    "de": "Im Sommer fahren sie ans Meer.",
+    "en": "In summer they’re going to the seaside.",
+    "warum_de": "Weite Reise → *ехать*.",
+    "warum_en": "Long trip → *ехать*."
+   },
+   {
+    "satz": "Дети ___ в школу через парк.",
+    "loesung": "идут",
+    "optionen": [
+     "идут",
+     "едут"
+    ],
+    "de": "Die Kinder gehen durch den Park zur Schule.",
+    "en": "The kids are walking to school through the park.",
+    "warum_de": "Durch den Park, zu Fuß → *идти*.",
+    "warum_en": "Through the park, on foot → *идти*."
+   },
+   {
+    "satz": "Вы ___ на такси?",
+    "loesung": "едете",
+    "optionen": [
+     "едете",
+     "идёте"
+    ],
+    "de": "Fahren Sie mit dem Taxi?",
+    "en": "Are you going by taxi?",
+    "warum_de": "Taxi → *ехать*.",
+    "warum_en": "Taxi → *ехать*."
+   },
+   {
+    "satz": "Я ___ к врачу, он в соседнем доме.",
+    "loesung": "иду",
+    "optionen": [
+     "иду",
+     "еду"
+    ],
+    "de": "Ich gehe zum Arzt, er ist im Nachbarhaus.",
+    "en": "I’m going to the doctor’s, it’s next door.",
+    "warum_de": "Nebenan, zu Fuß → *идти*.",
+    "warum_en": "Next door, on foot → *идти*."
+   },
+   {
+    "satz": "Автобус ___ до центра?",
+    "loesung": "едет",
+    "optionen": [
+     "едет",
+     "идёт"
+    ],
+    "de": "Fährt der Bus bis ins Zentrum?",
+    "en": "Does the bus go to the centre?",
+    "warum_de": "Fahrzeug selbst → *ехать* (umgangssprachlich auch *идёт*).",
+    "warum_en": "The vehicle itself → *ехать* (colloquially also *идёт*)."
+   },
+   {
+    "satz": "Мы ___ в кино. Пойдёшь с нами? (zu Fuß)",
+    "loesung": "идём",
+    "optionen": [
+     "идём",
+     "едем"
+    ],
+    "de": "Wir gehen ins Kino. Kommst du mit?",
+    "en": "We’re going to the cinema. Coming with us?",
+    "warum_de": "Zu Fuß → *идём*.",
+    "warum_en": "On foot → *идём*."
+   },
+   {
+    "satz": "Папа ___ на дачу на машине.",
+    "loesung": "едет",
+    "optionen": [
+     "едет",
+     "идёт"
+    ],
+    "de": "Papa fährt mit dem Auto zur Datscha.",
+    "en": "Dad’s driving to the dacha.",
+    "warum_de": "Auto → *ехать*.",
+    "warum_en": "Car → *ехать*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen идти und ехать?",
+    "*идти* = zu Fuß gehen, *ехать* = mit einem Verkehrsmittel fahren. Beide meinen eine Bewegung in eine Richtung."
+   ],
+   [
+    "Kann man „идёт дождь“ wörtlich nehmen?",
+    "Ja: „Es geht Regen“. Auch Schnee, Filme und Unterricht „gehen“: *идёт снег, идёт фильм, идёт урок*."
+   ],
+   [
+    "Und was ist mit ходить und ездить?",
+    "Das sind die Partner für regelmäßige Bewegungen und Hin-und-zurück: *Я хожу в спортзал. Мы ездим на дачу.*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between идти and ехать?",
+    "*идти* = go on foot, *ехать* = go by vehicle. Both describe one-way movement."
+   ],
+   [
+    "Does “идёт дождь” really say rain “walks”?",
+    "Literally, yes. Snow, films and lessons also “go”: *идёт снег, идёт фильм, идёт урок*."
+   ],
+   [
+    "What about ходить and ездить?",
+    "They’re the partners for habitual and round-trip movement: *Я хожу в спортзал. Мы ездим на дачу.*"
+   ]
+  ]
+ },
+ {
+  "id": "nravitsja-1",
+  "thema": "verben",
+  "niveau": "A1",
+  "ab_de": "2027-04-23",
+  "ab_en": "2027-04-23",
+  "slug_de": "mne-nravitsja-uebung",
+  "slug_en": "mne-nravitsya-exercise",
+  "stichworte_de": [
+   "мне нравится",
+   "gefallen auf Russisch"
+  ],
+  "stichworte_en": [
+   "мне нравится",
+   "to like in Russian"
+  ],
+  "titel_de": "мне нравится / нравятся – Übung mit Lösungen",
+  "titel_en": "Russian мне нравится / нравятся – exercise with answers",
+  "kurz_titel_de": "мне нравится",
+  "kurz_titel_en": "мне нравится",
+  "seitentitel_de": "мне нравится Übung mit Lösungen (A1)",
+  "seitentitel_en": "Мне Нравится Exercise with Answers (A1)",
+  "beschreibung_de": "Мне нравится, тебе нравятся: wie du auf Russisch sagst, was dir gefällt – Dativ, Singular und Plural, mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Мне нравится, тебе нравятся: how to say what you like in Russian – dative, singular and plural, with 12 practice sentences and answers.",
+  "kurz_de": "„Mir gefällt“ heißt **мне нравится**. Die Person steht im **Dativ** (*мне, тебе, ему, ей, нам, вам, им*), die Sache ist das Subjekt: **нравится** bei einer Sache, **нравятся** bei mehreren. *Мне нравится Москва. Мне нравятся кошки.* Mit Verb: *Мне нравится читать.*",
+  "kurz_en": "“I like” is **мне нравится** – literally “to me is pleasing”. The person is in the **dative** (*мне, тебе, ему, ей, нам, вам, им*), the thing is the subject: **нравится** for one thing, **нравятся** for several. *Мне нравится Москва. Мне нравятся кошки.* With a verb: *Мне нравится читать.*",
+  "bild_titel_de": "мне нравится",
+  "bild_titel_en": "мне нравится",
+  "bild_unter_de": "Was gefällt dir?",
+  "bild_unter_en": "What do you like?",
+  "bild_alt_de": "Infografik: мне нравится und нравятся im Russischen",
+  "bild_alt_en": "Infographic: мне нравится and нравятся in Russian",
+  "tafel_de": [
+   [
+    "mir gefällt",
+    "мне нравится"
+   ],
+   [
+    "dir gefällt",
+    "тебе нравится"
+   ],
+   [
+    "ihm gefällt",
+    "ему нравится"
+   ],
+   [
+    "ihr gefällt",
+    "ей нравится"
+   ],
+   [
+    "uns gefallen (Plural)",
+    "нам нравятся"
+   ],
+   [
+    "ihnen gefällt",
+    "им нравится"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I like",
+    "мне нравится"
+   ],
+   [
+    "you like",
+    "тебе нравится"
+   ],
+   [
+    "he likes",
+    "ему нравится"
+   ],
+   [
+    "she likes",
+    "ей нравится"
+   ],
+   [
+    "we like (plural thing)",
+    "нам нравятся"
+   ],
+   [
+    "they like",
+    "им нравится"
+   ]
+  ],
+  "intro_de": [
+   "Das Deutsche hilft hier: „Mir gefällt die Stadt“ ist genau so gebaut wie *Мне нравится город*. Wer an „gefallen“ denkt statt an „mögen“, macht kaum Fehler."
+  ],
+  "intro_en": [
+   "English “I like” is built the other way round. Think “to me is pleasing” and *Мне нравится город* (the city is pleasing to me) makes sense."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "wem?",
+     "Singular / Verb",
+     "Plural"
+    ],
+    "tabelle": [
+     [
+      "*мне*",
+      "*Мне нравится этот фильм.*",
+      "*Мне нравятся эти фильмы.*"
+     ],
+     [
+      "*тебе*",
+      "*Тебе нравится музыка?*",
+      "*Тебе нравятся песни?*"
+     ],
+     [
+      "*ему / ей*",
+      "*Ей нравится танцевать.*",
+      "*Ему нравятся машины.*"
+     ],
+     [
+      "*нам / вам / им*",
+      "*Нам нравится Петербург.*",
+      "*Им нравятся собаки.*"
+     ]
+    ]
+   },
+   "Bei Personen im Dativ ohne Pronomen: *Маме нравится театр. Брату нравятся машины.* Vergangenheit: *понравился, понравилась, понравилось, понравились* – richtet sich nach der Sache: *Мне понравилась книга.*"
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "to whom?",
+     "singular / verb",
+     "plural"
+    ],
+    "tabelle": [
+     [
+      "*мне*",
+      "*Мне нравится этот фильм.*",
+      "*Мне нравятся эти фильмы.*"
+     ],
+     [
+      "*тебе*",
+      "*Тебе нравится музыка?*",
+      "*Тебе нравятся песни?*"
+     ],
+     [
+      "*ему / ей*",
+      "*Ей нравится танцевать.*",
+      "*Ему нравятся машины.*"
+     ],
+     [
+      "*нам / вам / им*",
+      "*Нам нравится Петербург.*",
+      "*Им нравятся собаки.*"
+     ]
+    ]
+   },
+   "With nouns, the person goes into the dative: *Маме нравится театр. Брату нравятся машины.* Past: *понравился, понравилась, понравилось, понравились* – agreeing with the thing: *Мне понравилась книга.*"
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "___ нравится эта песня. (ich)",
+    "loesung": "Мне",
+    "optionen": [
+     "Мне",
+     "Я",
+     "Меня"
+    ],
+    "de": "Mir gefällt dieses Lied.",
+    "en": "I like this song.",
+    "warum_de": "Person im Dativ: *я → мне*.",
+    "warum_en": "Person in the dative: *я → мне*."
+   },
+   {
+    "satz": "Мне ___ русские фильмы.",
+    "loesung": "нравятся",
+    "optionen": [
+     "нравятся",
+     "нравится",
+     "нравлюсь"
+    ],
+    "de": "Mir gefallen russische Filme.",
+    "en": "I like Russian films.",
+    "warum_de": "*фильмы* ist Plural → *нравятся*.",
+    "warum_en": "*фильмы* is plural → *нравятся*."
+   },
+   {
+    "satz": "Тебе ___ Москва?",
+    "loesung": "нравится",
+    "optionen": [
+     "нравится",
+     "нравятся",
+     "нравишься"
+    ],
+    "de": "Gefällt dir Moskau?",
+    "en": "Do you like Moscow?",
+    "warum_de": "*Москва* ist Singular → *нравится*.",
+    "warum_en": "*Москва* is singular → *нравится*."
+   },
+   {
+    "satz": "___ нравится танцевать. (sie, Singular)",
+    "loesung": "Ей",
+    "optionen": [
+     "Ей",
+     "Она",
+     "Её"
+    ],
+    "de": "Sie tanzt gern.",
+    "en": "She likes dancing.",
+    "warum_de": "*она → ей* (Dativ).",
+    "warum_en": "*она → ей* (dative)."
+   },
+   {
+    "satz": "Нам очень ___ ваш город.",
+    "loesung": "нравится",
+    "optionen": [
+     "нравится",
+     "нравятся",
+     "нравимся"
+    ],
+    "de": "Uns gefällt Ihre Stadt sehr.",
+    "en": "We really like your city.",
+    "warum_de": "*город* → Singular *нравится*.",
+    "warum_en": "*город* → singular *нравится*."
+   },
+   {
+    "satz": "___ нравятся кошки. (er)",
+    "loesung": "Ему",
+    "optionen": [
+     "Ему",
+     "Он",
+     "Его"
+    ],
+    "de": "Er mag Katzen.",
+    "en": "He likes cats.",
+    "warum_de": "*он → ему* (Dativ).",
+    "warum_en": "*он → ему* (dative)."
+   },
+   {
+    "satz": "Вам ___ борщ?",
+    "loesung": "нравится",
+    "optionen": [
+     "нравится",
+     "нравятся",
+     "нравитесь"
+    ],
+    "de": "Schmeckt Ihnen der Borschtsch?",
+    "en": "Do you like the borscht?",
+    "warum_de": "*борщ* → *нравится*.",
+    "warum_en": "*борщ* → *нравится*."
+   },
+   {
+    "satz": "___ нравится играть в футбол. (sie, Plural)",
+    "loesung": "Им",
+    "optionen": [
+     "Им",
+     "Они",
+     "Их"
+    ],
+    "de": "Sie spielen gern Fußball.",
+    "en": "They like playing football.",
+    "warum_de": "*они → им* (Dativ).",
+    "warum_en": "*они → им* (dative)."
+   },
+   {
+    "satz": "Маме ___ цветы.",
+    "loesung": "нравятся",
+    "optionen": [
+     "нравятся",
+     "нравится"
+    ],
+    "de": "Mama gefallen Blumen.",
+    "en": "Mum likes flowers.",
+    "warum_de": "*цветы* ist Plural → *нравятся*.",
+    "warum_en": "*цветы* is plural → *нравятся*."
+   },
+   {
+    "satz": "Мне не ___ холодная погода.",
+    "loesung": "нравится",
+    "optionen": [
+     "нравится",
+     "нравятся"
+    ],
+    "de": "Kaltes Wetter mag ich nicht.",
+    "en": "I don’t like cold weather.",
+    "warum_de": "*погода* → Singular.",
+    "warum_en": "*погода* → singular."
+   },
+   {
+    "satz": "Мне очень ___ книга. (Vergangenheit)",
+    "loesung": "понравилась",
+    "optionen": [
+     "понравилась",
+     "понравился",
+     "понравились"
+    ],
+    "de": "Das Buch hat mir sehr gefallen.",
+    "en": "I really liked the book.",
+    "warum_de": "*книга* ist weiblich → *понравилась*.",
+    "warum_en": "*книга* is feminine → *понравилась*."
+   },
+   {
+    "satz": "___ нравится читать? (du)",
+    "loesung": "Тебе",
+    "optionen": [
+     "Тебе",
+     "Ты",
+     "Тебя"
+    ],
+    "de": "Liest du gern?",
+    "en": "Do you like reading?",
+    "warum_de": "*ты → тебе* (Dativ).",
+    "warum_en": "*ты → тебе* (dative)."
+   }
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen нравится und нравятся?",
+    "*нравится*, wenn eine Sache oder ein Verb folgt; *нравятся* bei mehreren Dingen: *Мне нравится кофе*, aber *Мне нравятся пироги*."
+   ],
+   [
+    "Warum heißt es „мне“ und nicht „я“?",
+    "Weil die Person im Dativ steht – wie im Deutschen „mir gefällt“."
+   ],
+   [
+    "Was ist der Unterschied zwischen нравиться und любить?",
+    "*нравиться* = gefallen, mögen. *любить* = lieben oder etwas sehr gern tun: *Я люблю шоколад.* Für Menschen ist *люблю* ein großes Wort."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between нравится and нравятся?",
+    "*нравится* when one thing or a verb follows; *нравятся* for several things: *Мне нравится кофе*, but *Мне нравятся пироги*."
+   ],
+   [
+    "Why “мне” and not “я”?",
+    "Because the person is in the dative – “to me it is pleasing”."
+   ],
+   [
+    "What’s the difference between нравиться and любить?",
+    "*нравиться* = to like, find pleasing. *любить* = to love or really enjoy: *Я люблю шоколад.* With people, *люблю* is a big word."
+   ]
+  ]
+ },
+ {
+  "id": "instrumental-s-1",
+  "thema": "faelle",
+  "niveau": "A2",
+  "ab_de": "2027-04-30",
+  "ab_en": "2027-04-30",
+  "slug_de": "instrumental-mit-s-uebung",
+  "slug_en": "instrumental-with-s-exercise",
+  "stichworte_de": [
+   "Instrumental mit с",
+   "Instrumental"
+  ],
+  "stichworte_en": [
+   "instrumental with с",
+   "Russian instrumental case"
+  ],
+  "titel_de": "Der Instrumental mit с (mit) – Übung mit Lösungen",
+  "titel_en": "Russian instrumental case with с (with) – exercise with answers",
+  "kurz_titel_de": "Instrumental mit с",
+  "kurz_titel_en": "Instrumental with с",
+  "seitentitel_de": "Instrumental mit с Übung mit Lösungen (A2)",
+  "seitentitel_en": "Instrumental with С Exercise with Answers (A2)",
+  "beschreibung_de": "Чай с лимоном, с друзьями: wie du auf Russisch „mit“ sagst – die Endungen des Instrumentals, mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Чай с лимоном, с друзьями: how to say “with” in Russian – the instrumental endings, with 12 practice sentences and answers.",
+  "kurz_de": "„mit“ heißt **с** + **Instrumental**. Endungen im Singular: männlich und sächlich **-ом / -ем** (*с лимоном, с отцом*), weiblich **-ой / -ей** (*с мамой, с Таней*), weiche Endung *-ь* **-ью** (*с солью*). Plural: **-ами / -ями** (*с друзьями*). Pronomen: *со мной, с тобой, с ним, с ней*.",
+  "kurz_en": "“with” is **с** + **instrumental**. Singular endings: masculine and neuter **-ом / -ем** (*с лимоном, с отцом*), feminine **-ой / -ей** (*с мамой, с Таней*), soft *-ь* nouns **-ью** (*с солью*). Plural: **-ами / -ями** (*с друзьями*). Pronouns: *со мной, с тобой, с ним, с ней*.",
+  "bild_titel_de": "Instrumental mit с",
+  "bild_titel_en": "Instrumental with с",
+  "bild_unter_de": "с + Instrumental",
+  "bild_unter_en": "с + instrumental",
+  "bild_alt_de": "Infografik: russischer Instrumental mit der Präposition с",
+  "bild_alt_en": "Infographic: the Russian instrumental with the preposition с",
+  "tafel_de": [
+   [
+    "Tee mit Zitrone",
+    "чай с лимоном"
+   ],
+   [
+    "mit Mama",
+    "с мамой"
+   ],
+   [
+    "mit Freunden",
+    "с друзьями"
+   ],
+   [
+    "mit mir",
+    "со мной"
+   ],
+   [
+    "Brot mit Butter",
+    "хлеб с маслом"
+   ],
+   [
+    "Kaffee mit Milch",
+    "кофе с молоком"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "tea with lemon",
+    "чай с лимоном"
+   ],
+   [
+    "with Mum",
+    "с мамой"
+   ],
+   [
+    "with friends",
+    "с друзьями"
+   ],
+   [
+    "with me",
+    "со мной"
+   ],
+   [
+    "bread and butter",
+    "хлеб с маслом"
+   ],
+   [
+    "coffee with milk",
+    "кофе с молоком"
+   ]
+  ],
+  "intro_de": [
+   "„Kaffee mit Milch“, „mit Freunden“, „mit mir“ – *с* + Instrumental brauchst du ab dem ersten Café-Besuch. Und die Endungen sind erfreulich regelmäßig."
+  ],
+  "intro_en": [
+   "“Coffee with milk”, “with friends”, “with me” – you need *с* + instrumental from your first café visit. And the endings are pleasingly regular."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Nominativ",
+     "Instrumental",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "*лимон* (m)",
+      "*-ом*",
+      "*чай с лимоном*"
+     ],
+     [
+      "*отец, Андрей* (m, weich)",
+      "*-ем*",
+      "*с отцом, с Андреем*"
+     ],
+     [
+      "*молоко* (n)",
+      "*-ом*",
+      "*кофе с молоком*"
+     ],
+     [
+      "*мама* (f)",
+      "*-ой*",
+      "*с мамой*"
+     ],
+     [
+      "*Таня* (f, weich)",
+      "*-ей*",
+      "*с Таней*"
+     ],
+     [
+      "*соль* (f, -ь)",
+      "*-ью*",
+      "*с солью*"
+     ],
+     [
+      "Plural",
+      "*-ами / -ями*",
+      "*с друзьями, с детьми*"
+     ]
+    ]
+   },
+   "Nach *ж, ш, ч, щ, ц* steht unbetont *-ем / -ей*: *с отцом* (betont), aber *с Сашей*. Pronomen: *со мной, с тобой, с ним, с ней, с нами, с вами, с ними*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Nominative",
+     "Instrumental",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "*лимон* (m)",
+      "*-ом*",
+      "*чай с лимоном*"
+     ],
+     [
+      "*отец, Андрей* (m, soft)",
+      "*-ем*",
+      "*с отцом, с Андреем*"
+     ],
+     [
+      "*молоко* (n)",
+      "*-ом*",
+      "*кофе с молоком*"
+     ],
+     [
+      "*мама* (f)",
+      "*-ой*",
+      "*с мамой*"
+     ],
+     [
+      "*Таня* (f, soft)",
+      "*-ей*",
+      "*с Таней*"
+     ],
+     [
+      "*соль* (f, -ь)",
+      "*-ью*",
+      "*с солью*"
+     ],
+     [
+      "plural",
+      "*-ами / -ями*",
+      "*с друзьями, с детьми*"
+     ]
+    ]
+   },
+   "After *ж, ш, ч, щ, ц* unstressed endings are *-ем / -ей*: *с отцом* (stressed) but *с Сашей*. Pronouns: *со мной, с тобой, с ним, с ней, с нами, с вами, с ними*."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Чай с ___, пожалуйста. (лимон)",
+    "loesung": "лимоном",
+    "optionen": [
+     "лимоном",
+     "лимоной",
+     "лимона"
+    ],
+    "de": "Tee mit Zitrone, bitte.",
+    "en": "Tea with lemon, please.",
+    "warum_de": "*лимон* (m) → *-ом*.",
+    "warum_en": "*лимон* (m) → *-ом*."
+   },
+   {
+    "satz": "Я живу с ___. (мама)",
+    "loesung": "мамой",
+    "optionen": [
+     "мамой",
+     "мамом",
+     "маму"
+    ],
+    "de": "Ich wohne mit meiner Mama zusammen.",
+    "en": "I live with my mum.",
+    "warum_de": "*мама* (f) → *-ой*.",
+    "warum_en": "*мама* (f) → *-ой*."
+   },
+   {
+    "satz": "Кофе с ___? (молоко)",
+    "loesung": "молоком",
+    "optionen": [
+     "молоком",
+     "молокой",
+     "молока"
+    ],
+    "de": "Kaffee mit Milch?",
+    "en": "Coffee with milk?",
+    "warum_de": "*молоко* (n) → *-ом*.",
+    "warum_en": "*молоко* (n) → *-ом*."
+   },
+   {
+    "satz": "В субботу я иду в кино с ___. (друзья)",
+    "loesung": "друзьями",
+    "optionen": [
+     "друзьями",
+     "друзьям",
+     "друзей"
+    ],
+    "de": "Am Samstag gehe ich mit Freunden ins Kino.",
+    "en": "On Saturday I’m going to the cinema with friends.",
+    "warum_de": "Plural → *-ями*.",
+    "warum_en": "Plural → *-ями*."
+   },
+   {
+    "satz": "Пойдёшь со ___?",
+    "loesung": "мной",
+    "optionen": [
+     "мной",
+     "меня",
+     "мне"
+    ],
+    "de": "Kommst du mit mir?",
+    "en": "Will you come with me?",
+    "warum_de": "*я* → *со мной*.",
+    "warum_en": "*я* → *со мной*."
+   },
+   {
+    "satz": "Он разговаривает с ___. (Андрей)",
+    "loesung": "Андреем",
+    "optionen": [
+     "Андреем",
+     "Андреом",
+     "Андрея"
+    ],
+    "de": "Er spricht mit Andrej.",
+    "en": "He’s talking to Andrei.",
+    "warum_de": "Weiche Endung *-й* → *-ем*.",
+    "warum_en": "Soft ending *-й* → *-ем*."
+   },
+   {
+    "satz": "Я хочу поговорить с ___. (врач)",
+    "loesung": "врачом",
+    "optionen": [
+     "врачом",
+     "врачем",
+     "врача"
+    ],
+    "de": "Ich möchte mit dem Arzt sprechen.",
+    "en": "I’d like to speak to the doctor.",
+    "warum_de": "Nach *ч* betont → *-ом*: *врачом*.",
+    "warum_en": "After *ч*, stressed → *-ом*: *врачом*."
+   },
+   {
+    "satz": "Мы гуляли с ___. (собака)",
+    "loesung": "собакой",
+    "optionen": [
+     "собакой",
+     "собаком",
+     "собаку"
+    ],
+    "de": "Wir waren mit dem Hund spazieren.",
+    "en": "We went for a walk with the dog.",
+    "warum_de": "*собака* (f) → *-ой*.",
+    "warum_en": "*собака* (f) → *-ой*."
+   },
+   {
+    "satz": "Картошка с ___. (грибы)",
+    "loesung": "грибами",
+    "optionen": [
+     "грибами",
+     "грибом",
+     "грибов"
+    ],
+    "de": "Kartoffeln mit Pilzen.",
+    "en": "Potatoes with mushrooms.",
+    "warum_de": "Plural → *-ами*.",
+    "warum_en": "Plural → *-ами*."
+   },
+   {
+    "satz": "Ты знаком с ___? (Таня)",
+    "loesung": "Таней",
+    "optionen": [
+     "Таней",
+     "Таной",
+     "Таню"
+    ],
+    "de": "Kennst du Tanja?",
+    "en": "Do you know Tanya?",
+    "warum_de": "Weiche Endung *-я* → *-ей*.",
+    "warum_en": "Soft ending *-я* → *-ей*."
+   },
+   {
+    "satz": "Хлеб с ___. (соль)",
+    "loesung": "солью",
+    "optionen": [
+     "солью",
+     "солей",
+     "солом"
+    ],
+    "de": "Brot mit Salz.",
+    "en": "Bread and salt.",
+    "warum_de": "Weiblich auf *-ь* → *-ью*.",
+    "warum_en": "Feminine in *-ь* → *-ью*."
+   },
+   {
+    "satz": "Я согласен с ___. (вы)",
+    "loesung": "вами",
+    "optionen": [
+     "вами",
+     "вас",
+     "вам"
+    ],
+    "de": "Ich bin mit Ihnen einverstanden.",
+    "en": "I agree with you.",
+    "warum_de": "*вы* → *с вами*.",
+    "warum_en": "*вы* → *с вами*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Welche Endungen hat der Instrumental?",
+    "Singular: männlich/sächlich *-ом / -ем*, weiblich *-ой / -ей*, weiblich auf *-ь* *-ью*. Plural: *-ами / -ями*."
+   ],
+   [
+    "Warum heißt es „со мной“ und nicht „с мной“?",
+    "Vor bestimmten Konsonantengruppen wird *с* zu *со*, damit es sich aussprechen lässt: *со мной, со всеми*."
+   ],
+   [
+    "Wofür braucht man den Instrumental noch?",
+    "Für das Werkzeug ohne Präposition (*писать ручкой* – mit dem Stift schreiben), nach *быть* in der Vergangenheit (*Он был врачом*) und nach Präpositionen wie *над, под, перед, за*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What are the instrumental endings?",
+    "Singular: masculine/neuter *-ом / -ем*, feminine *-ой / -ей*, feminine in *-ь* *-ью*. Plural: *-ами / -ями*."
+   ],
+   [
+    "Why “со мной” and not “с мной”?",
+    "Before certain consonant clusters *с* becomes *со* to make it pronounceable: *со мной, со всеми*."
+   ],
+   [
+    "What else is the instrumental used for?",
+    "For tools without a preposition (*писать ручкой* – write with a pen), after *быть* in the past (*Он был врачом*) and after prepositions like *над, под, перед, за*."
+   ]
+  ]
  }
 ]

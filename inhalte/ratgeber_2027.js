@@ -1413,4 +1413,537 @@ export const RATGEBER_2027 = [
     ],
     weiter: ['russisch-lernen-in-3-monaten', 'russischer-grundwortschatz'],
   },
+  // ============================================================ April
+  {
+    "slug": "russisch-selbst-lernen",
+    "ab": "2027-04-05",
+    "datum": "2027-04-05",
+    "cluster": "start",
+    "stichworte": [
+      "selbst lernen",
+      "ohne Kurs",
+      "Selbststudium"
+    ],
+    "emoji": "🧭",
+    "lesezeit": 8,
+    "seitentitel": "Russisch selbst lernen: Der Plan ohne Kurs",
+    "titel": "Russisch selbst lernen – ohne Kurs, mit Plan",
+    "beschreibung": "Russisch im Selbststudium: was du brauchst, in welcher Reihenfolge du lernst, wie du ohne Lehrer sprechen übst – und die häufigsten Fehler beim Selbstlernen.",
+    "anreisser": "Kein Kurstermin, kein Lehrer, keine Volkshochschule in der Nähe: Viele lernen Russisch allein. Das klappt – wenn der Plan die richtige Reihenfolge hat und das Sprechen nicht vergisst.",
+    "abschnitte": [
+      {
+        "h2": "Geht Russisch ohne Kurs?",
+        "inhalt": [
+          "Ja. Was ein Kurs bietet – Struktur, Aussprache, Rückmeldung, Gesprächspartner –, kannst du dir heute selbst zusammenstellen. Bei Russisch ist die Reihenfolge wichtiger als bei vielen anderen Sprachen: Wer zu früh mit Grammatik anfängt, bevor er sicher liest, kommt doppelt so langsam voran.",
+          {
+            "kasten": [
+              "Das größte Risiko beim Selbstlernen ist fehlende Struktur. Wer jeden Tag neu überlegt, *was* er lernt, hört nach drei Wochen auf."
+            ],
+            "titel": "Gut zu wissen"
+          }
+        ]
+      },
+      {
+        "h2": "Die richtige Reihenfolge",
+        "inhalt": [
+          {
+            "nummern": [
+              "**Kyrillisch lesen** – ein bis zwei Wochen. Ohne das geht nichts. Wie es schnell klappt, steht in [Kyrillisch lernen](/ratgeber/kyrillisch-lernen/).",
+              "**Grundwortschatz mit Ton** – die häufigsten Wörter und Sätze, immer mit Betonung gehört.",
+              "**Präsens und erste Fälle** – Präpositiv und Akkusativ zuerst, die anderen nacheinander.",
+              "**Vergangenheit und Aspekt** – sobald du über gestern sprechen willst.",
+              "**Bewegungsverben und die restlichen Fälle** – ab A2."
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Die vier Bausteine",
+        "inhalt": [
+          {
+            "kopf": [
+              "Baustein",
+              "womit",
+              "wie oft"
+            ],
+            "tabelle": [
+              [
+                "Wortschatz",
+                "Vokabeltrainer mit Wiederholung in Abständen",
+                "täglich"
+              ],
+              [
+                "Grammatik",
+                "Kurs mit fester Reihenfolge, kurze Übungen",
+                "3–4× pro Woche"
+              ],
+              [
+                "Hören",
+                "Dialoge, Lernvideos, Lieder",
+                "täglich ein paar Minuten"
+              ],
+              [
+                "Sprechen",
+                "laut nachsprechen, KI-Gespräche, Tandem",
+                "mindestens 3× pro Woche"
+              ]
+            ]
+          },
+          "Kurze Übungen mit Lösungen gibt es hier auf der Seite, etwa zu [хотеть](/uebungen/russisch-hotet-uebung/) oder zur [Vergangenheit](/uebungen/russische-vergangenheit-uebung/)."
+        ]
+      },
+      {
+        "h2": "Sprechen ohne Lehrer",
+        "inhalt": [
+          {
+            "liste": [
+              "**Laut nachsprechen**: jeden Satz aus der Lektion – das trainiert Betonung und Mundmotorik.",
+              "**Selbstgespräche**: Beschreibe auf Russisch, was du gerade tust: *Я пью кофе. Сейчас я иду на работу.*",
+              "**KI-Gespräche**: geduldig, rund um die Uhr, ohne Publikum.",
+              "**Tandem**: Viele Russischsprachige lernen Deutsch und tauschen gern."
+            ]
+          },
+          "Mehr dazu in [Russisch sprechen üben mit KI](/ratgeber/russisch-sprechen-ueben-ki/)."
+        ]
+      },
+      {
+        "h2": "Die häufigsten Fehler",
+        "inhalt": [
+          {
+            "liste": [
+              "**Mit Lautschrift statt Kyrillisch lernen** – auf Dauer langsamer und frustrierend.",
+              "**Betonung ignorieren** – dann verstehen dich Muttersprachler schwer.",
+              "**Alle Fälle auf einmal** – lieber einen Fall nach dem anderen, mit vielen Beispielen.",
+              "**Jede Woche eine neue Methode** – bleib drei Monate bei einem Weg."
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Selbst lernen mit Davaigo",
+        "inhalt": [
+          "Davaigo nimmt dir die Planung ab: erst der Lesekurs, dann 180 Lektionen in zehn Modulen in fester Reihenfolge, über 4.000 Audios von Muttersprachlern, ein Vokabeltrainer mit Wiederholung in Abständen und **Katja** als KI-Gesprächspartnerin. Der Lesekurs und die ersten beiden Module sind kostenlos."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Kann man Russisch ohne Kurs lernen?",
+        "antwort": "Ja – mit einem strukturierten Plan, der mit dem Alphabet beginnt, viel Hören einbaut und regelmäßiges Sprechen vorsieht."
+      },
+      {
+        "frage": "Wie lange dauert es, Russisch selbst zu lernen?",
+        "antwort": "Mit 20–30 Minuten täglich ist A2 – einfache Alltagsgespräche – nach etwa sechs bis zwölf Monaten realistisch."
+      },
+      {
+        "frage": "Womit soll ich anfangen?",
+        "antwort": "Mit dem kyrillischen Alphabet. Nach ein bis zwei Wochen kannst du langsam lesen – dann wird alles andere leichter."
+      }
+    ],
+    "weiter": [
+      "russisch-lernen-fuer-anfaenger",
+      "russisch-15-minuten-am-tag"
+    ]
+  },
+  {
+    "slug": "russisch-fuer-den-urlaub",
+    "ab": "2027-04-12",
+    "datum": "2027-04-12",
+    "cluster": "reise",
+    "stichworte": [
+      "Urlaub",
+      "Reise",
+      "Reisewortschatz"
+    ],
+    "emoji": "🧳",
+    "lesezeit": 8,
+    "seitentitel": "Russisch für den Urlaub: Die wichtigsten Sätze",
+    "titel": "Russisch für den Urlaub – die Sätze, die du wirklich brauchst",
+    "beschreibung": "Russisch für die Reise: Begrüßung, Restaurant, Einkaufen, Weg, Verkehrsmittel und Notfall – die wichtigsten Sätze, sortiert nach Situation, und wie du in vier Wochen reisefit wirst.",
+    "anreisser": "Ob Baltikum, Kaukasus, Zentralasien oder ein Besuch bei der Familie: Russisch öffnet in vielen Ländern Türen. Mit ein paar Dutzend Sätzen kommst du erstaunlich weit – und erntest fast immer ein Lächeln.",
+    "abschnitte": [
+      {
+        "h2": "Wo Russisch auf Reisen hilft",
+        "inhalt": [
+          "Russisch wird nicht nur in Russland gesprochen. In Kasachstan, Kirgisistan, Usbekistan, Georgien, Armenien, im Baltikum und in vielen Familien in Deutschland ist es Alltags- oder Verkehrssprache. Wer ein paar Sätze kann, kommt leichter ins Gespräch – besonders mit der älteren Generation.",
+          {
+            "kasten": [
+              "Lies die Lage vor Ort: In manchen Ländern ist Russisch politisch sensibel. Die Landessprache mit *Hallo* und *Danke* zu begrüßen, kommt immer gut an."
+            ],
+            "titel": "Gut zu wissen"
+          }
+        ]
+      },
+      {
+        "h2": "Die ersten Sätze",
+        "inhalt": [
+          {
+            "kopf": [
+              "Russisch",
+              "Deutsch"
+            ],
+            "tabelle": [
+              [
+                "*Здравствуйте!*",
+                "Guten Tag! (höflich)"
+              ],
+              [
+                "*Спасибо! / Пожалуйста.*",
+                "Danke! / Bitte."
+              ],
+              [
+                "*Извините.*",
+                "Entschuldigung."
+              ],
+              [
+                "*Я не понимаю.*",
+                "Ich verstehe nicht."
+              ],
+              [
+                "*Вы говорите по-английски?*",
+                "Sprechen Sie Englisch?"
+              ],
+              [
+                "*Медленнее, пожалуйста.*",
+                "Langsamer, bitte."
+              ]
+            ]
+          },
+          "Alle Begrüßungen mit Beispielen findest du in [Begrüßung auf Russisch](/vokabeln/begruessung-auf-russisch/)."
+        ]
+      },
+      {
+        "h2": "Restaurant und Einkaufen",
+        "inhalt": [
+          {
+            "liste": [
+              "*Меню, пожалуйста.* – Die Speisekarte, bitte.",
+              "*Мне, пожалуйста, …* – Für mich bitte …",
+              "*Счёт, пожалуйста.* – Die Rechnung, bitte.",
+              "*Сколько стоит?* – Wie viel kostet das?",
+              "*Можно картой?* – Kann ich mit Karte zahlen?"
+            ]
+          },
+          "Mehr in [Im Restaurant auf Russisch](/vokabeln/im-restaurant-auf-russisch/) und [Russische Zahlen 1 bis 100](/vokabeln/russische-zahlen-1-bis-100/)."
+        ]
+      },
+      {
+        "h2": "Unterwegs",
+        "inhalt": [
+          {
+            "liste": [
+              "*Где метро?* – Wo ist die Metro?",
+              "*Как пройти к …?* – Wie komme ich zu …?",
+              "*Один билет до …, пожалуйста.* – Eine Fahrkarte nach …, bitte.",
+              "*Остановите здесь, пожалуйста.* – Halten Sie bitte hier (im Taxi)."
+            ]
+          },
+          "Die Wörter dazu: [Nach dem Weg fragen](/vokabeln/nach-dem-weg-fragen-russisch/) und [Verkehrsmittel auf Russisch](/vokabeln/verkehrsmittel-auf-russisch/)."
+        ]
+      },
+      {
+        "h2": "Für den Notfall",
+        "inhalt": [
+          {
+            "kopf": [
+              "Russisch",
+              "Deutsch"
+            ],
+            "tabelle": [
+              [
+                "*Помогите!*",
+                "Hilfe!"
+              ],
+              [
+                "*Мне нужен врач.*",
+                "Ich brauche einen Arzt."
+              ],
+              [
+                "*Где аптека?*",
+                "Wo ist eine Apotheke?"
+              ],
+              [
+                "*Я потерял(а) паспорт.*",
+                "Ich habe meinen Pass verloren."
+              ]
+            ]
+          },
+          "Notrufnummer in Russland: **112** (vom Handy)."
+        ]
+      },
+      {
+        "h2": "In vier Wochen reisefit",
+        "inhalt": [
+          {
+            "nummern": [
+              "**Woche 1**: Kyrillisch lesen – Schilder, Speisekarten, Metrostationen.",
+              "**Woche 2**: Begrüßen, bedanken, Zahlen bis 100.",
+              "**Woche 3**: Restaurant und Einkaufen.",
+              "**Woche 4**: Weg, Verkehrsmittel, Notfall – und jeden Satz laut sprechen."
+            ]
+          },
+          {
+            "kasten": [
+              "Wer Kyrillisch lesen kann, ist auf Reisen klar im Vorteil: Viele Schilder sind Wörter, die du kennst – *ресторан, аптека, такси, кафе*."
+            ],
+            "titel": "Der größte Hebel"
+          }
+        ]
+      },
+      {
+        "h2": "Reisevorbereitung mit Davaigo",
+        "inhalt": [
+          "Mit Davaigo lernst du zuerst lesen und dann die Sätze, die du unterwegs brauchst – jeder davon von Muttersprachlern vertont. Mit **Katja** übst du die Situationen vorher im Gespräch: bestellen, nach dem Weg fragen, bezahlen. Der Lesekurs und die ersten beiden Module sind kostenlos."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Wie viel Russisch brauche ich für den Urlaub?",
+        "antwort": "Mit Kyrillisch lesen und 50 bis 100 Sätzen für Begrüßung, Restaurant, Einkaufen und Weg kommst du gut durch."
+      },
+      {
+        "frage": "Wie lange brauche ich, um für die Reise genug Russisch zu lernen?",
+        "antwort": "Mit 15–20 Minuten täglich reichen etwa vier bis acht Wochen für die wichtigsten Situationen."
+      },
+      {
+        "frage": "Wo wird außer in Russland Russisch gesprochen?",
+        "antwort": "Unter anderem in Belarus, Kasachstan, Kirgisistan, Usbekistan, im Kaukasus und im Baltikum – als Muttersprache oder Verkehrssprache."
+      }
+    ],
+    "weiter": [
+      "kyrillisch-lernen",
+      "russisch-lernen-fuer-anfaenger"
+    ]
+  },
+  {
+    "slug": "russisch-lernen-mit-podcasts",
+    "ab": "2027-04-19",
+    "datum": "2027-04-19",
+    "cluster": "hoeren",
+    "stichworte": [
+      "Podcasts",
+      "Podcast"
+    ],
+    "emoji": "🎧",
+    "lesezeit": 7,
+    "seitentitel": "Russisch lernen mit Podcasts: Tipps für jedes Niveau",
+    "titel": "Russisch lernen mit Podcasts – für jedes Niveau",
+    "beschreibung": "Mit Podcasts Russisch lernen: welche Arten von Podcasts für Anfänger, Mittelstufe und Fortgeschrittene passen, wie du aktiv statt nebenbei hörst – und wie viel es wirklich bringt.",
+    "anreisser": "Beim Pendeln, Kochen oder Joggen: Podcasts machen tote Zeit zu Hörtraining. Gerade bei Russisch, das gesprochen anders klingt als geschrieben, ist das Gold wert – wenn Niveau und Methode stimmen.",
+    "abschnitte": [
+      {
+        "h2": "Warum Podcasts bei Russisch so viel bringen",
+        "inhalt": [
+          "Russisch hat eine starke Vokalreduktion: *молоко* klingt eher wie „malakó“. Das lernt man nicht aus Büchern, sondern nur durch Hören. Podcasts liefern viele Stunden gesprochenes Russisch, ohne Bildschirm, mit echten Stimmen.",
+          {
+            "kasten": [
+              "Verstehst du weniger als die Hälfte, ist der Podcast zu schwer. Ideal sind 70–80 %: genug, um zu folgen, und genug Neues, um zu lernen."
+            ],
+            "titel": "Die 70-Prozent-Regel"
+          }
+        ]
+      },
+      {
+        "h2": "Was für welches Niveau passt",
+        "inhalt": [
+          {
+            "kopf": [
+              "Niveau",
+              "Art von Podcast",
+              "Woran du ihn erkennst"
+            ],
+            "tabelle": [
+              [
+                "Anfänger (A1–A2)",
+                "Lernpodcasts mit Erklärungen auf Deutsch oder Englisch",
+                "kurze Folgen, langsames Russisch, Transkript"
+              ],
+              [
+                "Mittelstufe (B1)",
+                "Podcasts in „einfachem Russisch“ für Lernende",
+                "ganz auf Russisch, langsam und deutlich"
+              ],
+              [
+                "Obere Mittelstufe (B2)",
+                "Geschichten-, Wissens- und Interviewpodcasts",
+                "natürliches Tempo, klare Sprecher"
+              ],
+              [
+                "Fortgeschritten (C1)",
+                "Talk-, Nachrichten- und Comedy-Podcasts",
+                "schnell, Umgangssprache, mehrere Stimmen"
+              ]
+            ]
+          },
+          "Suche in deiner Podcast-App nach *русский язык для иностранцев*, *slow Russian* oder *Russisch lernen* – und achte darauf, ob es ein Transkript gibt."
+        ]
+      },
+      {
+        "h2": "Aktiv hören statt nebenbei",
+        "inhalt": [
+          {
+            "nummern": [
+              "**Erst ohne Text hören.** Worum geht es? Welche Wörter erkennst du?",
+              "**Dann mit Transkript.** Mitlesen, fünf neue Ausdrücke markieren – mit Betonung, so wie du sie gehört hast.",
+              "**Ein drittes Mal ohne Text.** Jetzt verstehst du deutlich mehr.",
+              "**Shadowing**: einen Abschnitt halblaut mitsprechen – trainiert Betonung und Tempo."
+            ]
+          },
+          "Mehr Methoden stehen in [Russisch Hörverstehen verbessern](/ratgeber/russisch-hoerverstehen-verbessern/)."
+        ]
+      },
+      {
+        "h2": "Podcasts und Wortschatz verbinden",
+        "inhalt": [
+          "Lernpodcasts drehen sich oft um Alltagsthemen. Wer die passenden Wörter vorher kennt – etwa aus [Wetter auf Russisch](/vokabeln/wetter-auf-russisch/) oder [Gefühle auf Russisch](/vokabeln/gefuehle-auf-russisch/) –, versteht die Folge sofort besser."
+        ]
+      },
+      {
+        "h2": "Hörtraining mit Davaigo",
+        "inhalt": [
+          "Davaigo bereitet dich auf deinen ersten Podcast vor: über 4.000 Audios von Muttersprachlern, Dialoge in natürlichem Tempo und Übungen, in denen du erst hörst und dann schreibst. Mit **Katja** trainierst du das Verstehen im Gespräch – sie wiederholt, so oft du willst."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Kann man mit Podcasts Russisch lernen?",
+        "antwort": "Als Hörtraining sehr gut. Alphabet, Wortschatz und Grammatik solltest du zusätzlich strukturiert lernen."
+      },
+      {
+        "frage": "Welche Podcasts sind gut für Anfänger?",
+        "antwort": "Lernpodcasts mit Erklärungen, langsamem Russisch, kurzen Folgen und Transkript."
+      },
+      {
+        "frage": "Bringt Nebenbeihören etwas?",
+        "antwort": "Ein wenig – für Melodie und Rhythmus. Echte Fortschritte kommen vom aktiven Hören mit Transkript und Wiederholung."
+      }
+    ],
+    "weiter": [
+      "russisch-hoerverstehen-verbessern",
+      "russisch-lernen-mit-serien"
+    ]
+  },
+  {
+    "slug": "russisch-konversation-ueben",
+    "ab": "2027-04-26",
+    "datum": "2027-04-26",
+    "cluster": "sprechen",
+    "stichworte": [
+      "Konversation",
+      "Tandem",
+      "sprechen üben"
+    ],
+    "emoji": "💬",
+    "lesezeit": 7,
+    "seitentitel": "Russisch Konversation üben: 6 Wege, auch allein",
+    "titel": "Russisch Konversation üben – auch ohne Tandempartner",
+    "beschreibung": "Russisch sprechen üben, auch ohne Tandempartner: sechs Methoden vom Selbstgespräch bis zum KI-Gespräch, Sätze, die jedes Gespräch retten, und wie du die Angst vor Fehlern verlierst.",
+    "anreisser": "Viele verstehen nach einem Jahr Russisch schon einiges – und bekommen trotzdem kaum einen Satz heraus. Die Fälle, die Endungen, die Betonung: Im Kopf ist alles da, im Mund noch nicht. Das ändert nur eines – sprechen.",
+    "abschnitte": [
+      {
+        "h2": "Warum Sprechen bei Russisch extra Training braucht",
+        "inhalt": [
+          "Beim Sprechen musst du in Echtzeit den richtigen Fall wählen, die Endung bilden und das Wort richtig betonen. Das schafft niemand durch Lesen allein. Aber: Jeder Satz, den du oft laut gesagt hast, kommt im Gespräch wie von selbst.",
+          {
+            "kasten": [
+              "Lern ganze Sätze statt einzelner Wörter: *Можно мне …? Я хотел бы … Как сказать по-русски …?* Dann musst du im Gespräch keine Endungen „berechnen“."
+            ],
+            "titel": "Der Trick"
+          }
+        ]
+      },
+      {
+        "h2": "Sechs Wege, Sprechen zu üben",
+        "inhalt": [
+          {
+            "nummern": [
+              "**Laut nachsprechen**: jeden Lektionssatz, jeden Dialog – mit Betonung.",
+              "**Selbstgespräche**: *Сейчас я готовлю ужин. Потом я буду смотреть фильм.*",
+              "**Sprachnachrichten an dich selbst**: eine Minute über deinen Tag, später anhören.",
+              "**KI-Gespräche**: rund um die Uhr, ohne Publikum, im eigenen Tempo.",
+              "**Tandem**: Viele Russischsprachige lernen Deutsch – online findest du schnell Partner.",
+              "**Familie und Bekannte**: Wer russischsprachige Verwandte hat, sollte sie um fünf Minuten Russisch am Tag bitten."
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Sätze, die jedes Gespräch retten",
+        "inhalt": [
+          {
+            "kopf": [
+              "Russisch",
+              "Deutsch"
+            ],
+            "tabelle": [
+              [
+                "*Повторите, пожалуйста.*",
+                "Wiederholen Sie bitte."
+              ],
+              [
+                "*Говорите медленнее, пожалуйста.*",
+                "Sprechen Sie bitte langsamer."
+              ],
+              [
+                "*Как сказать по-русски …?*",
+                "Wie sagt man auf Russisch …?"
+              ],
+              [
+                "*Я не знаю, как это сказать.*",
+                "Ich weiß nicht, wie man das sagt."
+              ],
+              [
+                "*То есть …*",
+                "Das heißt …"
+              ],
+              [
+                "*Ну, как сказать …*",
+                "Na ja, wie soll ich sagen … (Zeit gewinnen)"
+              ]
+            ]
+          },
+          "Für den Anfang reichen Themen wie Familie, Arbeit, Hobbys und was dir gefällt – mit [мне нравится](/uebungen/mne-nravitsja-uebung/) kommst du schon weit."
+        ]
+      },
+      {
+        "h2": "Die Angst vor Fehlern verlieren",
+        "inhalt": [
+          {
+            "liste": [
+              "**Falsche Endungen machen dich fast nie unverständlich.** Russen verstehen *Я иду в школа* trotzdem.",
+              "**Russischsprachige freuen sich**, wenn jemand ihre Sprache lernt – oft mehr, als du erwartest.",
+              "**Klein anfangen**: Ein KI-Gespräch ohne Publikum ist ein sicherer erster Schritt."
+            ]
+          },
+          "Mehr dazu in [Russisch sprechen üben mit KI](/ratgeber/russisch-sprechen-ueben-ki/)."
+        ]
+      },
+      {
+        "h2": "Sprechen mit Katja",
+        "inhalt": [
+          "In Davaigo übst du mit **Katja**, der KI-Gesprächspartnerin: Du sprichst einfach los, sie antwortet mit Stimme auf Russisch, fängt bei A1 mit kurzen Sätzen an und hilft, wenn du nicht weiterkommst. 10 Minuten im Monat sind kostenlos."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "frage": "Wie übe ich Russisch sprechen, wenn ich niemanden kenne?",
+        "antwort": "Mit lautem Nachsprechen, Selbstgesprächen, Sprachnachrichten an dich selbst und einem KI-Gesprächspartner. Später kommt ein Online-Tandem dazu."
+      },
+      {
+        "frage": "Ab wann sollte ich Russisch sprechen?",
+        "antwort": "Ab der ersten Woche – schon *Привет, меня зовут …* laut zu sagen trainiert Aussprache und Selbstvertrauen."
+      },
+      {
+        "frage": "Was, wenn ich den richtigen Fall nicht weiß?",
+        "antwort": "Sprich trotzdem. Eine falsche Endung stört das Verständnis kaum. Mit der Zeit kommen die richtigen Formen von allein."
+      }
+    ],
+    "weiter": [
+      "russisch-sprechen-ueben-ki",
+      "russisch-lernen-fuer-anfaenger"
+    ]
+  },
 ]
