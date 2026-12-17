@@ -211,6 +211,14 @@ export function Datenschutz({ onZurueck }) {
         drittland={tr('USA, abgesichert über Standardvertragsklauseln.')}
       />
       <Empfaenger
+        name="Klarwerk Apps (Besucherzählung)"
+        zweck={tr('Eigene, cookielose Besucherzählung auf der Website (nicht in der App) – wie viele Menschen die Seiten aufrufen')}
+        daten={tr('Aufgerufene Seite, verweisende Website, Gerätetyp (mobil/Desktop), Zeitpunkt. Keine Cookies, keine IP-Adresse; ein täglich wechselnder, nicht rückrechenbarer Kurzwert verhindert Doppelzählungen am selben Tag.')}
+        sitz={tr('Manuel Killert (eigener Server bei Hetzner Online GmbH, Deutschland)')}
+        grundlage={tr('Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer datensparsamen Reichweitenmessung)')}
+        drittland={tr('Keine Übermittlung in Drittländer')}
+      />
+      <Empfaenger
         name="Google Analytics"
         zweck={tr('Anonyme Reichweitenmessung – wie viele Menschen Davaigo nutzen und über welche Wege sie herkommen')}
         daten={tr('Gekürzte IP-Adresse, Seitenaufrufe, Gerätetyp, Herkunftsseite. Cookies mit den Namen _ga und _ga_*. Keine Vokabeln, keine Kontokennung, keine E-Mail-Adresse.')}
