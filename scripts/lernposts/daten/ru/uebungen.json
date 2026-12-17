@@ -2236,5 +2236,1462 @@
     "*в Москве* (prepositional) = where? in Moscow. *в Москву* (accusative) = where to? to Moscow."
    ]
   ]
+ },
+ {
+  "id": "verben-it-1",
+  "thema": "verben",
+  "niveau": "A1",
+  "ab_de": "2027-02-05",
+  "ab_en": "2027-02-05",
+  "slug_de": "russische-verben-auf-it-uebung",
+  "slug_en": "russian-second-conjugation-exercise",
+  "stichworte_de": [
+   "zweite Konjugation",
+   "говорить"
+  ],
+  "stichworte_en": [
+   "second conjugation",
+   "говорить"
+  ],
+  "titel_de": "Russische Verben auf -ить: говорить, любить, звонить – Übung",
+  "titel_en": "Russian -ить verbs: говорить, любить, звонить – exercise",
+  "kurz_titel_de": "Verben auf -ить",
+  "kurz_titel_en": "-ить verbs",
+  "seitentitel_de": "Russische Verben auf -ить: Übung mit Lösungen",
+  "seitentitel_en": "Russian Second Conjugation Exercise with Answers",
+  "beschreibung_de": "я говорю, ты говоришь, они говорят: die zweite russische Konjugation, der Konsonantenwechsel bei люблю und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "я говорю, ты говоришь, они говорят: the second Russian conjugation, the consonant change in люблю, and 12 practice sentences with answers.",
+  "kurz_de": "Verben auf **-ить** gehören meist zur zweiten Konjugation: **-ю/-у, -ишь, -ит, -им, -ите, -ят/-ат**. *говорить* → *я говорю, ты говоришь, он говорит, мы говорим, вы говорите, они говорят*. Der Unterschied zur ersten Konjugation: **и** statt **е** in den Endungen. Bei manchen Verben ändert sich in der ich-Form der Konsonant: *любить → люблю*.",
+  "kurz_en": "Verbs in **-ить** usually follow the second conjugation: **-ю/-у, -ишь, -ит, -им, -ите, -ят/-ат**. *говорить* → *я говорю, ты говоришь, он говорит, мы говорим, вы говорите, они говорят*. The difference from the first conjugation: **и** instead of **е** in the endings. Some verbs change a consonant in the я-form: *любить → люблю*.",
+  "bild_titel_de": "говорить – sprechen",
+  "bild_titel_en": "говорить – to speak",
+  "bild_unter_de": "Die zweite Konjugation",
+  "bild_unter_en": "The second conjugation",
+  "bild_alt_de": "Infografik: Konjugation des russischen Verbs говорить im Präsens",
+  "bild_alt_en": "Infographic: present-tense conjugation of the Russian verb говорить",
+  "tafel_de": [
+   [
+    "ich spreche",
+    "я говорю"
+   ],
+   [
+    "du sprichst",
+    "ты говоришь"
+   ],
+   [
+    "er / sie spricht",
+    "он / она говорит"
+   ],
+   [
+    "wir sprechen",
+    "мы говорим"
+   ],
+   [
+    "ihr sprecht / Sie sprechen",
+    "вы говорите"
+   ],
+   [
+    "sie sprechen",
+    "они говорят"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I speak",
+    "я говорю"
+   ],
+   [
+    "you speak",
+    "ты говоришь"
+   ],
+   [
+    "he / she speaks",
+    "он / она говорит"
+   ],
+   [
+    "we speak",
+    "мы говорим"
+   ],
+   [
+    "you speak (pl./formal)",
+    "вы говорите"
+   ],
+   [
+    "they speak",
+    "они говорят"
+   ]
+  ],
+  "intro_de": [
+   "Nach *читать* kommt *говорить*: das zweite große Muster der russischen Verben. Wer beide kann, konjugiert den Großteil aller Verben im Präsens."
+  ],
+  "intro_en": [
+   "After *читать* comes *говорить*: the second big pattern of Russian verbs. Know both and you can conjugate most verbs in the present tense."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "1. Konjugation (читать)",
+     "2. Konjugation (говорить)"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*читаю*",
+      "*говорю*"
+     ],
+     [
+      "ты",
+      "*читаешь*",
+      "*говоришь*"
+     ],
+     [
+      "он / она",
+      "*читает*",
+      "*говорит*"
+     ],
+     [
+      "мы",
+      "*читаем*",
+      "*говорим*"
+     ],
+     [
+      "вы",
+      "*читаете*",
+      "*говорите*"
+     ],
+     [
+      "они",
+      "*читают*",
+      "*говорят*"
+     ]
+    ]
+   },
+   "Konsonantenwechsel nur in der ich-Form: *любить → люблю, любишь*; *готовить → готовлю*; *видеть → вижу*; *платить → плачу*. Nach Zischlauten wird *-ю* zu *-у* und *-ят* zu *-ат*: *учить → учу, учат*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "1st conjugation (читать)",
+     "2nd conjugation (говорить)"
+    ],
+    "tabelle": [
+     [
+      "я",
+      "*читаю*",
+      "*говорю*"
+     ],
+     [
+      "ты",
+      "*читаешь*",
+      "*говоришь*"
+     ],
+     [
+      "он / она",
+      "*читает*",
+      "*говорит*"
+     ],
+     [
+      "мы",
+      "*читаем*",
+      "*говорим*"
+     ],
+     [
+      "вы",
+      "*читаете*",
+      "*говорите*"
+     ],
+     [
+      "они",
+      "*читают*",
+      "*говорят*"
+     ]
+    ]
+   },
+   "Consonant change only in the я-form: *любить → люблю, любишь*; *готовить → готовлю*; *видеть → вижу*; *платить → плачу*. After hushing sounds *-ю* becomes *-у* and *-ят* becomes *-ат*: *учить → учу, учат*."
+  ],
+  "aufgabe_de": "Wähle die richtige Verbform. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct verb form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Я ___ по-русски.",
+    "loesung": "говорю",
+    "optionen": [
+     "говорю",
+     "говоришь",
+     "говорит"
+    ],
+    "de": "Ich spreche Russisch.",
+    "en": "I speak Russian.",
+    "warum_de": "*я* → *-ю*.",
+    "warum_en": "*я* → *-ю*."
+   },
+   {
+    "satz": "Ты ___ по-немецки?",
+    "loesung": "говоришь",
+    "optionen": [
+     "говорешь",
+     "говоришь",
+     "говорит"
+    ],
+    "de": "Sprichst du Deutsch?",
+    "en": "Do you speak German?",
+    "warum_de": "2. Konjugation: *-ишь* mit **и**.",
+    "warum_en": "2nd conjugation: *-ишь* with **и**."
+   },
+   {
+    "satz": "Я ___ кофе.",
+    "loesung": "люблю",
+    "optionen": [
+     "любю",
+     "люблю",
+     "любит"
+    ],
+    "de": "Ich liebe Kaffee.",
+    "en": "I love coffee.",
+    "warum_de": "Konsonantenwechsel: *любить → люблю*.",
+    "warum_en": "Consonant change: *любить → люблю*."
+   },
+   {
+    "satz": "Мама ___ борщ.",
+    "loesung": "готовит",
+    "optionen": [
+     "готовлю",
+     "готовит",
+     "готовят"
+    ],
+    "de": "Mama kocht Borschtsch.",
+    "en": "Mum is cooking borscht.",
+    "warum_de": "Eine Person → *-ит*. Das *л* gibt es nur in der ich-Form.",
+    "warum_en": "One person → *-ит*. The *л* only appears in the я-form."
+   },
+   {
+    "satz": "Мы ___ в Москве.",
+    "loesung": "живём",
+    "optionen": [
+     "живём",
+     "живим",
+     "живут"
+    ],
+    "de": "Wir wohnen in Moskau.",
+    "en": "We live in Moscow.",
+    "warum_de": "Falle: *жить* gehört zur 1. Konjugation – *живём*.",
+    "warum_en": "Trap: *жить* belongs to the 1st conjugation – *живём*."
+   },
+   {
+    "satz": "Вы ___ по-английски?",
+    "loesung": "говорите",
+    "optionen": [
+     "говорите",
+     "говорете",
+     "говорят"
+    ],
+    "de": "Sprechen Sie Englisch?",
+    "en": "Do you speak English?",
+    "warum_de": "*вы* → *-ите*.",
+    "warum_en": "*вы* → *-ите*."
+   },
+   {
+    "satz": "Они ___ музыку.",
+    "loesung": "любят",
+    "optionen": [
+     "любют",
+     "любят",
+     "любит"
+    ],
+    "de": "Sie lieben Musik.",
+    "en": "They love music.",
+    "warum_de": "2. Konjugation: *они* → *-ят*.",
+    "warum_en": "2nd conjugation: *они* → *-ят*."
+   },
+   {
+    "satz": "Я ___ маме каждый день.",
+    "loesung": "звоню",
+    "optionen": [
+     "звоню",
+     "звонишь",
+     "звонят"
+    ],
+    "de": "Ich rufe Mama jeden Tag an.",
+    "en": "I call Mum every day.",
+    "warum_de": "*я* → *-ю*.",
+    "warum_en": "*я* → *-ю*."
+   },
+   {
+    "satz": "Студенты ___ русский язык.",
+    "loesung": "учат",
+    "optionen": [
+     "учят",
+     "учат",
+     "учит"
+    ],
+    "de": "Die Studenten lernen Russisch.",
+    "en": "The students are learning Russian.",
+    "warum_de": "Nach *ч* wird *-ят* zu *-ат*: *учат*.",
+    "warum_en": "After *ч*, *-ят* becomes *-ат*: *учат*."
+   },
+   {
+    "satz": "Я тебя не ___.",
+    "loesung": "вижу",
+    "optionen": [
+     "видю",
+     "вижу",
+     "видит"
+    ],
+    "de": "Ich sehe dich nicht.",
+    "en": "I can’t see you.",
+    "warum_de": "Konsonantenwechsel: *видеть → вижу*.",
+    "warum_en": "Consonant change: *видеть → вижу*."
+   },
+   {
+    "satz": "Сколько ты ___ за квартиру?",
+    "loesung": "платишь",
+    "optionen": [
+     "плачу",
+     "платишь",
+     "платят"
+    ],
+    "de": "Wie viel zahlst du für die Wohnung?",
+    "en": "How much do you pay for the flat?",
+    "warum_de": "Nur *я плачу* hat das *ч*, sonst *т*: *платишь*.",
+    "warum_en": "Only *я плачу* has *ч*; otherwise *т*: *платишь*."
+   },
+   {
+    "satz": "Где вы ___?",
+    "loesung": "учитесь",
+    "optionen": [
+     "учитесь",
+     "учетесь",
+     "учатся"
+    ],
+    "de": "Wo studieren Sie?",
+    "en": "Where do you study?",
+    "warum_de": "*учиться* + *вы* → *учитесь*.",
+    "warum_en": "*учиться* + *вы* → *учитесь*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Woran erkenne ich die zweite Konjugation?",
+    "Die meisten Verben auf *-ить* gehören dazu, dazu einige auf *-еть* (*видеть, смотреть*) und *-ать* nach Zischlaut (*слышать, держать*). In der *ты*-Form steht ein **и**: *говоришь*."
+   ],
+   [
+    "Warum heißt es „люблю“ mit л?",
+    "Bei Verben mit *б, в, п, м, ф* vor *-ить* kommt in der ich-Form ein *л* dazu: *люблю, готовлю, куплю*. Nur dort."
+   ],
+   [
+    "Gehört „жить“ zur zweiten Konjugation?",
+    "Nein, trotz *-ить*: *живу, живёшь, живут* – 1. Konjugation. Solche Ausnahmen lernt man einzeln."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I recognise the second conjugation?",
+    "Most verbs in *-ить* belong to it, plus some in *-еть* (*видеть, смотреть*) and *-ать* after hushing sounds (*слышать, держать*). The *ты*-form has an **и**: *говоришь*."
+   ],
+   [
+    "Why is it “люблю” with л?",
+    "Verbs with *б, в, п, м, ф* before *-ить* add an *л* in the я-form: *люблю, готовлю, куплю*. Only there."
+   ],
+   [
+    "Does “жить” belong to the second conjugation?",
+    "No, despite *-ить*: *живу, живёшь, живут* – 1st conjugation. Exceptions like this are learned one by one."
+   ]
+  ]
+ },
+ {
+  "id": "plural-1",
+  "thema": "plural",
+  "niveau": "A1",
+  "ab_de": "2027-02-12",
+  "ab_en": "2027-02-12",
+  "slug_de": "russischer-plural-uebung",
+  "slug_en": "russian-plural-exercise",
+  "stichworte_de": [
+   "Plural",
+   "russischen Plural"
+  ],
+  "stichworte_en": [
+   "Russian plural",
+   "plural nouns"
+  ],
+  "titel_de": "Russischer Plural: Übung mit 12 Wörtern und Lösungen",
+  "titel_en": "Russian plural nouns: exercise with 12 words and answers",
+  "kurz_titel_de": "Plural",
+  "kurz_titel_en": "plural",
+  "seitentitel_de": "Russischer Plural Übung: -ы, -и, -а (A1)",
+  "seitentitel_en": "Russian Plural Nouns Exercise with Answers (A1)",
+  "beschreibung_de": "Wann -ы, wann -и, wann -а? Die Pluralregeln für russische Nomen, die Rechtschreibregel nach г, к, х, ж, ш und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "When -ы, when -и, when -а? The plural rules for Russian nouns, the spelling rule after г, к, х, ж, ш, and 12 practice sentences with answers.",
+  "kurz_de": "Männliche und weibliche Nomen bekommen im Plural **-ы** (*стол → столы, мама → мамы*). Nach **г, к, х, ж, ш, ч, щ** und bei weichen Endungen (**-й, -ь, -я**) steht **-и** (*книга → книги, музей → музеи*). Sächliche Wörter auf **-о** bekommen **-а** (*окно → окна*), auf **-е** bekommen **-я** (*море → моря*).",
+  "kurz_en": "Masculine and feminine nouns take **-ы** in the plural (*стол → столы, мама → мамы*). After **г, к, х, ж, ш, ч, щ** and with soft endings (**-й, -ь, -я**) it’s **-и** (*книга → книги, музей → музеи*). Neuter nouns in **-о** take **-а** (*окно → окна*), in **-е** they take **-я** (*море → моря*).",
+  "bild_titel_de": "Plural auf Russisch",
+  "bild_titel_en": "Russian plural",
+  "bild_unter_de": "-ы, -и, -а, -я",
+  "bild_unter_en": "-ы, -и, -а, -я",
+  "bild_alt_de": "Infografik: Pluralendungen russischer Nomen mit Beispielen",
+  "bild_alt_en": "Infographic: Russian plural noun endings with examples",
+  "tafel_de": [
+   [
+    "Konsonant → -ы",
+    "стол → столы"
+   ],
+   [
+    "-а → -ы",
+    "мама → мамы"
+   ],
+   [
+    "nach к, г, х → -и",
+    "книга → книги"
+   ],
+   [
+    "-й, -ь, -я → -и",
+    "музей → музеи"
+   ],
+   [
+    "-о → -а",
+    "окно → окна"
+   ],
+   [
+    "-е → -я",
+    "море → моря"
+   ],
+   [
+    "Ausnahme",
+    "друг → друзья"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "consonant → -ы",
+    "стол → столы"
+   ],
+   [
+    "-а → -ы",
+    "мама → мамы"
+   ],
+   [
+    "after к, г, х → -и",
+    "книга → книги"
+   ],
+   [
+    "-й, -ь, -я → -и",
+    "музей → музеи"
+   ],
+   [
+    "-о → -а",
+    "окно → окна"
+   ],
+   [
+    "-е → -я",
+    "море → моря"
+   ],
+   [
+    "exception",
+    "друг → друзья"
+   ]
+  ],
+  "intro_de": [
+   "Der russische Plural im Nominativ ist einfacher als der deutsche: Es gibt nur vier Endungen, und welche passt, verrät meist das Wortende."
+  ],
+  "intro_en": [
+   "The Russian nominative plural is surprisingly regular: there are only four endings, and the end of the word usually tells you which one fits."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Singular endet auf",
+     "Plural",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "Konsonant, -а",
+      "-ы",
+      "*журнал → журналы, газета → газеты*"
+     ],
+     [
+      "г, к, х, ж, ш, ч, щ + -а / Konsonant",
+      "-и",
+      "*книга → книги, нож → ножи*"
+     ],
+     [
+      "-й, -ь, -я",
+      "-и",
+      "*музей → музеи, словарь → словари, неделя → недели*"
+     ],
+     [
+      "-о",
+      "-а",
+      "*окно → окна, письмо → письма*"
+     ],
+     [
+      "-е",
+      "-я",
+      "*море → моря, платье → платья*"
+     ]
+    ]
+   },
+   "Die Rechtschreibregel: Nach *г, к, х, ж, ш, ч, щ* schreibt man nie *ы*, sondern *и*. Wichtige Ausnahmen: *дом → дома, город → города, друг → друзья, брат → братья, человек → люди, ребёнок → дети*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Singular ends in",
+     "plural",
+     "example"
+    ],
+    "tabelle": [
+     [
+      "consonant, -а",
+      "-ы",
+      "*журнал → журналы, газета → газеты*"
+     ],
+     [
+      "г, к, х, ж, ш, ч, щ + -а / consonant",
+      "-и",
+      "*книга → книги, нож → ножи*"
+     ],
+     [
+      "-й, -ь, -я",
+      "-и",
+      "*музей → музеи, словарь → словари, неделя → недели*"
+     ],
+     [
+      "-о",
+      "-а",
+      "*окно → окна, письмо → письма*"
+     ],
+     [
+      "-е",
+      "-я",
+      "*море → моря, платье → платья*"
+     ]
+    ]
+   },
+   "The spelling rule: after *г, к, х, ж, ш, ч, щ* you never write *ы*, always *и*. Key exceptions: *дом → дома, город → города, друг → друзья, брат → братья, человек → люди, ребёнок → дети*."
+  ],
+  "aufgabe_de": "Wähle die richtige Pluralform. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct plural form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "На столе лежат ___. (журнал)",
+    "loesung": "журналы",
+    "optionen": [
+     "журналы",
+     "журнали",
+     "журнала"
+    ],
+    "de": "Auf dem Tisch liegen Zeitschriften.",
+    "en": "There are magazines on the table.",
+    "warum_de": "Konsonant → *-ы*.",
+    "warum_en": "Consonant → *-ы*."
+   },
+   {
+    "satz": "Это мои ___. (книга)",
+    "loesung": "книги",
+    "optionen": [
+     "книгы",
+     "книги",
+     "книга"
+    ],
+    "de": "Das sind meine Bücher.",
+    "en": "These are my books.",
+    "warum_de": "Nach *г* nie *ы* → *книги*.",
+    "warum_en": "Never *ы* after *г* → *книги*."
+   },
+   {
+    "satz": "Откройте, пожалуйста, ___. (окно)",
+    "loesung": "окна",
+    "optionen": [
+     "окны",
+     "окна",
+     "окни"
+    ],
+    "de": "Öffnen Sie bitte die Fenster.",
+    "en": "Please open the windows.",
+    "warum_de": "Sächlich *-о* → *-а*.",
+    "warum_en": "Neuter *-о* → *-а*."
+   },
+   {
+    "satz": "В Москве есть очень красивые ___. (музей)",
+    "loesung": "музеи",
+    "optionen": [
+     "музеы",
+     "музеи",
+     "музея"
+    ],
+    "de": "In Moskau gibt es sehr schöne Museen.",
+    "en": "Moscow has some very beautiful museums.",
+    "warum_de": "*-й* → *-и*: *музеи*.",
+    "warum_en": "*-й* → *-и*: *музеи*."
+   },
+   {
+    "satz": "Мои ___ живут в Киеве. (сестра)",
+    "loesung": "сёстры",
+    "optionen": [
+     "сестры",
+     "сёстры",
+     "сестри"
+    ],
+    "de": "Meine Schwestern wohnen in Kiew.",
+    "en": "My sisters live in Kyiv.",
+    "warum_de": "*-а* → *-ы*, mit Betonungswechsel: *сёстры*.",
+    "warum_en": "*-а* → *-ы*, with a stress shift: *сёстры*."
+   },
+   {
+    "satz": "Где мои ___? (друг)",
+    "loesung": "друзья",
+    "optionen": [
+     "други",
+     "друзья",
+     "друга"
+    ],
+    "de": "Wo sind meine Freunde?",
+    "en": "Where are my friends?",
+    "warum_de": "Ausnahme: *друг → друзья*.",
+    "warum_en": "Exception: *друг → друзья*."
+   },
+   {
+    "satz": "В этом районе новые ___. (дом)",
+    "loesung": "дома",
+    "optionen": [
+     "домы",
+     "дома",
+     "доми"
+    ],
+    "de": "In diesem Viertel sind die Häuser neu.",
+    "en": "The houses in this area are new.",
+    "warum_de": "Ausnahme: *дом → дома* (betont auf der Endung).",
+    "warum_en": "Exception: *дом → дома* (stress on the ending)."
+   },
+   {
+    "satz": "Какие красивые ___! (платье)",
+    "loesung": "платья",
+    "optionen": [
+     "платьи",
+     "платья",
+     "платьы"
+    ],
+    "de": "Was für schöne Kleider!",
+    "en": "What beautiful dresses!",
+    "warum_de": "Sächlich *-е* → *-я*.",
+    "warum_en": "Neuter *-е* → *-я*."
+   },
+   {
+    "satz": "Все ___ в школе. (ребёнок)",
+    "loesung": "дети",
+    "optionen": [
+     "ребёнки",
+     "дети",
+     "ребята"
+    ],
+    "de": "Alle Kinder sind in der Schule.",
+    "en": "All the children are at school.",
+    "warum_de": "Eigener Plural: *ребёнок → дети*.",
+    "warum_en": "Separate plural: *ребёнок → дети*."
+   },
+   {
+    "satz": "Где мои ___? (ключ)",
+    "loesung": "ключи",
+    "optionen": [
+     "ключы",
+     "ключи",
+     "ключа"
+    ],
+    "de": "Wo sind meine Schlüssel?",
+    "en": "Where are my keys?",
+    "warum_de": "Nach *ч* nie *ы* → *ключи*.",
+    "warum_en": "Never *ы* after *ч* → *ключи*."
+   },
+   {
+    "satz": "Эти ___ очень умные. (студентка)",
+    "loesung": "студентки",
+    "optionen": [
+     "студентки",
+     "студентке",
+     "студентка"
+    ],
+    "de": "Diese Studentinnen sind sehr klug.",
+    "en": "These students are very clever.",
+    "warum_de": "*-ка* → nach *к* steht *-и*: *студентки*.",
+    "warum_en": "*-ка* → after *к* it’s *-и*: *студентки*."
+   },
+   {
+    "satz": "На улице много ___. (человек)",
+    "loesung": "людей",
+    "optionen": [
+     "человеки",
+     "людей",
+     "люди"
+    ],
+    "de": "Auf der Straße sind viele Leute.",
+    "en": "There are lots of people on the street.",
+    "warum_de": "Plural von *человек* ist *люди*; nach *много* Genitiv Plural: *людей*.",
+    "warum_en": "The plural of *человек* is *люди*; after *много* it’s genitive plural: *людей*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann schreibt man im russischen Plural -и statt -ы?",
+    "Nach *г, к, х, ж, ш, ч, щ* und nach weichen Endungen (*-й, -ь, -я*). Sonst *-ы*."
+   ],
+   [
+    "Warum heißt es „дома“ und nicht „домы“?",
+    "Eine Gruppe männlicher Wörter hat einen betonten Plural auf *-а*: *дом → дома́, город → города́, паспорт → паспорта́*. Man lernt sie einzeln."
+   ],
+   [
+    "Was ist der Plural von „человек“?",
+    "*люди* (Menschen, Leute). Nach Zahlen bleibt aber *человек*: *пять человек* – fünf Personen."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When does the Russian plural use -и instead of -ы?",
+    "After *г, к, х, ж, ш, ч, щ* and after soft endings (*-й, -ь, -я*). Otherwise *-ы*."
+   ],
+   [
+    "Why “дома” and not “домы”?",
+    "A group of masculine nouns has a stressed plural in *-а*: *дом → дома́, город → города́, паспорт → паспорта́*. They’re learned individually."
+   ],
+   [
+    "What’s the plural of “человек”?",
+    "*люди* (people). After numbers, though, it stays *человек*: *пять человек* – five people."
+   ]
+  ]
+ },
+ {
+  "id": "adjektive-1",
+  "thema": "adjektive",
+  "niveau": "A1",
+  "ab_de": "2027-02-19",
+  "ab_en": "2027-02-19",
+  "slug_de": "russische-adjektive-uebung",
+  "slug_en": "russian-adjective-endings-exercise",
+  "stichworte_de": [
+   "Adjektivendungen",
+   "russischen Adjektive"
+  ],
+  "stichworte_en": [
+   "adjective endings",
+   "Russian adjectives"
+  ],
+  "titel_de": "Russische Adjektive: новый, новая, новое – Übung mit Lösungen",
+  "titel_en": "Russian adjectives: новый, новая, новое – exercise with answers",
+  "kurz_titel_de": "Adjektive",
+  "kurz_titel_en": "adjectives",
+  "seitentitel_de": "Russische Adjektivendungen Übung (Nominativ, A1)",
+  "seitentitel_en": "Russian Adjective Endings Exercise (Nominative, A1)",
+  "beschreibung_de": "-ый, -ая, -ое, -ые: wie sich russische Adjektive im Nominativ an das Nomen anpassen, die Varianten -ий und -ой und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "-ый, -ая, -ое, -ые: how Russian adjectives agree with the noun in the nominative, the -ий and -ой variants, and 12 practice sentences with answers.",
+  "kurz_de": "Russische Adjektive passen sich an Genus und Zahl an: männlich **-ый** (*новый дом*), weiblich **-ая** (*новая машина*), sächlich **-ое** (*новое окно*), Plural **-ые** (*новые дома*). Varianten: betont **-ой** (*большой*), weich **-ий/-яя/-ее/-ие** (*синий*), nach *г, к, х, ж, ш* **-ий** (*русский*).",
+  "kurz_en": "Russian adjectives agree in gender and number: masculine **-ый** (*новый дом*), feminine **-ая** (*новая машина*), neuter **-ое** (*новое окно*), plural **-ые** (*новые дома*). Variants: stressed **-ой** (*большой*), soft **-ий/-яя/-ее/-ие** (*синий*), and **-ий** after *г, к, х, ж, ш* (*русский*).",
+  "bild_titel_de": "новый, новая, новое",
+  "bild_titel_en": "новый, новая, новое",
+  "bild_unter_de": "Adjektive im Nominativ",
+  "bild_unter_en": "Adjectives in the nominative",
+  "bild_alt_de": "Infografik: russische Adjektivendungen im Nominativ mit Beispielen",
+  "bild_alt_en": "Infographic: Russian adjective endings in the nominative with examples",
+  "tafel_de": [
+   [
+    "männlich",
+    "новый дом"
+   ],
+   [
+    "weiblich",
+    "новая машина"
+   ],
+   [
+    "sächlich",
+    "новое окно"
+   ],
+   [
+    "Plural",
+    "новые дома"
+   ],
+   [
+    "betont -ой",
+    "большой город"
+   ],
+   [
+    "weich -ий",
+    "синее море"
+   ],
+   [
+    "nach к",
+    "русский язык"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "masculine",
+    "новый дом"
+   ],
+   [
+    "feminine",
+    "новая машина"
+   ],
+   [
+    "neuter",
+    "новое окно"
+   ],
+   [
+    "plural",
+    "новые дома"
+   ],
+   [
+    "stressed -ой",
+    "большой город"
+   ],
+   [
+    "soft -ий",
+    "синее море"
+   ],
+   [
+    "after к",
+    "русский язык"
+   ]
+  ],
+  "intro_de": [
+   "Adjektive sind die perfekte Genus-Übung: Wer *новый, новая, новое* sicher setzt, hat das Geschlecht der Nomen verstanden – und braucht dafür nur vier Endungen."
+  ],
+  "intro_en": [
+   "Adjectives are perfect gender practice: get *новый, новая, новое* right and you’ve understood noun gender – with just four endings."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "hart",
+     "betont",
+     "weich",
+     "nach г, к, х"
+    ],
+    "tabelle": [
+     [
+      "männlich",
+      "*новый*",
+      "*большой*",
+      "*синий*",
+      "*русский*"
+     ],
+     [
+      "weiblich",
+      "*новая*",
+      "*большая*",
+      "*синяя*",
+      "*русская*"
+     ],
+     [
+      "sächlich",
+      "*новое*",
+      "*большое*",
+      "*синее*",
+      "*русское*"
+     ],
+     [
+      "Plural",
+      "*новые*",
+      "*большие*",
+      "*синие*",
+      "*русские*"
+     ]
+    ]
+   },
+   "Merkhilfe: Die Adjektivendung „reimt“ sich oft auf die Frage: *какой?* → *новый*, *какая?* → *новая*, *какое?* → *новое*, *какие?* → *новые*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "hard",
+     "stressed",
+     "soft",
+     "after г, к, х"
+    ],
+    "tabelle": [
+     [
+      "masculine",
+      "*новый*",
+      "*большой*",
+      "*синий*",
+      "*русский*"
+     ],
+     [
+      "feminine",
+      "*новая*",
+      "*большая*",
+      "*синяя*",
+      "*русская*"
+     ],
+     [
+      "neuter",
+      "*новое*",
+      "*большое*",
+      "*синее*",
+      "*русское*"
+     ],
+     [
+      "plural",
+      "*новые*",
+      "*большие*",
+      "*синие*",
+      "*русские*"
+     ]
+    ]
+   },
+   "Memory aid: the ending often “rhymes” with the question: *какой?* → *новый*, *какая?* → *новая*, *какое?* → *новое*, *какие?* → *новые*."
+  ],
+  "aufgabe_de": "Wähle die passende Adjektivform. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the right adjective form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Это ___ машина.",
+    "loesung": "новая",
+    "optionen": [
+     "новый",
+     "новая",
+     "новое"
+    ],
+    "de": "Das ist ein neues Auto.",
+    "en": "This is a new car.",
+    "warum_de": "*машина* ist weiblich → *-ая*.",
+    "warum_en": "*машина* is feminine → *-ая*."
+   },
+   {
+    "satz": "У нас ___ дом.",
+    "loesung": "большой",
+    "optionen": [
+     "большой",
+     "большая",
+     "большое"
+    ],
+    "de": "Wir haben ein großes Haus.",
+    "en": "We have a big house.",
+    "warum_de": "*дом* männlich; betonte Endung → *-ой*.",
+    "warum_en": "*дом* is masculine; stressed ending → *-ой*."
+   },
+   {
+    "satz": "Какое ___ море!",
+    "loesung": "синее",
+    "optionen": [
+     "синий",
+     "синяя",
+     "синее"
+    ],
+    "de": "Was für ein blaues Meer!",
+    "en": "What a blue sea!",
+    "warum_de": "*море* sächlich, weiches Adjektiv → *-ее*.",
+    "warum_en": "*море* is neuter, soft adjective → *-ее*."
+   },
+   {
+    "satz": "Это ___ язык.",
+    "loesung": "русский",
+    "optionen": [
+     "русскый",
+     "русский",
+     "русская"
+    ],
+    "de": "Das ist die russische Sprache.",
+    "en": "This is the Russian language.",
+    "warum_de": "Nach *к* nie *ы* → *-ий*.",
+    "warum_en": "Never *ы* after *к* → *-ий*."
+   },
+   {
+    "satz": "Мои ___ друзья живут в Сочи.",
+    "loesung": "старые",
+    "optionen": [
+     "старый",
+     "старые",
+     "старая"
+    ],
+    "de": "Meine alten Freunde wohnen in Sotschi.",
+    "en": "My old friends live in Sochi.",
+    "warum_de": "Plural → *-ые*.",
+    "warum_en": "Plural → *-ые*."
+   },
+   {
+    "satz": "Сегодня ___ погода.",
+    "loesung": "хорошая",
+    "optionen": [
+     "хороший",
+     "хорошая",
+     "хорошее"
+    ],
+    "de": "Heute ist schönes Wetter.",
+    "en": "The weather is nice today.",
+    "warum_de": "*погода* weiblich → *-ая*.",
+    "warum_en": "*погода* is feminine → *-ая*."
+   },
+   {
+    "satz": "Это очень ___ окно.",
+    "loesung": "большое",
+    "optionen": [
+     "большой",
+     "большая",
+     "большое"
+    ],
+    "de": "Das ist ein sehr großes Fenster.",
+    "en": "That’s a very big window.",
+    "warum_de": "*окно* sächlich → *-ое*.",
+    "warum_en": "*окно* is neuter → *-ое*."
+   },
+   {
+    "satz": "Мой ___ цвет – зелёный.",
+    "loesung": "любимый",
+    "optionen": [
+     "любимый",
+     "любимая",
+     "любимое"
+    ],
+    "de": "Meine Lieblingsfarbe ist Grün.",
+    "en": "My favourite colour is green.",
+    "warum_de": "*цвет* männlich → *-ый*.",
+    "warum_en": "*цвет* is masculine → *-ый*."
+   },
+   {
+    "satz": "Это ___ книги.",
+    "loesung": "интересные",
+    "optionen": [
+     "интересная",
+     "интересные",
+     "интересное"
+    ],
+    "de": "Das sind interessante Bücher.",
+    "en": "These are interesting books.",
+    "warum_de": "*книги* Plural → *-ые*.",
+    "warum_en": "*книги* is plural → *-ые*."
+   },
+   {
+    "satz": "Мой папа ___.",
+    "loesung": "добрый",
+    "optionen": [
+     "добрый",
+     "добрая"
+    ],
+    "de": "Mein Papa ist gütig.",
+    "en": "My dad is kind.",
+    "warum_de": "*папа* ist ein Mann → männlich *-ый*, trotz *-а*.",
+    "warum_en": "*папа* is a man → masculine *-ый*, despite *-а*."
+   },
+   {
+    "satz": "Где ___ рубашка?",
+    "loesung": "синяя",
+    "optionen": [
+     "синий",
+     "синяя",
+     "синее"
+    ],
+    "de": "Wo ist das blaue Hemd?",
+    "en": "Where’s the blue shirt?",
+    "warum_de": "*рубашка* weiblich, weiches Adjektiv → *-яя*.",
+    "warum_en": "*рубашка* is feminine, soft adjective → *-яя*."
+   },
+   {
+    "satz": "Это ___ кафе.",
+    "loesung": "маленькое",
+    "optionen": [
+     "маленький",
+     "маленькая",
+     "маленькое"
+    ],
+    "de": "Das ist ein kleines Café.",
+    "en": "This is a small café.",
+    "warum_de": "*кафе* ist sächlich → *-ое*.",
+    "warum_en": "*кафе* is neuter → *-ое*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wie viele Endungen haben russische Adjektive?",
+    "Im Nominativ vier: männlich, weiblich, sächlich, Plural. In den anderen Fällen kommen weitere dazu – aber immer nach demselben Prinzip."
+   ],
+   [
+    "Wann heißt es „-ой“ statt „-ый“?",
+    "Wenn die Endung betont ist: *большо́й, молодо́й, родно́й*. Unbetont steht *-ый*: *но́вый*."
+   ],
+   [
+    "Warum ist „кафе“ sächlich?",
+    "Unveränderliche Fremdwörter auf *-е, -о, -и* sind meist sächlich: *новое кафе, большое метро*. Ausnahme: *кофе* (männlich)."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How many endings do Russian adjectives have?",
+    "In the nominative, four: masculine, feminine, neuter, plural. Other cases add more – but on the same principle."
+   ],
+   [
+    "When is it “-ой” instead of “-ый”?",
+    "When the ending is stressed: *большо́й, молодо́й, родно́й*. Unstressed it’s *-ый*: *но́вый*."
+   ],
+   [
+    "Why is “кафе” neuter?",
+    "Indeclinable loanwords in *-е, -о, -и* are usually neuter: *новое кафе, большое метро*. Exception: *кофе* (masculine)."
+   ]
+  ]
+ },
+ {
+  "id": "akkusativ-1",
+  "thema": "faelle",
+  "niveau": "A1",
+  "ab_de": "2027-02-26",
+  "ab_en": "2027-02-26",
+  "slug_de": "russischer-akkusativ-uebung",
+  "slug_en": "russian-accusative-exercise",
+  "stichworte_de": [
+   "Akkusativ",
+   "russischen Akkusativ"
+  ],
+  "stichworte_en": [
+   "accusative case",
+   "Russian accusative"
+  ],
+  "titel_de": "Russischer Akkusativ: Übung mit 12 Sätzen und Lösungen",
+  "titel_en": "Russian accusative case: exercise with 12 sentences and answers",
+  "kurz_titel_de": "Akkusativ",
+  "kurz_titel_en": "accusative",
+  "seitentitel_de": "Russischer Akkusativ Übung mit Lösungen (A1)",
+  "seitentitel_en": "Russian Accusative Case Exercise with Answers (A1)",
+  "beschreibung_de": "Я вижу маму, я читаю книгу: der russische Akkusativ in einer Tabelle, die Regel für belebte Nomen und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "Я вижу маму, я читаю книгу: the Russian accusative in one table, the animate noun rule, and 12 practice sentences with answers.",
+  "kurz_de": "Der Akkusativ steht beim direkten Objekt (*wen? was?*) und nach *в/на* bei Richtung (*wohin?*). Die gute Nachricht: Nur weibliche Wörter auf **-а/-я** ändern sich deutlich: **-а → -у**, **-я → -ю** (*мама → маму, неделя → неделю*). Männliche Sachen und sächliche Wörter bleiben gleich (*дом, окно*). Männliche **Lebewesen** bekommen **-а/-я** (*брат → брата*).",
+  "kurz_en": "The accusative marks the direct object (*whom? what?*) and direction after *в/на* (*where to?*). Good news: only feminine nouns in **-а/-я** change clearly: **-а → -у**, **-я → -ю** (*мама → маму, неделя → неделю*). Masculine things and neuter nouns stay the same (*дом, окно*). Masculine **living beings** take **-а/-я** (*брат → брата*).",
+  "bild_titel_de": "Akkusativ",
+  "bild_titel_en": "Accusative",
+  "bild_unter_de": "Wen? Was? Wohin?",
+  "bild_unter_en": "Whom? What? Where to?",
+  "bild_alt_de": "Infografik: russischer Akkusativ mit Endungen und Beispielsätzen",
+  "bild_alt_en": "Infographic: Russian accusative case endings with example sentences",
+  "tafel_de": [
+   [
+    "-а → -у",
+    "Я люблю маму."
+   ],
+   [
+    "-я → -ю",
+    "Я жду Таню."
+   ],
+   [
+    "Sache bleibt",
+    "Я вижу дом."
+   ],
+   [
+    "sächlich bleibt",
+    "Я открываю окно."
+   ],
+   [
+    "männl. Person -а",
+    "Я жду брата."
+   ],
+   [
+    "Richtung",
+    "Я иду в школу."
+   ]
+  ],
+  "tafel_en": [
+   [
+    "-а → -у",
+    "Я люблю маму."
+   ],
+   [
+    "-я → -ю",
+    "Я жду Таню."
+   ],
+   [
+    "thing stays",
+    "Я вижу дом."
+   ],
+   [
+    "neuter stays",
+    "Я открываю окно."
+   ],
+   [
+    "masc. person -а",
+    "Я жду брата."
+   ],
+   [
+    "direction",
+    "Я иду в школу."
+   ]
+  ],
+  "intro_de": [
+   "Der Akkusativ ist der Fall, den du in jedem zweiten Satz brauchst – „ich sehe …“, „ich kaufe …“, „ich liebe …“. Zum Glück ändert sich nur ein Teil der Wörter."
+  ],
+  "intro_en": [
+   "The accusative is the case you need in every other sentence – “I see …”, “I buy …”, “I love …”. Luckily, only some nouns change."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Nominativ",
+     "Akkusativ",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "weiblich *-а*",
+      "*-у*",
+      "*Я читаю книгу.*"
+     ],
+     [
+      "weiblich *-я*",
+      "*-ю*",
+      "*Я жду неделю.*"
+     ],
+     [
+      "weiblich *-ь*",
+      "bleibt",
+      "*Я люблю осень.*"
+     ],
+     [
+      "männlich, Sache",
+      "bleibt",
+      "*Я покупаю хлеб.*"
+     ],
+     [
+      "männlich, Lebewesen",
+      "*-а / -я*",
+      "*Я вижу брата, учителя.*"
+     ],
+     [
+      "sächlich",
+      "bleibt",
+      "*Я пью молоко.*"
+     ]
+    ]
+   },
+   "Richtung: *в / на* + Akkusativ (*wohin?*): *Я еду в Москву*. Ort: *в / на* + Präpositiv (*wo?*): *Я живу в Москве*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Nominative",
+     "Accusative",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "feminine *-а*",
+      "*-у*",
+      "*Я читаю книгу.*"
+     ],
+     [
+      "feminine *-я*",
+      "*-ю*",
+      "*Я жду неделю.*"
+     ],
+     [
+      "feminine *-ь*",
+      "unchanged",
+      "*Я люблю осень.*"
+     ],
+     [
+      "masculine, thing",
+      "unchanged",
+      "*Я покупаю хлеб.*"
+     ],
+     [
+      "masculine, living being",
+      "*-а / -я*",
+      "*Я вижу брата, учителя.*"
+     ],
+     [
+      "neuter",
+      "unchanged",
+      "*Я пью молоко.*"
+     ]
+    ]
+   },
+   "Direction: *в / на* + accusative (*where to?*): *Я еду в Москву*. Location: *в / на* + prepositional (*where?*): *Я живу в Москве*."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Я люблю ___. (мама)",
+    "loesung": "маму",
+    "optionen": [
+     "мама",
+     "маму",
+     "маме"
+    ],
+    "de": "Ich liebe Mama.",
+    "en": "I love Mum.",
+    "warum_de": "Direktes Objekt, *-а → -у*.",
+    "warum_en": "Direct object, *-а → -у*."
+   },
+   {
+    "satz": "Я читаю ___. (книга)",
+    "loesung": "книгу",
+    "optionen": [
+     "книга",
+     "книгу",
+     "книги"
+    ],
+    "de": "Ich lese ein Buch.",
+    "en": "I’m reading a book.",
+    "warum_de": "*-а → -у*.",
+    "warum_en": "*-а → -у*."
+   },
+   {
+    "satz": "Мы покупаем ___. (хлеб)",
+    "loesung": "хлеб",
+    "optionen": [
+     "хлеб",
+     "хлеба",
+     "хлебу"
+    ],
+    "de": "Wir kaufen Brot.",
+    "en": "We’re buying bread.",
+    "warum_de": "Männliche Sache bleibt unverändert.",
+    "warum_en": "A masculine thing stays unchanged."
+   },
+   {
+    "satz": "Я жду ___. (брат)",
+    "loesung": "брата",
+    "optionen": [
+     "брат",
+     "брата",
+     "брату"
+    ],
+    "de": "Ich warte auf meinen Bruder.",
+    "en": "I’m waiting for my brother.",
+    "warum_de": "Männliches Lebewesen → *-а*.",
+    "warum_en": "Masculine living being → *-а*."
+   },
+   {
+    "satz": "Ты видишь ___? (море)",
+    "loesung": "море",
+    "optionen": [
+     "море",
+     "морю",
+     "моря"
+    ],
+    "de": "Siehst du das Meer?",
+    "en": "Can you see the sea?",
+    "warum_de": "Sächlich bleibt unverändert.",
+    "warum_en": "Neuter stays unchanged."
+   },
+   {
+    "satz": "Завтра я еду в ___. (Москва)",
+    "loesung": "Москву",
+    "optionen": [
+     "Москва",
+     "Москву",
+     "Москве"
+    ],
+    "de": "Morgen fahre ich nach Moskau.",
+    "en": "Tomorrow I’m going to Moscow.",
+    "warum_de": "Richtung (*wohin?*) → Akkusativ: *в Москву*.",
+    "warum_en": "Direction (*where to?*) → accusative: *в Москву*."
+   },
+   {
+    "satz": "Я хорошо знаю ___. (Таня)",
+    "loesung": "Таню",
+    "optionen": [
+     "Таня",
+     "Таню",
+     "Тане"
+    ],
+    "de": "Ich kenne Tanja gut.",
+    "en": "I know Tanya well.",
+    "warum_de": "*-я → -ю*.",
+    "warum_en": "*-я → -ю*."
+   },
+   {
+    "satz": "Она пьёт ___. (вода)",
+    "loesung": "воду",
+    "optionen": [
+     "вода",
+     "воду",
+     "воды"
+    ],
+    "de": "Sie trinkt Wasser.",
+    "en": "She’s drinking water.",
+    "warum_de": "*-а → -у*.",
+    "warum_en": "*-а → -у*."
+   },
+   {
+    "satz": "Дети идут в ___. (школа)",
+    "loesung": "школу",
+    "optionen": [
+     "школа",
+     "школу",
+     "школе"
+    ],
+    "de": "Die Kinder gehen in die Schule.",
+    "en": "The children are going to school.",
+    "warum_de": "Richtung → *в школу*.",
+    "warum_en": "Direction → *в школу*."
+   },
+   {
+    "satz": "Я открываю ___. (окно)",
+    "loesung": "окно",
+    "optionen": [
+     "окно",
+     "окна",
+     "окну"
+    ],
+    "de": "Ich öffne das Fenster.",
+    "en": "I’m opening the window.",
+    "warum_de": "Sächlich bleibt unverändert.",
+    "warum_en": "Neuter stays unchanged."
+   },
+   {
+    "satz": "Мы смотрим ___. (фильм)",
+    "loesung": "фильм",
+    "optionen": [
+     "фильм",
+     "фильма",
+     "фильму"
+    ],
+    "de": "Wir sehen einen Film.",
+    "en": "We’re watching a film.",
+    "warum_de": "Männliche Sache bleibt unverändert.",
+    "warum_en": "A masculine thing stays unchanged."
+   },
+   {
+    "satz": "Я люблю ___. (осень)",
+    "loesung": "осень",
+    "optionen": [
+     "осень",
+     "осеню",
+     "осени"
+    ],
+    "de": "Ich liebe den Herbst.",
+    "en": "I love autumn.",
+    "warum_de": "Weiblich auf *-ь* bleibt unverändert.",
+    "warum_en": "Feminine in *-ь* stays unchanged."
+   }
+  ],
+  "faq_de": [
+   [
+    "Welche Wörter ändern sich im russischen Akkusativ?",
+    "Weibliche Wörter auf *-а/-я* (→ *-у/-ю*) und männliche Lebewesen (→ *-а/-я*). Männliche Sachen, sächliche Wörter und weibliche auf *-ь* bleiben gleich."
+   ],
+   [
+    "Warum heißt es „вижу брата“, aber „вижу дом“?",
+    "Bei männlichen Lebewesen sieht der Akkusativ wie der Genitiv aus (*брата*). Bei Sachen wie im Nominativ (*дом*)."
+   ],
+   [
+    "Was ist der Unterschied zwischen „в Москву“ und „в Москве“?",
+    "*в Москву* (Akkusativ) = wohin? nach Moskau. *в Москве* (Präpositiv) = wo? in Moskau."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Which words change in the Russian accusative?",
+    "Feminine nouns in *-а/-я* (→ *-у/-ю*) and masculine living beings (→ *-а/-я*). Masculine things, neuter nouns and feminine nouns in *-ь* stay the same."
+   ],
+   [
+    "Why “вижу брата” but “вижу дом”?",
+    "For masculine living beings, the accusative looks like the genitive (*брата*). For things, it looks like the nominative (*дом*)."
+   ],
+   [
+    "What’s the difference between “в Москву” and “в Москве”?",
+    "*в Москву* (accusative) = where to? to Moscow. *в Москве* (prepositional) = where? in Moscow."
+   ]
+  ]
  }
 ]

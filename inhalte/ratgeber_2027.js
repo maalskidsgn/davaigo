@@ -500,4 +500,433 @@ export const RATGEBER_2027 = [
     ],
     weiter: ['russisch-sprechen-ueben-ki', 'russisch-lernen-mit-videos'],
   },
+  // ============================================================ Februar
+  {
+    slug: 'russischer-grundwortschatz',
+    ab: '2027-02-01',
+    datum: '2027-02-01',
+    cluster: 'vokabeln',
+    stichworte: ['Grundwortschatz', 'häufigsten Wörter', 'wichtigsten Wörter'],
+    emoji: '📚',
+    lesezeit: 8,
+    seitentitel: 'Russischer Grundwortschatz: Die ersten 100 Wörter',
+    titel: 'Russischer Grundwortschatz – die 100 Wörter, die du zuerst brauchst',
+    beschreibung:
+      'Welche russischen Wörter lohnen sich zuerst? Der Grundwortschatz nach Themen sortiert, mit den häufigsten Verben, kleinen Wörtern und einem Plan zum Lernen.',
+    anreisser:
+      'Russisch hat rund 150.000 Wörter. Für die ersten Gespräche brauchst du davon ein paar Hundert – und die ersten 100 tragen schon erstaunlich weit.',
+    abschnitte: [
+      {
+        h2: 'Warum die ersten 100 Wörter so viel bringen',
+        inhalt: [
+          'Sprache ist ungleich verteilt: Eine kleine Gruppe von Wörtern taucht ständig auf, der Rest selten. Die 100 häufigsten russischen Wörter machen ungefähr die Hälfte eines normalen Textes aus – vor allem kleine Wörter wie *и* (und), *в* (in), *не* (nicht), *на* (auf), *я* (ich), *что* (was, dass).',
+          'Das heißt nicht, dass du mit 100 Wörtern die Hälfte verstehst. Aber es heißt: Diese Wörter siehst und hörst du so oft, dass sich jede Minute lohnt, die du in sie steckst.',
+          {
+            kasten: [
+              'Lern Wörter nie allein, sondern in einem kurzen Satz: nicht nur *хотеть* (wollen), sondern *Я хочу кофе* (Ich möchte einen Kaffee). Der Satz gibt dem Wort Halt – und du lernst die Grammatik nebenbei mit.',
+            ],
+            titel: 'Der wichtigste Tipp',
+          },
+        ],
+      },
+      {
+        h2: 'Die kleinen Wörter, die überall stehen',
+        inhalt: [
+          {
+            kopf: ['Russisch', 'Deutsch', 'Beispiel'],
+            tabelle: [
+              ['*и*', 'und', '*мама и папа*'],
+              ['*а*', 'und, aber (Gegensatz)', '*Я дома, а ты?*'],
+              ['*но*', 'aber', '*Дорого, но вкусно.*'],
+              ['*не*', 'nicht', '*Я не знаю.*'],
+              ['*в / на*', 'in / auf', '*в Москве, на работе*'],
+              ['*что*', 'was; dass', '*Что это?*'],
+              ['*это*', 'das (ist)', '*Это мой брат.*'],
+              ['*тоже*', 'auch', '*Я тоже.*'],
+              ['*очень*', 'sehr', '*Очень приятно!*'],
+              ['*уже / ещё*', 'schon / noch', '*Уже поздно.*'],
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Die 15 Verben, mit denen du fast alles sagst',
+        inhalt: [
+          'Mit diesen Verben baust du die meisten Alltagssätze. Lern sie in der ich- und du-Form, dann kannst du sofort fragen und antworten:',
+          {
+            liste: [
+              '*быть* (sein) – im Präsens fällt es meist weg: *Я дома.* – Ich bin zu Hause.',
+              '*иметь* braucht man selten – „haben“ heißt *у меня есть*.',
+              '*хотеть* (wollen) – *я хочу, ты хочешь*',
+              '*мочь* (können) – *я могу, ты можешь*',
+              '*знать* (wissen, kennen) – *я знаю, ты знаешь*',
+              '*говорить* (sprechen, sagen) – *я говорю, ты говоришь*',
+              '*понимать* (verstehen) – *я понимаю, ты понимаешь*',
+              '*делать* (machen) – *я делаю, ты делаешь*',
+              '*идти / ехать* (gehen / fahren) – *я иду, я еду*',
+              '*жить* (wohnen, leben) – *я живу, ты живёшь*',
+              '*любить* (lieben, mögen) – *я люблю, ты любишь*',
+              '*работать* (arbeiten), *читать* (lesen), *смотреть* (schauen), *есть* (essen), *пить* (trinken)',
+            ],
+          },
+          'Wie die Endungen funktionieren, zeigen die Übungen zur [Verbkonjugation](/uebungen/russische-verben-konjugation-uebung/) und zur zweiten Konjugation auf *-ить*.',
+        ],
+      },
+      {
+        h2: 'Die Themen für die ersten Wochen',
+        inhalt: [
+          'Nach den kleinen Wörtern und Verben kommen die Themen, die in jedem ersten Gespräch auftauchen. Zu jedem gibt es eine Vokabelliste mit Beispielsätzen:',
+          {
+            liste: [
+              '**Begrüßen und Vorstellen:** [Begrüßung auf Russisch](/vokabeln/begruessung-auf-russisch/)',
+              '**Zahlen und Preise:** [Russische Zahlen von 1 bis 100](/vokabeln/russische-zahlen-1-bis-100/)',
+              '**Familie:** [Familie auf Russisch](/vokabeln/familie-auf-russisch/)',
+              '**Essen und Trinken:** [Im Restaurant auf Russisch](/vokabeln/im-restaurant-auf-russisch/)',
+              '**Zeit:** [Wochentage und Monate](/vokabeln/wochentage-und-monate-auf-russisch/)',
+              '**Beschreiben:** [Farben auf Russisch](/vokabeln/farben-auf-russisch/)',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'So lernst du die ersten 100 Wörter in einem Monat',
+        inhalt: [
+          {
+            nummern: [
+              '**Fünf neue Wörter am Tag, nicht mehr.** Nach 20 Tagen sind es 100 – und sie sitzen.',
+              '**Immer mit Ton.** Russisch wird nicht so gesprochen, wie es geschrieben wird. Wer Wörter nur liest, lernt sie falsch.',
+              '**Wiederholen in Abständen.** Am nächsten Tag, nach drei Tagen, nach einer Woche. Ein Vokabeltrainer mit Wiederholungsplan nimmt dir das Zählen ab.',
+              '**Laut sagen.** Ein Wort, das du einmal laut gesagt hast, findest du im Gespräch schneller wieder.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Der Grundwortschatz in Davaigo',
+        inhalt: [
+          'Davaigo baut den Wortschatz in genau dieser Reihenfolge auf: Die ersten Module drehen sich um Begrüßen, Zahlen, Familie und Essen, jedes Wort ist von Muttersprachlern vertont, und der Vokabeltrainer wiederholt Wörter, bevor du sie vergisst. Die ersten beiden Module und der Lesekurs sind kostenlos.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        frage: 'Wie viele Wörter brauche ich für ein einfaches Gespräch auf Russisch?',
+        antwort:
+          'Für einfache Alltagsgespräche reichen etwa 500 bis 800 Wörter. Die ersten 100 decken schon Begrüßung, Vorstellen, Zahlen und einfache Fragen ab.',
+      },
+      {
+        frage: 'Was sind die häufigsten russischen Wörter?',
+        antwort:
+          'Kleine Funktionswörter: *и* (und), *в* (in), *не* (nicht), *на* (auf), *я* (ich), *что* (was, dass), *он* (er), *с* (mit), *это* (das), *а* (und, aber).',
+      },
+      {
+        frage: 'Soll ich Vokabeln mit Karteikarten lernen?',
+        antwort:
+          'Ja, aber mit Satz und Ton statt Einzelwort. Und mit Wiederholung in wachsenden Abständen – digital geht das am einfachsten.',
+      },
+    ],
+    weiter: ['russische-vokabeln-lernen', 'russisch-lernen-fuer-anfaenger'],
+  },
+
+  // ============================================================
+  {
+    slug: 'russisch-lernen-fuer-partner',
+    ab: '2027-02-08',
+    datum: '2027-02-08',
+    cluster: 'motivation',
+    stichworte: ['Partner', 'Partnerin', 'Schwiegereltern', 'russischsprachige Familie'],
+    emoji: '💞',
+    lesezeit: 7,
+    seitentitel: 'Russisch lernen für den Partner: So klappt es',
+    titel: 'Russisch lernen für den Partner und die Familie – so klappt es',
+    beschreibung:
+      'Dein Partner spricht Russisch, die Schwiegereltern nur Russisch? Womit du anfängst, welche Sätze am Familientisch zählen und wie ihr zu Hause zusammen übt, ohne zu streiten.',
+    anreisser:
+      'Viele lernen Russisch nicht für den Job oder die Reise, sondern aus Liebe: weil der Partner Russisch spricht, weil die Schwiegermutter kein Deutsch kann, weil die Kinder zweisprachig aufwachsen sollen. Das ist die beste Motivation, die es gibt – und sie braucht einen eigenen Plan.',
+    abschnitte: [
+      {
+        h2: 'Warum es mit dem Partner oft nicht klappt',
+        inhalt: [
+          'Klingt ideal: ein Muttersprachler zu Hause, jeden Tag. In der Praxis wechseln die meisten Paare nach drei Sätzen ins Deutsche. Der Partner ist kein Lehrer, erklärt Grammatik intuitiv („sagt man halt so“) und korrigiert entweder gar nicht oder zu viel.',
+          'Dazu kommt Druck: Vor dem Menschen, den man liebt, will man nicht stammeln. Und vor den Schwiegereltern erst recht nicht.',
+          {
+            kasten: [
+              'Lern die Grundlagen allein – Alphabet, Aussprache, Grammatik, Wortschatz. Mit dem Partner übst du dann nur das, wofür ein Mensch unersetzlich ist: echte Gespräche, Familiensprache, Insider.',
+            ],
+            titel: 'Die Arbeitsteilung, die funktioniert',
+          },
+        ],
+      },
+      {
+        h2: 'Die Sätze, die am Familientisch zählen',
+        inhalt: [
+          'Für den ersten Besuch brauchst du keine Grammatik, sondern ein Dutzend Sätze, die sitzen:',
+          {
+            liste: [
+              '*Здравствуйте! Очень приятно.* – Guten Tag! Sehr angenehm.',
+              '*Меня зовут …* – Ich heiße …',
+              '*Я учу русский язык.* – Ich lerne Russisch.',
+              '*Очень вкусно!* – Sehr lecker! (Der wichtigste Satz am russischen Tisch.)',
+              '*Спасибо, я уже наелся / наелась.* – Danke, ich bin schon satt. (Wird trotzdem nicht akzeptiert.)',
+              '*За вас!* – Auf euch! – beim Anstoßen. Wer einen kleinen Trinkspruch vorbereitet, gewinnt die Herzen.',
+              '*Говорите, пожалуйста, медленнее.* – Sprechen Sie bitte langsamer.',
+              '*Я не понял / не поняла.* – Ich habe nicht verstanden.',
+            ],
+          },
+          'Die Wörter für die Verwandtschaft – von *тёща* (Schwiegermutter des Mannes) bis *свекровь* (Schwiegermutter der Frau) – stehen in der Liste [Familie auf Russisch](/vokabeln/familie-auf-russisch/).',
+        ],
+      },
+      {
+        h2: 'So übt ihr zu Hause, ohne zu streiten',
+        inhalt: [
+          {
+            nummern: [
+              '**Feste Russisch-Zeiten.** Zum Beispiel: Frühstück am Wochenende nur auf Russisch. Klare Regeln statt ständiger Verhandlung.',
+              '**Korrigieren nur auf Wunsch.** Vereinbart, wann korrigiert wird – etwa nur am Ende des Gesprächs, nur drei Fehler.',
+              '**Gemeinsame Rituale.** Ein russischer Film am Sonntag, ein Lied, ein Rezept der Schwiegermutter auf Russisch gelesen.',
+              '**Der Partner spricht langsam, nicht einfach.** Normale Sätze, nur langsamer – keine Babysprache.',
+              '**Kleine Siege feiern.** Das erste Telefonat mit der Schwiegermutter, ohne dass der Partner übersetzt, ist ein Meilenstein.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Wenn Kinder zweisprachig aufwachsen',
+        inhalt: [
+          'Wenn ein Elternteil mit den Kindern Russisch spricht, lohnt es sich doppelt mitzulernen: Du verstehst, was am Tisch gesagt wird, und die Kinder erleben Russisch als Familiensprache, nicht als Geheimsprache. Oft lernen Eltern und Kinder dann sogar gemeinsam die ersten Buchstaben.',
+        ],
+      },
+      {
+        h2: 'Russisch lernen mit Davaigo – auch für Paare',
+        inhalt: [
+          'Davaigo nimmt dir den Teil ab, für den der Partner nicht gemacht ist: Alphabet, Aussprache, Grammatik und Wortschatz in kurzen Lektionen, jedes Wort vertont. Mit Katja übst du Gespräche ohne Publikum – und bringst dann an den Familientisch, was schon sitzt.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        frage: 'Kann ich Russisch nur mit meinem Partner lernen?',
+        antwort:
+          'Für die Grundlagen eher nicht: Muttersprachler können Grammatik meist nicht erklären, und viele Paare wechseln schnell ins Deutsche. Als Ergänzung zu strukturiertem Lernen ist der Partner aber unbezahlbar.',
+      },
+      {
+        frage: 'Wie lange dauert es, bis ich mit den Schwiegereltern sprechen kann?',
+        antwort:
+          'Für einfachen Smalltalk am Tisch reichen bei täglichem Lernen oft drei bis sechs Monate. Längere Gespräche brauchen ein bis zwei Jahre.',
+      },
+      {
+        frage: 'Was sage ich, wenn ich nichts verstehe?',
+        antwort:
+          '*Извините, я не понял / не поняла. Повторите, пожалуйста.* – Entschuldigung, ich habe nicht verstanden. Wiederholen Sie bitte. Das wird immer freundlich aufgenommen.',
+      },
+    ],
+    weiter: ['russisch-lernen-fuer-anfaenger', 'russisch-sprechen-ueben-ki'],
+  },
+
+  // ============================================================
+  {
+    slug: 'russischer-verbaspekt',
+    ab: '2027-02-15',
+    datum: '2027-02-15',
+    cluster: 'grammatik',
+    stichworte: ['Verbaspekt', 'Aspekt', 'vollendet', 'unvollendet'],
+    emoji: '🔁',
+    lesezeit: 9,
+    seitentitel: 'Russischer Verbaspekt einfach erklärt',
+    titel: 'Der russische Verbaspekt einfach erklärt – делать oder сделать?',
+    beschreibung:
+      'Warum fast jedes russische Verb zwei Formen hat: vollendeter und unvollendeter Aspekt verständlich erklärt, mit Signalwörtern, Beispielen und den häufigsten Paaren.',
+    anreisser:
+      'Fast jedes russische Verb gibt es doppelt: *делать* und *сделать*, *читать* und *прочитать*. Beide heißen „machen“ oder „lesen“. Der Unterschied heißt Aspekt – und er ist logischer, als sein Ruf vermuten lässt.',
+    abschnitte: [
+      {
+        h2: 'Die Grundidee: Prozess oder Ergebnis',
+        inhalt: [
+          'Der **unvollendete Aspekt** (*делать*) schaut auf die Handlung selbst: dass sie stattfindet, wie lange, wie oft. Der **vollendete Aspekt** (*сделать*) schaut auf das Ergebnis: Es ist erledigt, einmal, abgeschlossen.',
+          {
+            kopf: ['unvollendet', 'vollendet'],
+            tabelle: [
+              ['*Я читал книгу.* – Ich habe (eine Weile) im Buch gelesen.', '*Я прочитал книгу.* – Ich habe das Buch (zu Ende) gelesen.'],
+              ['*Я каждый день пишу письма.* – Ich schreibe jeden Tag Briefe.', '*Я напишу письмо.* – Ich werde den Brief schreiben (und fertig sein).'],
+              ['*Что ты делал вчера?* – Was hast du gestern gemacht?', '*Ты сделал домашнее задание?* – Hast du die Hausaufgaben erledigt?'],
+            ],
+          },
+          {
+            kasten: [
+              'Frag dich: Geht es um die Tätigkeit oder um das Ergebnis? Tätigkeit, Dauer, Wiederholung → unvollendet. Ein einmaliges, abgeschlossenes Ergebnis → vollendet.',
+            ],
+            titel: 'Die Faustregel',
+          },
+        ],
+      },
+      {
+        h2: 'Signalwörter, die den Aspekt verraten',
+        inhalt: [
+          {
+            kopf: ['unvollendet', 'vollendet'],
+            tabelle: [
+              ['*всегда, часто, обычно, каждый день* (immer, oft, normalerweise, jeden Tag)', '*вдруг* (plötzlich), *уже* (schon – im Sinn von „erledigt“)'],
+              ['*долго, весь день, два часа* (lange, den ganzen Tag, zwei Stunden)', '*наконец* (endlich), *сразу* (sofort)'],
+              ['*иногда, никогда* (manchmal, nie)', '*за час* (innerhalb einer Stunde)'],
+            ],
+          },
+          'Ein Beispiel für „Dauer gegen Ergebnis“: *Я писал письмо два часа* (Ich habe zwei Stunden am Brief geschrieben) – aber *Я написал письмо за два часа* (Ich habe den Brief in zwei Stunden fertig geschrieben).',
+        ],
+      },
+      {
+        h2: 'Wie die Paare gebildet werden',
+        inhalt: [
+          { h3: 'Mit Vorsilbe (am häufigsten)' },
+          '*делать → сделать* (machen), *читать → прочитать* (lesen), *писать → написать* (schreiben), *пить → выпить* (trinken), *есть → съесть* (essen), *смотреть → посмотреть* (schauen).',
+          { h3: 'Mit anderer Endung' },
+          '*решать → решить* (lösen), *покупать → купить* (kaufen), *отвечать → ответить* (antworten), *начинать → начать* (beginnen).',
+          { h3: 'Ganz unterschiedlich' },
+          '*говорить → сказать* (sagen), *брать → взять* (nehmen), *класть → положить* (legen). Diese Paare lernt man einzeln.',
+          'Deshalb gilt: Lern jedes Verb gleich als Paar. Gute Wörterbücher und Kurse geben beide Formen an.',
+        ],
+      },
+      {
+        h2: 'Was es im Präsens und in der Zukunft bedeutet',
+        inhalt: [
+          'Vollendete Verben haben **kein Präsens**. Ihre Präsensform bedeutet Zukunft: *я сделаю* = ich werde (es) machen. Für die unvollendete Zukunft braucht man *буду* + Infinitiv: *я буду делать* = ich werde (dabei sein zu) machen.',
+          {
+            liste: [
+              '*Завтра я буду читать.* – Morgen werde ich lesen (Tätigkeit).',
+              '*Завтра я прочитаю эту книгу.* – Morgen lese ich dieses Buch durch (Ergebnis).',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Keine Panik bei Fehlern',
+        inhalt: [
+          'Der Aspekt ist eine der Sachen, die Lernende am längsten begleiten. Die gute Nachricht: Ein falscher Aspekt macht einen Satz fast nie unverständlich. Wer *я читал книгу* statt *я прочитал книгу* sagt, wird verstanden – es klingt nur ein wenig anders.',
+          'Für den Anfang reicht: in der Vergangenheit „was habe ich gemacht?“ unvollendet, „was habe ich erledigt?“ vollendet. Das Gefühl für den Rest kommt mit dem Hören.',
+          'Die Grundlagen der Konjugation dafür übst du in der [Übung zur Verbkonjugation](/uebungen/russische-verben-konjugation-uebung/). Wenn dir die Fälle noch Kopfzerbrechen machen, hilft [Russische Fälle einfach erklärt](/ratgeber/russische-faelle-einfach-erklaert/).',
+        ],
+      },
+      {
+        h2: 'Der Aspekt in Davaigo',
+        inhalt: [
+          'In Davaigo kommt der Aspekt nicht als Theorieblock, sondern Schritt für Schritt: Zuerst lernst du Verben in einer Form, dann die wichtigsten Paare im Zusammenhang von Geschichten und Dialogen. Jeder Satz ist vertont – so entsteht das Gefühl für den Unterschied durchs Hören.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        frage: 'Was ist der Unterschied zwischen vollendetem und unvollendetem Aspekt?',
+        antwort:
+          'Der unvollendete Aspekt beschreibt die Handlung als Vorgang (Dauer, Wiederholung, Tätigkeit). Der vollendete beschreibt ein einmaliges, abgeschlossenes Ergebnis.',
+      },
+      {
+        frage: 'Woran erkenne ich, welcher Aspekt ein Verb ist?',
+        antwort:
+          'Oft an einer Vorsilbe (*с-, про-, на-, по-*), die den vollendeten Aspekt anzeigt. Sicher ist nur das Wörterbuch – deshalb Verben immer als Paar lernen.',
+      },
+      {
+        frage: 'Gibt es vollendete Verben im Präsens?',
+        antwort:
+          'Nein. Die „Präsens“-Form eines vollendeten Verbs bedeutet Zukunft: *я сделаю* – ich werde es machen.',
+      },
+    ],
+    weiter: ['russische-faelle-einfach-erklaert', 'russisch-lernen-fuer-anfaenger'],
+  },
+
+  // ============================================================
+  {
+    slug: 'russisch-hoerverstehen-verbessern',
+    ab: '2027-02-22',
+    datum: '2027-02-22',
+    cluster: 'hoeren',
+    stichworte: ['Hörverstehen', 'Russisch verstehen', 'zu schnell'],
+    emoji: '🎧',
+    lesezeit: 7,
+    seitentitel: 'Russisch Hörverstehen verbessern: 7 Methoden',
+    titel: 'Russisch verstehen: So verbesserst du dein Hörverstehen',
+    beschreibung:
+      'Russen sprechen zu schnell? Warum gesprochenes Russisch so anders klingt als geschrieben – und sieben Methoden, mit denen du Schritt für Schritt mehr verstehst.',
+    anreisser:
+      'Du kannst lesen, kennst Hunderte Wörter – und verstehst im echten Gespräch trotzdem kaum etwas. Das ist normal. Hörverstehen ist eine eigene Fähigkeit, und sie lässt sich gezielt trainieren.',
+    abschnitte: [
+      {
+        h2: 'Warum gesprochenes Russisch so schwer zu verstehen ist',
+        inhalt: [
+          {
+            liste: [
+              '**Betonung und Reduktion:** Unbetonte Vokale werden verschluckt. *Хорошо* klingt wie „charaschó“, *молоко* wie „malakó“.',
+              '**Wortgrenzen verschwimmen:** *Что ты делаешь?* klingt im Alltag wie „schtydélisch“.',
+              '**Endungen tragen Bedeutung:** Die Fallendung entscheidet, wer was tut – und genau sie ist unbetont und leise.',
+              '**Umgangssprache:** *Щас* statt *сейчас* (jetzt), *чё* statt *что* (was), *здрасте* statt *здравствуйте*.',
+            ],
+          },
+          {
+            kasten: [
+              'Das Gefühl „die sprechen zu schnell“ heißt meist: Das Ohr kennt die Wörter noch nicht in ihrer gesprochenen Form. Mit jedem Wort, das du gehört statt nur gelesen hast, wird das Russisch langsamer.',
+            ],
+            titel: 'Gut zu wissen',
+          },
+        ],
+      },
+      {
+        h2: 'Sieben Methoden, die wirklich helfen',
+        inhalt: [
+          {
+            nummern: [
+              '**Jedes neue Wort mit Ton lernen.** Ein Wort, das du nur gelesen hast, erkennst du beim Hören nicht wieder.',
+              '**Kurze Stücke, oft wiederholt.** Eine Minute Audio zehnmal hören bringt mehr als zehn Minuten einmal.',
+              '**Erst ohne, dann mit, dann wieder ohne Untertitel.** So weißt du, was du verpasst hast – und hörst es beim dritten Mal.',
+              '**Mitsprechen (Shadowing).** Sprich zeitgleich nach, was du hörst. Das schult Ohr und Mund zusammen.',
+              '**Langsam anfangen.** Lerninhalte, Kinderserien, langsames Russisch – und erst dann Serien und Podcasts in normalem Tempo.',
+              '**Vorhersagen.** Überleg vor dem Hören, welche Wörter vorkommen könnten. Im Restaurant: *меню, счёт, пожалуйста*.',
+              '**Täglich ein bisschen.** 15 Minuten Hören jeden Tag schlagen zwei Stunden am Sonntag.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Was du auf welchem Niveau hören kannst',
+        inhalt: [
+          {
+            kopf: ['Niveau', 'geeignet', 'Ziel'],
+            tabelle: [
+              ['Anfänger (A1)', 'vertonte Lektionen, Dialoge mit langsamem Tempo', 'einzelne Wörter und Sätze erkennen'],
+              ['Grundstufe (A2)', 'Lernvideos mit Untertiteln, Kinderserien wie *Маша и Медведь*', 'den Gesprächsverlauf verstehen'],
+              ['Mittelstufe (B1)', 'YouTube-Kanäle zu deinen Hobbys, Podcasts für Lernende', 'Inhalte verstehen, Details noch nicht'],
+              ['Fortgeschritten (B2+)', 'Serien, Filme, Nachrichten', 'fast alles, auch Umgangssprache'],
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Mit welchen Wörtern du anfängst',
+        inhalt: [
+          'Am schnellsten verstehst du, was du oft hörst: Begrüßungen, Zahlen, Uhrzeiten. Die Listen [Begrüßung auf Russisch](/vokabeln/begruessung-auf-russisch/) und [Russische Zahlen von 1 bis 100](/vokabeln/russische-zahlen-1-bis-100/) haben zu jedem Wort einen Beispielsatz. Wie Betonung und Reduktion funktionieren, steht in [Russische Aussprache und Betonung](/ratgeber/russische-aussprache-betonung/).',
+        ],
+      },
+      {
+        h2: 'Hörverstehen trainieren mit Davaigo',
+        inhalt: [
+          'In Davaigo hörst du von der ersten Lektion an echte Stimmen: über 4.000 Audios von Muttersprachlern, Dialoge in natürlichem Tempo und Übungen, in denen du erst hörst und dann schreibst. Mit Katja trainierst du das Verstehen im Gespräch – sie wiederholt geduldig, so oft du willst.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        frage: 'Warum verstehe ich gesprochenes Russisch nicht, obwohl ich lesen kann?',
+        antwort:
+          'Weil Russisch anders klingt als es geschrieben wird: Unbetonte Vokale werden reduziert, Wörter verschmelzen. Das Ohr muss die gesprochene Form jedes Wortes einzeln kennenlernen.',
+      },
+      {
+        frage: 'Wie lange dauert es, bis ich russische Serien verstehe?',
+        antwort:
+          'Mit täglichem Hören meist ein bis zwei Jahre bis zu Serien ohne Untertitel. Kinderserien und Lernvideos gehen schon nach wenigen Monaten.',
+      },
+      {
+        frage: 'Soll ich mit oder ohne Untertitel schauen?',
+        antwort:
+          'Beides, nacheinander: erst ohne, dann mit russischen Untertiteln, dann wieder ohne. Deutsche Untertitel lenken eher ab.',
+      },
+    ],
+    weiter: ['russisch-lernen-mit-videos', 'russische-aussprache-betonung'],
+  },
 ]

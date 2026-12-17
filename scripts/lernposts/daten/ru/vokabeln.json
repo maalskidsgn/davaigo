@@ -1732,5 +1732,878 @@
     "In Old Russian, *красный* also meant “beautiful”. The name originally meant “the beautiful square”."
    ]
   ]
+ },
+ {
+  "id": "koerper",
+  "thema": "koerper",
+  "niveau": "A1",
+  "ab_de": "2027-02-03",
+  "ab_en": "2027-02-03",
+  "slug_de": "koerperteile-auf-russisch",
+  "slug_en": "body-parts-in-russian",
+  "stichworte_de": [
+   "Körperteile auf Russisch"
+  ],
+  "stichworte_en": [
+   "body parts in Russian"
+  ],
+  "titel_de": "Körperteile auf Russisch – und wie du sagst, was wehtut",
+  "titel_en": "Body parts in Russian – and how to say what hurts",
+  "seitentitel_de": "Körperteile auf Russisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Body Parts in Russian: Vocabulary with Examples",
+  "beschreibung_de": "Kopf, Hand, Bauch: die wichtigsten Körperteile auf Russisch in Kyrillisch mit Beispielsätzen – und der Satz für die Apotheke: У меня болит …",
+  "beschreibung_en": "Head, hand, stomach: the key body parts in Russian in Cyrillic with example sentences – plus the pharmacy phrase: У меня болит …",
+  "kurz_de": "Die wichtigsten Körperteile: *голова* (Kopf), *глаз* (Auge), *рука* (Hand und Arm), *нога* (Bein und Fuß), *живот* (Bauch), *спина* (Rücken), *зуб* (Zahn). Was wehtut, sagst du mit **У меня болит …**: *У меня болит голова* – Ich habe Kopfschmerzen. Bei mehreren: **У меня болят зубы**.",
+  "kurz_en": "Key body parts: *голова* (head), *глаз* (eye), *рука* (hand and arm), *нога* (leg and foot), *живот* (stomach), *спина* (back), *зуб* (tooth). Say what hurts with **У меня болит …**: *У меня болит голова* – I have a headache. For plurals: **У меня болят зубы**.",
+  "bild_titel_de": "Körperteile auf Russisch",
+  "bild_titel_en": "Body parts in Russian",
+  "bild_unter_de": "Von Kopf bis Fuß",
+  "bild_unter_en": "From head to toe",
+  "bild_alt_de": "Infografik: russische Wörter für Körperteile in Kyrillisch mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian body-part words in Cyrillic with English translation",
+  "intro_de": [
+   "Körperteile lernt man am besten mit dem Satz, den man im Notfall braucht: *У меня болит …* – bei mir tut … weh. Eine Überraschung vorweg: Russisch unterscheidet nicht zwischen Hand und Arm."
+  ],
+  "intro_en": [
+   "Body parts are best learned with the phrase you’ll need in an emergency: *У меня болит …* – my … hurts. One surprise up front: Russian doesn’t distinguish between hand and arm."
+  ],
+  "gruppen": [
+   {
+    "de": "Kopf und Gesicht",
+    "en": "Head and face",
+    "woerter": [
+     [
+      "голова",
+      "der Kopf",
+      "the head",
+      "У меня болит голова.",
+      "Ich habe Kopfschmerzen.",
+      "I have a headache."
+     ],
+     [
+      "лицо",
+      "das Gesicht",
+      "the face",
+      "У неё красивое лицо.",
+      "Sie hat ein schönes Gesicht.",
+      "She has a beautiful face."
+     ],
+     [
+      "глаз (глаза)",
+      "das Auge (die Augen)",
+      "the eye (eyes)",
+      "У него голубые глаза.",
+      "Er hat blaue Augen.",
+      "He has blue eyes."
+     ],
+     [
+      "нос",
+      "die Nase",
+      "the nose",
+      "У меня заложен нос.",
+      "Meine Nase ist verstopft.",
+      "My nose is blocked."
+     ],
+     [
+      "рот",
+      "der Mund",
+      "the mouth",
+      "Откройте рот, пожалуйста.",
+      "Öffnen Sie bitte den Mund.",
+      "Open your mouth, please."
+     ],
+     [
+      "зуб (зубы)",
+      "der Zahn (die Zähne)",
+      "the tooth (teeth)",
+      "У меня болит зуб.",
+      "Ich habe Zahnschmerzen.",
+      "I have toothache."
+     ],
+     [
+      "ухо (уши)",
+      "das Ohr (die Ohren)",
+      "the ear (ears)",
+      "У ребёнка болит ухо.",
+      "Das Kind hat Ohrenschmerzen.",
+      "The child has earache."
+     ],
+     [
+      "горло",
+      "der Hals (innen)",
+      "the throat",
+      "У меня болит горло.",
+      "Ich habe Halsschmerzen.",
+      "I have a sore throat."
+     ]
+    ]
+   },
+   {
+    "de": "Körper",
+    "en": "Body",
+    "woerter": [
+     [
+      "рука",
+      "die Hand, der Arm",
+      "the hand, the arm",
+      "Дай мне руку.",
+      "Gib mir die Hand.",
+      "Give me your hand."
+     ],
+     [
+      "палец",
+      "der Finger",
+      "the finger",
+      "Я порезал палец.",
+      "Ich habe mich in den Finger geschnitten.",
+      "I’ve cut my finger."
+     ],
+     [
+      "нога",
+      "das Bein, der Fuß",
+      "the leg, the foot",
+      "Я сломал ногу.",
+      "Ich habe mir das Bein gebrochen.",
+      "I’ve broken my leg."
+     ],
+     [
+      "колено",
+      "das Knie",
+      "the knee",
+      "У меня болит колено.",
+      "Mir tut das Knie weh.",
+      "My knee hurts."
+     ],
+     [
+      "спина",
+      "der Rücken",
+      "the back",
+      "После работы болит спина.",
+      "Nach der Arbeit tut der Rücken weh.",
+      "My back hurts after work."
+     ],
+     [
+      "живот",
+      "der Bauch",
+      "the stomach",
+      "У меня болит живот.",
+      "Ich habe Bauchschmerzen.",
+      "I have a stomach ache."
+     ],
+     [
+      "сердце",
+      "das Herz",
+      "the heart",
+      "У него больное сердце.",
+      "Er hat ein krankes Herz.",
+      "He has a bad heart."
+     ],
+     [
+      "болеть",
+      "wehtun",
+      "to hurt",
+      "Что у вас болит?",
+      "Was tut Ihnen weh?",
+      "What hurts?"
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*рука* heißt Hand **und** Arm, *нога* Bein **und** Fuß. Wenn es genau sein muss: *кисть* (Hand) und *стопа* (Fuß) – im Alltag braucht man das selten.",
+   {
+    "kasten": [
+     "*У меня болит голова* – wörtlich „bei mir schmerzt der Kopf“. Bei mehreren Körperteilen wird *болит* zu *болят*: *У меня болят ноги.*"
+    ]
+   },
+   "Unregelmäßige Plurale: *глаз → глаза*, *ухо → уши*. Die lernst du am besten gleich mit."
+  ],
+  "merk_en": [
+   "*рука* means hand **and** arm, *нога* leg **and** foot. If you need to be precise: *кисть* (hand) and *стопа* (foot) – rarely needed in daily life.",
+   {
+    "kasten": [
+     "*У меня болит голова* – literally “by me hurts the head”. With several body parts *болит* becomes *болят*: *У меня болят ноги.*"
+    ]
+   },
+   "Irregular plurals: *глаз → глаза*, *ухо → уши*. Best learned together."
+  ],
+  "faq_de": [
+   [
+    "Wie sage ich „Ich habe Kopfschmerzen“ auf Russisch?",
+    "*У меня болит голова.* Gesprochen etwa „u minjá balít galawá“."
+   ],
+   [
+    "Warum gibt es kein eigenes Wort für Hand?",
+    "Russisch fasst Hand und Arm in *рука* zusammen, Bein und Fuß in *нога*. Der Zusammenhang macht klar, was gemeint ist."
+   ],
+   [
+    "Was sage ich in der Apotheke?",
+    "*У меня болит …, что вы посоветуете?* – Mir tut … weh, was empfehlen Sie?"
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I say “I have a headache” in Russian?",
+    "*У меня болит голова.* Roughly “oo minYA baLIT galaVA”."
+   ],
+   [
+    "Why is there no separate word for hand?",
+    "Russian groups hand and arm as *рука*, leg and foot as *нога*. Context makes the meaning clear."
+   ],
+   [
+    "What do I say at the pharmacy?",
+    "*У меня болит …, что вы посоветуете?* – My … hurts, what do you recommend?"
+   ]
+  ]
+ },
+ {
+  "id": "uhrzeit",
+  "thema": "zeit",
+  "niveau": "A1",
+  "ab_de": "2027-02-10",
+  "ab_en": "2027-02-10",
+  "slug_de": "uhrzeit-auf-russisch",
+  "slug_en": "telling-time-in-russian",
+  "stichworte_de": [
+   "Uhrzeit auf Russisch",
+   "Который час"
+  ],
+  "stichworte_en": [
+   "telling time in Russian",
+   "what time is it in Russian"
+  ],
+  "titel_de": "Uhrzeit auf Russisch: Который час? – mit час, часа, часов",
+  "titel_en": "Telling time in Russian: Который час? – with час, часа, часов",
+  "seitentitel_de": "Uhrzeit auf Russisch: Regeln und Beispiele",
+  "seitentitel_en": "Telling Time in Russian: Rules and Examples",
+  "beschreibung_de": "Который час? Die Uhrzeit auf Russisch mit час, часа und часов, Minuten, Tageszeiten und der Frage „um wie viel Uhr?“ – mit Beispielsätzen.",
+  "beschreibung_en": "Который час? Telling time in Russian with час, часа and часов, minutes, times of day and “at what time?” – with example sentences.",
+  "kurz_de": "Nach der Uhrzeit fragst du mit **Который час?** oder **Сколько времени?**. Die Antwort hängt von der Zahl ab: **час** (1 Uhr), **два / три / четыре часа**, ab fünf **пять часов**. Minuten: *пять минут*, *десять минут*. „Um“ heißt **в**: *в три часа* – um drei Uhr.",
+  "kurz_en": "Ask for the time with **Который час?** or **Сколько времени?**. The answer depends on the number: **час** (1 o’clock), **два / три / четыре часа**, from five **пять часов**. Minutes: *пять минут*, *десять минут*. “At” is **в**: *в три часа* – at three o’clock.",
+  "bild_titel_de": "Uhrzeit auf Russisch",
+  "bild_titel_en": "Time in Russian",
+  "bild_unter_de": "Который час?",
+  "bild_unter_en": "Который час?",
+  "bild_alt_de": "Infografik: Uhrzeiten auf Russisch in Kyrillisch mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: telling time in Russian in Cyrillic with English translation",
+  "intro_de": [
+   "Bei der russischen Uhrzeit lernst du nebenbei eine der wichtigsten Regeln der Sprache: Nach Zahlen ändert sich das Nomen. Wer *час, часа, часов* kann, kann auch *рубль, рубля, рублей*."
+  ],
+  "intro_en": [
+   "Telling time in Russian teaches you one of the language’s key rules along the way: nouns change after numbers. Master *час, часа, часов* and you’ve mastered *рубль, рубля, рублей* too."
+  ],
+  "gruppen": [
+   {
+    "de": "Uhrzeiten",
+    "en": "Times",
+    "woerter": [
+     [
+      "Который час?",
+      "Wie spät ist es?",
+      "What time is it?",
+      "Извините, который час?",
+      "Entschuldigung, wie spät ist es?",
+      "Excuse me, what time is it?"
+     ],
+     [
+      "Сколько времени?",
+      "Wie spät ist es? (umgangssprachlich)",
+      "What time is it? (casual)",
+      "Сколько времени? – Уже десять.",
+      "Wie spät ist es? – Schon zehn.",
+      "What time is it? – Already ten."
+     ],
+     [
+      "час",
+      "ein Uhr; die Stunde",
+      "one o’clock; the hour",
+      "Сейчас час.",
+      "Es ist ein Uhr.",
+      "It’s one o’clock."
+     ],
+     [
+      "два часа",
+      "zwei Uhr",
+      "two o’clock",
+      "Сейчас два часа.",
+      "Es ist zwei Uhr.",
+      "It’s two o’clock."
+     ],
+     [
+      "пять часов",
+      "fünf Uhr",
+      "five o’clock",
+      "Сейчас пять часов.",
+      "Es ist fünf Uhr.",
+      "It’s five o’clock."
+     ],
+     [
+      "минута",
+      "die Minute",
+      "the minute",
+      "Подожди пять минут.",
+      "Warte fünf Minuten.",
+      "Wait five minutes."
+     ],
+     [
+      "половина",
+      "halb",
+      "half",
+      "Сейчас половина третьего.",
+      "Es ist halb drei.",
+      "It’s half past two."
+     ],
+     [
+      "в … часов",
+      "um … Uhr",
+      "at … o’clock",
+      "Фильм начинается в восемь часов.",
+      "Der Film beginnt um acht Uhr.",
+      "The film starts at eight o’clock."
+     ]
+    ]
+   },
+   {
+    "de": "Tageszeiten",
+    "en": "Times of day",
+    "woerter": [
+     [
+      "утро / утром",
+      "der Morgen / morgens",
+      "morning / in the morning",
+      "Утром я пью кофе.",
+      "Morgens trinke ich Kaffee.",
+      "I drink coffee in the morning."
+     ],
+     [
+      "день / днём",
+      "der Tag / tagsüber",
+      "day / in the afternoon",
+      "Днём я на работе.",
+      "Tagsüber bin ich auf der Arbeit.",
+      "I’m at work during the day."
+     ],
+     [
+      "вечер / вечером",
+      "der Abend / abends",
+      "evening / in the evening",
+      "Вечером мы гуляем.",
+      "Abends gehen wir spazieren.",
+      "We go for a walk in the evening."
+     ],
+     [
+      "ночь / ночью",
+      "die Nacht / nachts",
+      "night / at night",
+      "Ночью я сплю.",
+      "Nachts schlafe ich.",
+      "I sleep at night."
+     ],
+     [
+      "рано",
+      "früh",
+      "early",
+      "Завтра я встаю рано.",
+      "Morgen stehe ich früh auf.",
+      "I’m getting up early tomorrow."
+     ],
+     [
+      "поздно",
+      "spät",
+      "late",
+      "Уже поздно, пора спать.",
+      "Es ist schon spät, Zeit zu schlafen.",
+      "It’s late, time for bed."
+     ],
+     [
+      "В котором часу?",
+      "Um wie viel Uhr?",
+      "At what time?",
+      "В котором часу ты придёшь?",
+      "Um wie viel Uhr kommst du?",
+      "What time will you come?"
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Die Zahlenregel: nach **1** (und 21, 31 …) *час*, nach **2–4** *часа*, ab **5** (und 11–20) *часов*. Dasselbe gilt für Minuten: *одна минута, две минуты, пять минут*.",
+   {
+    "kasten": [
+     "„Halb drei“ heißt *половина третьего* – wörtlich „Hälfte der dritten (Stunde)“, wie im Deutschen. Im Alltag sagen viele aber einfach die Ziffern: *два тридцать* (2:30)."
+    ]
+   },
+   "Tageszeiten ohne Präposition: *утром* (morgens), *вечером* (abends). Das sind Instrumental-Formen, die man einfach als Wort lernt."
+  ],
+  "merk_en": [
+   "The number rule: after **1** (and 21, 31 …) *час*, after **2–4** *часа*, from **5** (and 11–20) *часов*. Minutes work the same: *одна минута, две минуты, пять минут*.",
+   {
+    "kasten": [
+     "“Half past two” is *половина третьего* – literally “half of the third (hour)”. In everyday speech many people just read the digits: *два тридцать* (2:30)."
+    ]
+   },
+   "Times of day need no preposition: *утром* (in the morning), *вечером* (in the evening). They’re instrumental forms you can simply learn as words."
+  ],
+  "faq_de": [
+   [
+    "Warum heißt es „два часа“, aber „пять часов“?",
+    "Nach 2, 3, 4 steht das Nomen im Genitiv Singular (*часа*), ab 5 im Genitiv Plural (*часов*). Das gilt für alle Nomen nach Zahlen."
+   ],
+   [
+    "Wie sage ich „um 7 Uhr“?",
+    "*в семь часов*. Mit *в* + Uhrzeit."
+   ],
+   [
+    "Benutzen Russen die 24-Stunden-Uhr?",
+    "In Fahrplänen, im Fernsehen und offiziell ja: *в двадцать часов* (um 20 Uhr). Im Gespräch meist die 12-Stunden-Zählung mit *утра, дня, вечера*: *в восемь вечера*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Why “два часа” but “пять часов”?",
+    "After 2, 3, 4 the noun takes the genitive singular (*часа*), from 5 the genitive plural (*часов*). This applies to all nouns after numbers."
+   ],
+   [
+    "How do I say “at 7 o’clock”?",
+    "*в семь часов* – *в* + the time."
+   ],
+   [
+    "Do Russians use the 24-hour clock?",
+    "In timetables, on TV and officially, yes: *в двадцать часов* (at 8 pm). In conversation mostly the 12-hour clock with *утра, дня, вечера*: *в восемь вечера*."
+   ]
+  ]
+ },
+ {
+  "id": "wetter",
+  "thema": "wetter",
+  "niveau": "A1",
+  "ab_de": "2027-02-17",
+  "ab_en": "2027-02-17",
+  "slug_de": "wetter-auf-russisch",
+  "slug_en": "weather-in-russian",
+  "stichworte_de": [
+   "Wetter auf Russisch",
+   "Jahreszeiten auf Russisch"
+  ],
+  "stichworte_en": [
+   "weather in Russian",
+   "seasons in Russian"
+  ],
+  "titel_de": "Wetter und Jahreszeiten auf Russisch – mit Beispielsätzen",
+  "titel_en": "Weather and seasons in Russian – with example sentences",
+  "seitentitel_de": "Wetter auf Russisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Weather in Russian: Vocabulary with Examples",
+  "beschreibung_de": "Холодно, идёт снег, мороз: so sprichst du auf Russisch übers Wetter und die Jahreszeiten – in Kyrillisch, mit Beispielsätzen und Temperaturen.",
+  "beschreibung_en": "Холодно, идёт снег, мороз: how to talk about the weather and seasons in Russian – in Cyrillic, with example sentences and temperatures.",
+  "kurz_de": "Nach dem Wetter fragst du mit **Какая сегодня погода?**. Russisch beschreibt Wetter oft mit einem Wort auf **-о**: *холодно* (kalt), *тепло* (warm), *жарко* (heiß). Regen und Schnee „gehen“: **идёт дождь** (es regnet), **идёт снег** (es schneit). Die Jahreszeiten: *зима, весна, лето, осень*.",
+  "kurz_en": "Ask about the weather with **Какая сегодня погода?**. Russian often describes weather with a single word ending in **-о**: *холодно* (cold), *тепло* (warm), *жарко* (hot). Rain and snow “go”: **идёт дождь** (it’s raining), **идёт снег** (it’s snowing). The seasons: *зима, весна, лето, осень*.",
+  "bild_titel_de": "Wetter auf Russisch",
+  "bild_titel_en": "Weather in Russian",
+  "bild_unter_de": "Какая сегодня погода?",
+  "bild_unter_en": "Какая сегодня погода?",
+  "bild_alt_de": "Infografik: russische Wetter-Wörter in Kyrillisch mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian weather words in Cyrillic with English translation",
+  "intro_de": [
+   "In einem Land, in dem es im Winter minus 30 und im Sommer plus 35 Grad haben kann, ist das Wetter ein ernstes Gesprächsthema. Gute Nachricht: Die russischen Wetter-Sätze sind kurz."
+  ],
+  "intro_en": [
+   "In a country that can see minus 30 in winter and plus 35 in summer, the weather is serious small talk. Good news: Russian weather sentences are short."
+  ],
+  "gruppen": [
+   {
+    "de": "Wie ist das Wetter?",
+    "en": "What’s the weather like?",
+    "woerter": [
+     [
+      "погода",
+      "das Wetter",
+      "the weather",
+      "Какая сегодня погода?",
+      "Wie ist heute das Wetter?",
+      "What’s the weather like today?"
+     ],
+     [
+      "холодно",
+      "kalt",
+      "cold",
+      "Сегодня очень холодно.",
+      "Heute ist es sehr kalt.",
+      "It’s very cold today."
+     ],
+     [
+      "тепло",
+      "warm",
+      "warm",
+      "Весной уже тепло.",
+      "Im Frühling ist es schon warm.",
+      "It’s already warm in spring."
+     ],
+     [
+      "жарко",
+      "heiß",
+      "hot",
+      "Летом в Москве бывает жарко.",
+      "Im Sommer kann es in Moskau heiß sein.",
+      "Moscow can get hot in summer."
+     ],
+     [
+      "солнце",
+      "die Sonne",
+      "the sun",
+      "Светит солнце.",
+      "Die Sonne scheint.",
+      "The sun is shining."
+     ],
+     [
+      "идёт дождь",
+      "es regnet",
+      "it’s raining",
+      "Возьми зонт, идёт дождь.",
+      "Nimm einen Schirm, es regnet.",
+      "Take an umbrella, it’s raining."
+     ],
+     [
+      "идёт снег",
+      "es schneit",
+      "it’s snowing",
+      "Смотри, идёт снег!",
+      "Schau, es schneit!",
+      "Look, it’s snowing!"
+     ],
+     [
+      "мороз",
+      "der Frost",
+      "the frost",
+      "На улице мороз, минус двадцать.",
+      "Draußen ist Frost, minus zwanzig.",
+      "It’s freezing outside, minus twenty."
+     ],
+     [
+      "ветер",
+      "der Wind",
+      "the wind",
+      "Сегодня сильный ветер.",
+      "Heute ist starker Wind.",
+      "It’s very windy today."
+     ],
+     [
+      "градус",
+      "das Grad",
+      "the degree",
+      "Сейчас пятнадцать градусов.",
+      "Es hat jetzt fünfzehn Grad.",
+      "It’s fifteen degrees now."
+     ]
+    ]
+   },
+   {
+    "de": "Die Jahreszeiten",
+    "en": "The seasons",
+    "woerter": [
+     [
+      "зима / зимой",
+      "der Winter / im Winter",
+      "winter / in winter",
+      "Зимой много снега.",
+      "Im Winter gibt es viel Schnee.",
+      "There’s a lot of snow in winter."
+     ],
+     [
+      "весна / весной",
+      "der Frühling / im Frühling",
+      "spring / in spring",
+      "Весной всё зеленеет.",
+      "Im Frühling wird alles grün.",
+      "Everything turns green in spring."
+     ],
+     [
+      "лето / летом",
+      "der Sommer / im Sommer",
+      "summer / in summer",
+      "Летом мы едем на море.",
+      "Im Sommer fahren wir ans Meer.",
+      "We go to the seaside in summer."
+     ],
+     [
+      "осень / осенью",
+      "der Herbst / im Herbst",
+      "autumn / in autumn",
+      "Осенью часто идёт дождь.",
+      "Im Herbst regnet es oft.",
+      "It often rains in autumn."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Wörter wie *холодно, тепло, жарко* sind ganze Sätze: *Холодно.* – Es ist kalt. Kein „es“, kein „ist“. Wem kalt ist, steht im Dativ: *Мне холодно.* – Mir ist kalt.",
+   {
+    "kasten": [
+     "Regen und Schnee „gehen“ auf Russisch: *идёт дождь, идёт снег*. Hat es geregnet, heißt es *шёл дождь* – „der Regen ging“."
+    ]
+   },
+   "„Im Winter“ ohne Präposition: *зимой, весной, летом, осенью*. Diese Formen lernst du am besten als eigene Wörter."
+  ],
+  "merk_en": [
+   "Words like *холодно, тепло, жарко* are whole sentences: *Холодно.* – It’s cold. No “it”, no “is”. Who feels cold goes in the dative: *Мне холодно.* – I’m cold.",
+   {
+    "kasten": [
+     "Rain and snow “go” in Russian: *идёт дождь, идёт снег*. In the past: *шёл дождь* – “the rain went”."
+    ]
+   },
+   "“In winter” needs no preposition: *зимой, весной, летом, осенью*. Learn them as words of their own."
+  ],
+  "faq_de": [
+   [
+    "Wie sage ich „Mir ist kalt“ auf Russisch?",
+    "*Мне холодно.* Mit *мне* (mir) im Dativ – nicht *я холодный*, das hieße „ich bin ein kalter Mensch“."
+   ],
+   [
+    "Warum „geht“ der Regen?",
+    "Russisch sieht Regen und Schnee als etwas, das sich bewegt: *идёт дождь*. Das ist einfach ein fester Ausdruck."
+   ],
+   [
+    "Wie spricht man „холодно“ aus?",
+    "Etwa „CHÓ-lad-na“ – nur das erste *о* ist betont, die anderen klingen wie a."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I say “I’m cold” in Russian?",
+    "*Мне холодно.* With *мне* (to me) in the dative – not *я холодный*, which means “I’m a cold person”."
+   ],
+   [
+    "Why does rain “go”?",
+    "Russian treats rain and snow as something moving: *идёт дождь*. It’s simply a set expression."
+   ],
+   [
+    "How do you pronounce “холодно”?",
+    "Roughly “KHO-lad-na” – only the first *о* is stressed; the others sound like a."
+   ]
+  ]
+ },
+ {
+  "id": "kleidung",
+  "thema": "kleidung",
+  "niveau": "A1",
+  "ab_de": "2027-02-24",
+  "ab_en": "2027-02-24",
+  "slug_de": "kleidung-auf-russisch",
+  "slug_en": "clothes-in-russian",
+  "stichworte_de": [
+   "Kleidung auf Russisch"
+  ],
+  "stichworte_en": [
+   "clothes in Russian",
+   "clothing in Russian"
+  ],
+  "titel_de": "Kleidung auf Russisch – Wörter und Sätze zum Einkaufen",
+  "titel_en": "Clothes in Russian – words and phrases for shopping",
+  "seitentitel_de": "Kleidung auf Russisch: Vokabeln & Sätze",
+  "seitentitel_en": "Clothes in Russian: Vocabulary and Phrases",
+  "beschreibung_de": "Jacke, Hose, Mütze: die wichtigsten russischen Wörter für Kleidung in Kyrillisch mit Beispielsätzen – und wie du im Laden nach Größe und Anprobe fragst.",
+  "beschreibung_en": "Jacket, trousers, hat: the key Russian words for clothes in Cyrillic with example sentences – plus how to ask about sizes and fitting rooms.",
+  "kurz_de": "Die wichtigsten Kleidungsstücke: *куртка* (Jacke), *пальто* (Mantel), *брюки* (Hose), *джинсы* (Jeans), *платье* (Kleid), *рубашка* (Hemd), *шапка* (Mütze), *обувь* (Schuhe). „Ich trage …“ heißt **Я ношу …**, „anprobieren“ **примерить**: *Можно примерить?* – Kann ich das anprobieren?",
+  "kurz_en": "Key clothes: *куртка* (jacket), *пальто* (coat), *брюки* (trousers), *джинсы* (jeans), *платье* (dress), *рубашка* (shirt), *шапка* (hat), *обувь* (shoes). “I wear …” is **Я ношу …**, “to try on” is **примерить**: *Можно примерить?* – Can I try it on?",
+  "bild_titel_de": "Kleidung auf Russisch",
+  "bild_titel_en": "Clothes in Russian",
+  "bild_unter_de": "Одежда",
+  "bild_unter_en": "Одежда",
+  "bild_alt_de": "Infografik: russische Wörter für Kleidung in Kyrillisch mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Russian words for clothes in Cyrillic with English translation",
+  "intro_de": [
+   "Im russischen Winter ist Kleidung keine Modefrage, sondern Überlebenskunst: *шапка, шарф, перчатки* gehören zu den ersten Wörtern, die jedes Kind lernt."
+  ],
+  "intro_en": [
+   "In a Russian winter, clothes aren’t about fashion but survival: *шапка, шарф, перчатки* are among the first words every child learns."
+  ],
+  "gruppen": [
+   {
+    "de": "Kleidungsstücke",
+    "en": "Clothes",
+    "woerter": [
+     [
+      "одежда",
+      "die Kleidung",
+      "clothes",
+      "Мне нужна тёплая одежда.",
+      "Ich brauche warme Kleidung.",
+      "I need warm clothes."
+     ],
+     [
+      "куртка",
+      "die Jacke",
+      "the jacket",
+      "Надень куртку, холодно.",
+      "Zieh eine Jacke an, es ist kalt.",
+      "Put a jacket on, it’s cold."
+     ],
+     [
+      "пальто",
+      "der Mantel",
+      "the coat",
+      "Это пальто очень тёплое.",
+      "Dieser Mantel ist sehr warm.",
+      "This coat is very warm."
+     ],
+     [
+      "брюки",
+      "die Hose",
+      "the trousers",
+      "Я ищу чёрные брюки.",
+      "Ich suche eine schwarze Hose.",
+      "I’m looking for black trousers."
+     ],
+     [
+      "джинсы",
+      "die Jeans",
+      "the jeans",
+      "Я всегда ношу джинсы.",
+      "Ich trage immer Jeans.",
+      "I always wear jeans."
+     ],
+     [
+      "платье",
+      "das Kleid",
+      "the dress",
+      "Какое красивое платье!",
+      "Was für ein schönes Kleid!",
+      "What a beautiful dress!"
+     ],
+     [
+      "рубашка",
+      "das Hemd",
+      "the shirt",
+      "Белая рубашка для работы.",
+      "Ein weißes Hemd für die Arbeit.",
+      "A white shirt for work."
+     ],
+     [
+      "свитер",
+      "der Pullover",
+      "the jumper",
+      "Мама связала мне свитер.",
+      "Mama hat mir einen Pullover gestrickt.",
+      "Mum knitted me a jumper."
+     ],
+     [
+      "шапка",
+      "die Mütze",
+      "the hat",
+      "Без шапки не выходи!",
+      "Geh nicht ohne Mütze raus!",
+      "Don’t go out without a hat!"
+     ],
+     [
+      "шарф",
+      "der Schal",
+      "the scarf",
+      "Возьми шарф.",
+      "Nimm einen Schal mit.",
+      "Take a scarf."
+     ],
+     [
+      "обувь",
+      "die Schuhe (Schuhwerk)",
+      "footwear",
+      "Где здесь магазин обуви?",
+      "Wo ist hier ein Schuhgeschäft?",
+      "Where’s a shoe shop around here?"
+     ]
+    ]
+   },
+   {
+    "de": "Im Laden",
+    "en": "In the shop",
+    "woerter": [
+     [
+      "размер",
+      "die Größe",
+      "the size",
+      "Какой у вас размер?",
+      "Welche Größe haben Sie?",
+      "What size are you?"
+     ],
+     [
+      "примерить",
+      "anprobieren",
+      "to try on",
+      "Можно примерить?",
+      "Kann ich das anprobieren?",
+      "Can I try it on?"
+     ],
+     [
+      "примерочная",
+      "die Umkleidekabine",
+      "the fitting room",
+      "Где примерочная?",
+      "Wo ist die Umkleidekabine?",
+      "Where’s the fitting room?"
+     ],
+     [
+      "большой / маленький",
+      "groß / klein",
+      "big / small",
+      "Эта куртка мне велика.",
+      "Diese Jacke ist mir zu groß.",
+      "This jacket is too big for me."
+     ],
+     [
+      "носить",
+      "tragen",
+      "to wear",
+      "Зимой я ношу шапку.",
+      "Im Winter trage ich eine Mütze.",
+      "I wear a hat in winter."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*брюки* und *джинсы* gibt es nur im Plural – wie die deutsche „Jeans“. Deshalb: *мои новые джинсы*, *эти брюки*.",
+   {
+    "kasten": [
+     "„Zu groß“ heißt *велик / велика* (kurze Form): *Куртка мне велика.* „Zu klein“: *мала*. Das *мне* (mir) zeigt, für wen."
+    ]
+   },
+   "*пальто* ist ein Fremdwort und ändert sich nie: *в пальто, без пальто, два пальто*."
+  ],
+  "merk_en": [
+   "*брюки* and *джинсы* only exist in the plural – like English “trousers” and “jeans”. Hence *мои новые джинсы*, *эти брюки*.",
+   {
+    "kasten": [
+     "“Too big” is *велик / велика* (short form): *Куртка мне велика.* “Too small”: *мала*. The *мне* (to me) shows for whom."
+    ]
+   },
+   "*пальто* is a loanword and never changes: *в пальто, без пальто, два пальто*."
+  ],
+  "faq_de": [
+   [
+    "Wie frage ich nach einer anderen Größe?",
+    "*У вас есть другой размер?* oder genauer: *Есть размер побольше / поменьше?* – Gibt es eine Nummer größer / kleiner?"
+   ],
+   [
+    "Was ist der Unterschied zwischen „носить“ und „надеть“?",
+    "*носить* = (regelmäßig) tragen, *надеть* = anziehen: *Надень шапку!* – Zieh die Mütze an!"
+   ],
+   [
+    "Warum ändert sich „пальто“ nicht?",
+    "*пальто* kommt aus dem Französischen. Viele Fremdwörter auf *-о* oder *-и* sind unveränderlich: *кафе, метро, такси*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I ask for a different size?",
+    "*У вас есть другой размер?* or more specifically *Есть размер побольше / поменьше?* – Is there a size up / down?"
+   ],
+   [
+    "What’s the difference between “носить” and “надеть”?",
+    "*носить* = to wear (regularly), *надеть* = to put on: *Надень шапку!* – Put your hat on!"
+   ],
+   [
+    "Why doesn’t “пальто” change?",
+    "*пальто* comes from French. Many loanwords ending in *-о* or *-и* never change: *кафе, метро, такси*."
+   ]
+  ]
  }
 ]
