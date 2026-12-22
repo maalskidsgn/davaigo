@@ -18230,3 +18230,7 @@ body.lese-modus, body.lese-modus main { background: var(--bg); }
 @media (prefers-reduced-motion: reduce) { .ag, .ag-karte, .ag .ka-pokal.ag-pokal { animation: none; } }
 
 .ag-alt-summe { margin-right: 8px; font-size: .9em; }
+
+/* Kein Hineinzoomen: iOS zoomt sonst bei Textfeldern unter 16px und bleibt so stehen
+   (Gegenstück: maximum-scale im viewport der index.html). 22.12.2026 */
+html { touch-action: manipulation; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
