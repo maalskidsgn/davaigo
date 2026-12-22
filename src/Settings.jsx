@@ -813,7 +813,7 @@ export default function Settings({
       )}
 
       {/* ---------- Über ---------- */}
-      <KlarwerkAbspann zeile={tr('Mit Herz entwickelt von Manuel Killert')} unter={tr('Websites & Apps · klarwerk-digital.com')} />
+      <KlarwerkAbspann unter={tr('Websites & Apps · klarwerk-digital.com')} />
     </div>
   )
 }
